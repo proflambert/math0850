@@ -1,0 +1,286 @@
+---
+title: "3.6 - Standard Deviation and the Normal Distribution"
+body-classes: chapter-page mastery
+---
+
+```{r}
+#| include: false
+source("R/plots.R")
+```
+
+Two classes both average 75% on a test. In one, almost everyone scored
+between 70 and 80. In the other, scores ran from 30 to 100. The mean is the
+same, but the classes are very different. The **standard deviation**
+measures that difference, and together with the **normal distribution** it
+tells us what's typical and what's rare. **The normal distribution and the
+empirical rule are a mastery topic.**
+
+## Reading {.core time="7 min"}
+
+### Standard deviation
+
+The **standard deviation** measures how far the values typically are from
+the mean.
+
+- **Small** standard deviation: the values are bunched close to the mean.
+- **Large** standard deviation: the values are spread far from the mean.
+
+Like the mean, it has a sample version and a population version:
+
+- $s$ is a **sample** standard deviation.
+- $\sigma$ (the lowercase Greek letter sigma) is a **population** standard deviation.
+
+The formula takes a lot of steps, so we find it with a calculator or
+computer. What matters most is knowing what it **means**.
+
+::: {.deeper title="The standard deviation formula"}
+$$
+s = \sqrt{\frac{\sum (x - \bar{x})^2}{n - 1}}
+$$
+
+For the values 2, 4, 6: the mean is 4. The distances from the mean are
+$-2, 0, 2$. Squared: $4, 0, 4$, which add to 8. Divide by $n - 1 = 2$ to get
+4. The square root is $s = 2$. So these values are typically about 2 away
+from the mean.
+:::
+
+::: calc
+**TI-30XS:** enter the values in L1 (press `data`), then `2nd` `data`
+(STAT) → **1-Var Stats** → L1 → enter. Scroll down: `Sx` is the sample
+standard deviation $s$, and `σx` is the population standard deviation
+$\sigma$. On a phone or computer, search for a "standard deviation
+calculator," or use Desmos: type `stdev([2, 4, 6])`.
+:::
+
+### The normal distribution
+
+A **normal distribution** is a smooth, bell-shaped curve. It is
+**unimodal** (one peak), **symmetric**, and **centered on the mean**. Picture
+a histogram of symmetric data with narrower and narrower bars until it smooths
+out into a curve. Heights, test scores, and many body measurements are
+approximately normal.
+
+### The empirical rule (68-95-99.7)
+
+In a normal distribution:
+
+- About **68%** of the values are within **1** standard deviation of the
+  mean.
+- About **95%** are within **2** standard deviations.
+- About **99.7%** are within **3** standard deviations.
+
+```{r}
+#| echo: false
+#| fig-width: 7
+#| fig-height: 3.4
+#| fig-alt: "Normal curve with tick marks at the mean and 1, 2, and 3 standard deviations on each side. The regions are labeled 0.15%, 2.35%, 13.5%, 34%, 34%, 13.5%, 2.35%, 0.15% from left to right."
+empirical_plot(0, 1, xlab = "", main = "The empirical rule", axis_labels = FALSE)
+axis(1, at = -3:3, labels = expression(mu - 3*sigma, mu - 2*sigma, mu - sigma, mu, mu + sigma, mu + 2*sigma, mu + 3*sigma), line = 0, tick = FALSE, col.axis = "#cf222e")
+```
+
+The percent in each region is always the same. Because the curve is
+symmetric, each half holds 50%. To answer a question, **add up the regions**
+you need. In a real problem, replace $\mu$, $\mu + \sigma$, and so on with
+actual numbers.
+
+Values more than 2 standard deviations from the mean happen only about 5% of
+the time, so we call them **unusual**.
+
+:::: cyu
+::: {.mc answer="3"}
+Data set A has a standard deviation of 2. Data set B has a standard deviation
+of 10. Which statement is true?
+
+- A's values are bigger. [Standard deviation is about spread, not size.]{.fb}
+- B has more values. [Standard deviation doesn't count values.]{.fb}
+- B's values are more spread out.
+
+::: explain
+A larger standard deviation means the values are typically farther from the
+mean: more spread out.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: IQ scores
+
+IQ scores are approximately normal with mean $\mu = 100$ and standard
+deviation $\sigma = 15$. First, label the curve: add and subtract 15 again
+and again.
+
+```{r}
+#| echo: false
+#| fig-width: 7
+#| fig-height: 3.2
+#| fig-alt: "Normal curve for IQ scores with ticks at 55, 70, 85, 100, 115, 130, 145 and the empirical rule percents."
+empirical_plot(100, 15, xlab = "IQ score", main = "IQ scores (mean 100, standard deviation 15)")
+```
+
+| Question | Regions | Answer |
+|---|---|---|
+| Between 85 and 115? | within 1 SD | **68%** |
+| Between 70 and 130? | within 2 SD | **95%** |
+| Above 100? | the right half | **50%** |
+| Below 70? | $2.35\% + 0.15\%$ | **2.5%** |
+| Above 145? | the far right tail | **0.15%** |
+| Below 145? | $100\% - 0.15\%$ | **99.85%** |
+
+An IQ of 145 or higher is 3 standard deviations above the mean. Only 0.15%
+of people score that high, so it's **very rare**.
+
+### Example 2: Heights of women
+
+Women's heights are approximately normal with $\mu = 64$ inches and
+$\sigma = 2.5$ inches.
+
+```{r}
+#| echo: false
+#| fig-width: 7
+#| fig-height: 3.2
+#| fig-alt: "Normal curve for women's heights with ticks at 56.5, 59, 61.5, 64, 66.5, 69, 71.5 inches."
+empirical_plot(64, 2.5, xlab = "Height (inches)", main = "Women's heights (mean 64, standard deviation 2.5)", digits = 1)
+```
+
+- Between 61.5 and 66.5 inches: within 1 SD, **68%**.
+- Shorter than 59 inches: more than 2 SD below, $2.35\% + 0.15\% =$ **2.5%**.
+- Taller than 59 inches: $100\% - 2.5\% =$ **97.5%**.
+- Between 64 and 69 inches: $34\% + 13.5\% =$ **47.5%**.
+
+### Example 3: Does it work on real data?
+
+The flipper lengths of the 151 Adelie penguins with a measurement are roughly
+bell-shaped, with $\bar{x} \approx 190$ mm and $s \approx 6.5$ mm. Counting
+the actual penguins:
+
+- Within 1 SD (183.5 to 196.5 mm): **71%** of them. The rule says 68%.
+- Within 2 SD (177 to 203 mm): **96%** of them. The rule says 95%.
+
+Real data is never perfectly normal, but the empirical rule comes close.
+
+::: watch
+- **Label the curve first.** Write the actual numbers under $\mu$,
+  $\mu \pm \sigma$, $\mu \pm 2\sigma$, $\mu \pm 3\sigma$ before you answer.
+- **Add the regions** between your two values. "Between 85 and 130" is
+  $34 + 34 + 13.5 = 81.5\%$.
+- **Each half is 50%.** "Above the mean" is always 50%.
+- **"Below 70" includes the tiny 0.15% tail**: $2.35\% + 0.15\% = 2.5\%$,
+  not just 2.35%.
+- **The empirical rule only works for normal (bell-shaped) data.** Don't use
+  it on skewed data.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+A college gives every new student a 100-point math placement test. The
+scores are approximately normal with mean $\mu = 70$ points and standard
+deviation $\sigma = 8$ points. What percent of students score between 62 and
+78?
+
+- 95% [62 and 78 are only 1 standard deviation from 70.]{.fb}
+- 68%
+- 34% [That's only one side, 70 to 78.]{.fb}
+
+::: explain
+$70 - 8 = 62$ and $70 + 8 = 78$, so this is within 1 SD: 68%.
+:::
+:::
+
+::: {.mc answer="1"}
+Same placement test ($\mu = 70$, $\sigma = 8$). What percent of students score
+above 86?
+
+- 2.5%
+- 5% [5% is in both tails together. Above 86 is just the right tail.]{.fb}
+- 13.5% [13.5% is between 78 and 86.]{.fb}
+
+::: explain
+$86 = 70 + 2(8)$, two SD above. Above that: $2.35\% + 0.15\% = 2.5\%$.
+:::
+:::
+
+::: {.mc answer="3"}
+Same placement test. A student scores 50 points. Is that unusual?
+
+- No, it's within 1 SD of the mean. [$70 - 8 = 62$. 50 is below that.]{.fb}
+- No, it's within 2 SD of the mean. [$70 - 2(8) = 54$. 50 is below that, too.]{.fb}
+- Yes, it's more than 2 SD below the mean.
+
+::: explain
+$70 - 2(8) = 54$. A score of 50 is more than 2 standard deviations below the
+mean, which happens less than 2.5% of the time, so it's unusual.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+Adelie penguin flipper lengths are approximately normal with $\mu = 190$ mm
+and $\sigma = 6.5$ mm.
+
+a. One SD above the mean: $\mu + \sigma =$ [ ]{.num answer="196.5" tol="0.01"} mm
+b. Two SD below the mean: $\mu - 2\sigma =$ [ ]{.num answer="177" tol="0.01"} mm
+c. Percent of Adelies with flippers between 177 and 203 mm:
+   [ ]{.num answer="95" tol="0.01"} %
+d. Percent with flippers longer than 196.5 mm:
+   [ ]{.num answer="16" tol="0.01"} %
+e. Percent with flippers between 190 and 203 mm:
+   [ ]{.num answer="47.5" tol="0.01"} %
+f. A flipper of 212 mm is
+   [ ]{.choice options="typical (within 1 SD);within 2 SD;unusual (more than 2 SD above)" answer="unusual (more than 2 SD above)"}
+
+::: gated
+::: {.bulb title="Full solution"}
+```{r}
+#| echo: false
+#| fig-width: 7
+#| fig-height: 3.2
+#| fig-alt: "Normal curve for Adelie flipper length with ticks at 170.5, 177, 183.5, 190, 196.5, 203, 209.5 mm."
+empirical_plot(190, 6.5, xlab = "Flipper length (mm)", main = "Adelie flipper length (mean 190, standard deviation 6.5)", digits = 1)
+```
+
+a. $190 + 6.5 = 196.5$ mm.
+b. $190 - 2(6.5) = 177$ mm.
+c. 177 to 203 is within 2 SD: **95%**.
+d. Above 1 SD: $13.5\% + 2.35\% + 0.15\% = 16\%$. (Or: $50\% - 34\% =
+   16\%$.)
+e. From the mean to 2 SD above: $34\% + 13.5\% = 47.5\%$.
+f. $190 + 2(6.5) = 203$. 212 mm is more than 2 SD above the mean, so it's
+   unusual.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+The weights of apples from an orchard are approximately normal with mean 150
+g and standard deviation 20 g.
+
+1. What percent weigh between 130 and 170 g? [ ]{.num answer="68" tol="0.01"} %
+2. What percent weigh more than 150 g? [ ]{.num answer="50" tol="0.01"} %
+3. What percent weigh less than 110 g? [ ]{.num answer="2.5" tol="0.01"} %
+4. What percent weigh between 130 and 190 g? [ ]{.num answer="81.5" tol="0.01"} %
+5. What percent weigh more than 210 g? [ ]{.num answer="0.15" tol="0.001"} %
+6. What percent weigh less than 170 g? [ ]{.num answer="84" tol="0.01"} %
+7. Out of 1,000 apples, about how many weigh between 110 and 190 g?
+   [ ]{.num answer="950" tol="0.5"}
+8. Which data set has the larger standard deviation: {10, 10, 11, 9, 10} or
+   {2, 18, 10, 5, 15}?
+   [ ]{.choice options="the first set;the second set;they're the same" answer="the second set"}
+9. Can the empirical rule be used for incomes in a town, which are skewed
+   right? [ ]{.choice options="Yes;No" answer="No"}
+10. Use a calculator: the sample standard deviation of 4, 8, 6, 5, 7, rounded
+    to 2 decimal places, is [ ]{.num answer="1.58" tol="0.005"}
+
+## Key Points
+
+::: keypoints
+- The **standard deviation** measures how spread out the values are from the
+  mean: $s$ for a sample, $\sigma$ for a population.
+- A **normal distribution** is bell-shaped, symmetric, and centered on the
+  mean.
+- **Empirical rule:** about 68% within 1 SD, 95% within 2 SD, 99.7% within 3
+  SD. Regions: 34, 13.5, 2.35, 0.15 on each side.
+- Label the curve with real numbers, then **add up the regions**. More than 2
+  SD from the mean is **unusual**.
+:::

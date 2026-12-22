@@ -1,0 +1,295 @@
+---
+title: "2.7 - Linear Models and Break-Even"
+body-classes: chapter-page mastery
+---
+
+Every small business comes down to three numbers: what it costs to get
+started, what each item costs to make, and what each item sells for. Put them
+into $y = mx + b$ and you can predict profit and find the **break-even
+point**, the moment the business stops losing money. This is the heart of
+the business project. **Linear models and break-even are a mastery topic.**
+
+## Reading {.core time="6 min"}
+
+### Variables in a real situation
+
+- The **independent variable** ($x$) is the input, the thing you choose or
+  control: hours worked, items sold, months.
+- The **dependent variable** ($y$) is the output. It **depends** on $x$:
+  total pay, profit, total cost.
+
+Ask: "Which one depends on the other?" Pay depends on hours worked, so hours
+is independent and pay is dependent.
+
+### A linear model
+
+When something starts at a fixed amount and then changes at a constant rate,
+it's a **linear model**:
+
+$$
+y = mx + b
+$$
+
+- $m$ is the **rate of change**: how much $y$ changes for each 1 unit of $x$.
+  It's a unit rate.
+- $b$ is the **starting value**: $y$ when $x = 0$.
+
+### The profit equation
+
+For a business, $x$ is the **number of items sold** and $y$ is the
+**profit**. You need three numbers:
+
+| Number | What it is | Example (a lemonade stand) |
+|---|---|---|
+| **Cost per item** | What it costs to make one item | \$0.50 per cup |
+| **Sales price** | What you charge for one item | \$2.00 per cup |
+| **Startup costs** | One-time costs to get going: equipment, a cart, a permit | \$40 |
+
+Then build $y = mx + b$:
+
+- $m$ = **net profit per item** = sales price $-$ cost per item. For the
+  lemonade stand, $m = \$2.00 - \$0.50 = \frac{\$1.50}{1 \text{ cup}}$.
+- $b$ = **startup costs, as a negative number**. Before you sell anything,
+  you're in the hole. For the lemonade stand, $b = -40$.
+
+$$
+y = 1.50x - 40
+$$
+
+### Break-even
+
+The **break-even point** is where profit is 0: the business has earned back
+its startup costs. On the graph, it's the **x-intercept** of the profit line.
+Set $y = 0$ and solve for $x$.
+
+> You can't sell part of an item, so **always round the break-even number
+> up**. Rounding down leaves you just short of breaking even.
+
+For the lemonade stand: $0 = 1.50x - 40$, so $40 = 1.50x$ and
+$x \approx 26.67$. Round up: sell **27 cups** to break even.
+
+:::: cyu
+::: {.mc answer="2"}
+A taco cart has startup costs of \$900. Each taco costs \$1.25 to make and
+sells for \$3.00. What is the profit equation?
+
+- $y = 3.00x - 900$ [The slope is the net profit per taco: price minus cost.]{.fb}
+- $y = 1.75x - 900$
+- $y = 4.25x - 900$ [Subtract the cost from the price; don't add it.]{.fb}
+- $y = 1.75x + 900$ [Startup costs are money spent, so $b$ is negative.]{.fb}
+
+::: explain
+Net profit per taco: $\$3.00 - \$1.25 = \$1.75$, so $m = 1.75$. Startup
+costs as a negative: $b = -900$. So $y = 1.75x - 900$.
+:::
+:::
+::::
+
+### Explore it
+
+Move the sliders. What happens to the break-even point when the startup cost
+goes up? When the sales price goes up? What if the price is less than the
+cost?
+
+::: {.profit-explorer startup="2000" cost="1.50" price="5.00" item="necklaces"}
+:::
+
+## Worked Examples {.core time="8 min"}
+
+### Example 1: A car repair bill
+
+Linear models aren't just for profit. A repair shop charges \$356.88 for
+parts plus \$55 per hour of labor.
+
+- **Variables:** $x$ = hours of labor (independent), $y$ = total bill
+  (dependent).
+- **Model:** $y = 55x + 356.88$. The slope, $\frac{\$55}{1 \text{ hour}}$, is
+  the labor rate. The y-intercept, $(0, 356.88)$, is the cost of parts before
+  any labor.
+- **Predict:** a 6-hour repair costs $y = 55(6) + 356.88 = \$686.88$.
+- **Work backward:** the bill is \$851.88. How many hours?
+
+$$
+\begin{aligned}
+851.88 &= 55x + 356.88 \\
+495 &= 55x && \text{subtract 356.88} \\
+9 &= x && \text{divide by 55}
+\end{aligned}
+$$
+
+It took **9 hours**.
+
+### Example 2: Misty's necklaces
+
+Misty makes necklaces. She spends \$2,000 on tools and a display booth. Each
+necklace costs \$1.50 in materials, and she sells them for \$5.00 each.
+
+- **Net profit per necklace:** $m = \$5.00 - \$1.50 = \frac{\$3.50}{1
+  \text{ necklace}}$.
+- **Startup costs as a negative:** $b = -2000$.
+
+$$
+y = 3.50x - 2000
+$$
+
+- **y-intercept** $(0, -2000)$: before she sells any, she's down \$2,000.
+- **Profit on 1,000 necklaces:** $y = 3.50(1000) - 2000 = \$1{,}500$.
+- **Profit on 300 necklaces:** $y = 3.50(300) - 2000 = -\$950$. A negative
+  profit is a loss: she's still \$950 short.
+
+### Example 3: Misty's break-even point
+
+$$
+\begin{aligned}
+0 &= 3.50x - 2000 && \text{set } y = 0 \\
+2000 &= 3.50x && \text{add 2000} \\
+571.43 &\approx x && \text{divide by 3.50}
+\end{aligned}
+$$
+
+Round **up**: Misty must sell **572 necklaces** to break even. Check: at 571,
+$y = 3.50(571) - 2000 = -\$1.50$, still a loss. At 572, $y = \$2.00$.
+
+That's the break-even point in the explorer above, which starts on Misty's
+numbers.
+
+::: calc
+For break-even, type `2000 ÷ 3.5` and press enter (or `=`). The calculator
+shows `571.4285714`. Round up to 572.
+:::
+
+::: watch
+- **The slope is the net profit per item**, price minus cost. Misty makes
+  \$3.50 on each necklace, not \$5.00.
+- **$b$ is negative.** Startup costs are money you've already spent, so
+  $b = -2000$, not $+2000$.
+- **Always round break-even up**, even if the decimal is small, like 453.1.
+- **A negative profit is a loss**, not a mistake. It means the business
+  hasn't broken even yet.
+- **Keep units on the slope.** "\$3.50 per necklace" tells the story. Just
+  "3.50" doesn't.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+A tutor earns pay based on the number of hours worked. Which is the
+independent variable?
+
+- Hours worked
+- Total pay [Pay depends on hours, so pay is the dependent variable.]{.fb}
+
+::: explain
+You choose how many hours to work. Pay depends on that.
+:::
+:::
+
+::: {.mc answer="3"}
+A food truck's profit is $y = 4.25x - 9800$. What does 4.25 mean?
+
+- The sales price of one item [It's what's left after the cost per item is taken out of the price.]{.fb}
+- The startup costs [The startup costs are the 9800.]{.fb}
+- The net profit on each item sold
+
+::: explain
+The slope is the net profit per item: sales price minus cost per item.
+:::
+:::
+
+::: {.mc answer="2"}
+Break-even for a business works out to $x = 812.2$ items. How many items must
+it sell?
+
+- 812 [At 812 items, profit is still a little below zero.]{.fb}
+- 813
+- 812.2 [You can't sell part of an item.]{.fb}
+
+::: explain
+Always round break-even up: 813 items.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+**Cate's cookies.** Cate spends \$784.10 on a mixer, pans, and a booth. Each
+cookie costs \$0.27 to make, and she sells them for \$2.00 each.
+
+a. Net profit per cookie, $m$: [ ]{.num answer="1.73" tol="0.001"} dollars
+b. The y-intercept value, $b$: [ ]{.num answer="-784.10" tol="0.001"}
+c. Profit equation:
+   [ ]{.choice options="y = 1.73x - 784.10;y = 2.00x - 784.10;y = 2.27x - 784.10;y = 1.73x + 784.10" answer="y = 1.73x - 784.10"}
+d. Set $y = 0$ and solve. Round to 2 decimals: $x =$
+   [ ]{.num answer="453.24" tol="0.01"}
+e. Cookies Cate must sell to break even: [ ]{.num answer="454"}
+f. Profit if she sells 600 cookies: \$[ ]{.num answer="253.90" tol="0.01"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $m = \$2.00 - \$0.27 = \$1.73$ per cookie.
+b. Startup costs as a negative: $b = -784.10$.
+c. $y = 1.73x - 784.10$.
+d. $0 = 1.73x - 784.10$, so $784.10 = 1.73x$ and $x = 784.10 \div 1.73
+   \approx 453.24$.
+e. Round up: **454 cookies**.
+f. $y = 1.73(600) - 784.10 = 1038 - 784.10 = \$253.90$.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+**A plumber** charges an \$85 visit fee plus \$65 per hour.
+
+1. The cost of a 3-hour job: \$[ ]{.num answer="280"}
+2. A bill of \$377.50 means the job took [ ]{.num answer="4.5" tol="0.01"} hours.
+3. In the model $y = 65x + 85$, the 85 is the
+   [ ]{.choice options="cost per hour;visit fee (starting value);total bill;number of hours" answer="visit fee (starting value)"}
+
+**Bob's burrito bus.** Startup costs are \$24,091.58. Each burrito costs
+\$2.72 to make and sells for \$8.00.
+
+4. Net profit per burrito, $m$: \$[ ]{.num answer="5.28" tol="0.001"}
+5. Profit equation:
+   [ ]{.choice options="y = 5.28x - 24091.58;y = 8.00x - 24091.58;y = 5.28x + 24091.58;y = 10.72x - 24091.58" answer="y = 5.28x - 24091.58"}
+6. Burritos Bob must sell to break even: [ ]{.num answer="4563" hint="24091.58 ÷ 5.28 = 4562.80..., then round up."}
+
+**Samantha's smoothies** have the profit equation $y = 3.27x - 19{,}500$.
+
+7. Her startup costs are \$[ ]{.num answer="19500"}
+8. Smoothies she must sell to break even: [ ]{.num answer="5964"}
+9. Profit if she sells 8,000 smoothies: \$[ ]{.num answer="6660" tol="0.01"}
+10. If her smoothies sell for \$5.50 each, the cost to make one smoothie is
+    \$[ ]{.num answer="2.23" tol="0.001"}
+11. If Samantha raises her sales price, her break-even point will
+    [ ]{.choice options="go up;go down;stay the same" answer="go down"}
+
+**A profit goal.** A business has the profit equation $y = 8x - 600$.
+
+12. How many items must it sell to make a \$5,000 profit?
+    [ ]{.num answer="700" hint="Set y = 5000 and solve: 5000 = 8x - 600."}
+
+::: {.bulb title="Solution to 12"}
+This time the profit is the goal, so set $y = 5000$ instead of 0:
+
+$$
+\begin{aligned}
+5000 &= 8x - 600 \\
+5600 &= 8x && \text{add 600} \\
+700 &= x && \text{divide by 8}
+\end{aligned}
+$$
+
+It must sell **700 items** to make \$5,000. (If the answer had a decimal,
+you would round up, just like break-even.)
+:::
+
+## Key Points
+
+::: keypoints
+- Independent variable ($x$): the input you control. Dependent ($y$): the
+  output that depends on it.
+- In a linear model, the slope is the rate (a unit rate) and the y-intercept
+  is the starting value.
+- Profit: $y = mx + b$, where $m$ = sales price $-$ cost per item (net profit
+  per item) and $b$ = startup costs as a negative number.
+- Break-even: set $y = 0$ and solve. **Always round up.**
+:::

@@ -1,0 +1,252 @@
+---
+title: "4.5 - Exponential Growth and Decay"
+body-classes: chapter-page mastery
+---
+
+A savings account earns interest on its interest. A new car loses a chunk of
+its value every year. A viral video's views double every day. When something
+grows or shrinks by the same **percent** each time period, it follows an
+**exponential function**. **Exponential growth and decay are a mastery
+topic.**
+
+## Reading {.core time="7 min"}
+
+### Exponential functions
+
+In an **exponential function**, the input variable is in the **exponent**:
+
+$$
+f(t) = a(b)^t
+$$
+
+- $a$ is the **initial value**: the output when $t = 0$.
+- $b$ is the **base**, a positive number that decides growth or decay.
+- $t$ is time (years, hours, days, depending on the situation).
+
+### Growth or decay?
+
+- If $b > 1$, it's **exponential growth**. The growth rate is $r = b - 1$.
+- If $0 < b < 1$, it's **exponential decay**. The decay rate is $r = 1 - b$.
+
+| Function | Growth or decay, and because | Rate | Percentage |
+|---|---|---|---|
+| $f(t) = 1000(1.06)^t$ | Growth (because $1.06 > 1$) | $r = 1.06 - 1 = 0.06$ | 6% |
+| $f(t) = 912(0.84)^t$ | Decay (because $0.84 < 1$) | $r = 1 - 0.84 = 0.16$ | 16% |
+
+Growth examples: compound interest, population growth, things going viral.
+Decay examples: car values, medicine leaving the body, radioactive material.
+
+### Writing an exponential function
+
+1. Decide: growth or decay?
+2. Write the rate $r$ as a **decimal** ($6\% = 0.06$).
+3. Write the function.
+
+   Growth:
+   $$f(t) = a(1 + r)^t$$
+
+   Decay:
+   $$f(t) = a(1 - r)^t$$
+
+### Linear vs. exponential
+
+- **Linear** growth adds the **same amount** each period (slope).
+    - Simple interest is linear: $A(t) = P + Prt$.
+- **Exponential** growth multiplies by the **same factor** each period.
+    - Compound interest is exponential: $A(t) = P(1 + r)^t$.
+
+Over time, exponential growth always pulls ahead, and then it takes off.
+
+### Explore it
+
+Drag the base $b$ above and below 1. What happens at exactly $b = 1$? How
+does $a$ change the graph?
+
+::: {.exp-explorer a="100" b="1.10" tmax="20"}
+:::
+
+:::: cyu
+::: {.mc answer="3"}
+What is the decay rate of $f(t) = 50(0.93)^t$?
+
+- 0.93 [That's the base. The decay rate is $1 - b$.]{.fb}
+- 93 [That's the base written as a percent. The decay rate is $1 - b$.]{.fb}
+- 0.07
+
+::: explain
+$0.93 < 1$, so it's decay, with $r = 1 - 0.93 = 0.07$, so it decreases by 7% per period.
+:::
+:::
+::::
+
+## Worked Examples {.core time="8 min"}
+
+### Example 1: A collectible card
+
+The value in dollars of a rare trading card after $t$ years is
+$V(t) = 9.50(1.06)^t$.
+
+- **Initial value:** \$9.50.
+- **Growth or decay:** growth, because $1.06 > 1$.
+- **Rate:** $r = 1.06 - 1 = 0.06$, so it gains **6% per year**.
+- **Value in 10 years:** $V(10) = 9.50(1.06)^{10} \approx 9.50(1.7908)
+  \approx \$17.01$.
+
+### Example 2: Caffeine
+
+After drinking an energy drink, the caffeine in milligrams left in a
+person's body after $t$ hours is $C(t) = 160(0.92)^t$.
+
+- **Initial amount:** 160 mg.
+- **Growth or decay:** decay, because $0.92 < 1$.
+- **Rate:** $r = 1 - 0.92 = 0.08$, so it decreases by **8% per hour**.
+- **After 6 hours:** $C(6) = 160(0.92)^6 \approx 97.0$ mg.
+
+### Example 3: Writing the function
+
+Steve invests \$25,000 in an account that earns 2% interest compounded each
+year.
+
+- Growth, $a = 25{,}000$, $r = 0.02$: $\;A(t) = 25{,}000(1.02)^t$.
+- **After 30 years:** $A(30) = 25{,}000(1.02)^{30} \approx \$45{,}284.04$.
+- **Interest earned:** $\$45{,}284.04 - \$25{,}000 = \$20{,}284.04$.
+
+A new \$800 smartphone loses 25% of its value each year.
+
+- Decay, $a = 800$, $r = 0.25$: $\;V(t) = 800(1 - 0.25)^t = 800(0.75)^t$.
+- **After 4 years:** $V(4) = 800(0.75)^4 = \$253.13$.
+
+### Example 4: Simple vs. compound interest
+
+A bank offers two plans for a \$6,000 deposit:
+
+| Year | Plan 1 | Plan 2 |
+|---|---|---|
+| 0 | \$6,000.00 | \$6,000.00 |
+| 1 | \$6,210.00 | \$6,198.00 |
+| 2 | \$6,420.00 | \$6,402.53 |
+| 3 | \$6,630.00 | \$6,613.82 |
+
+- **Plan 1** adds the same \$210 every year: **simple** interest (linear).
+  $\frac{210}{6000} = 0.035$, so it's 3.5%: $A(t) = 6000 + 210t$.
+- **Plan 2** multiplies by the same factor: $\frac{6198}{6000} = 1.033$.
+  **Compound** interest (exponential) at 3.3%: $A(t) = 6000(1.033)^t$.
+- **After 10 years:** Plan 1 gives $6000 + 210(10) = \$8{,}100$. Plan 2 gives
+  $6000(1.033)^{10} \approx \$8{,}301.46$. The lower rate wins in the long
+  run, because it compounds.
+
+::: calc
+Use the exponent key (`^`, `yˣ`, or `xʸ`). For $9.50(1.06)^{10}$, type
+`9.50 × 1.06 ^ 10` and press enter. The calculator does the exponent first,
+just like the order of operations. **Don't round the base**, and don't
+multiply $9.50 \times 1.06$ first.
+:::
+
+::: watch
+- **Exponent first, then multiply.** $9.50(1.06)^{10}$ is not
+  $(10.07)^{10}$.
+- **Write the rate as a decimal.** 6% is 0.06, so $b = 1.06$, not 1.6 or
+  7.
+- **Decay subtracts from 1.** A 25% loss means $b = 0.75$, not 0.25.
+- **The rate is $b - 1$ or $1 - b$**, not $b$ itself. $b = 0.92$ means
+  $r = 1 - 0.92 = 0.08$, so it decreases by 8% per period.
+- **Linear adds; exponential multiplies.** Check a table: equal differences
+  → linear; equal ratios → exponential.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+Which function shows exponential **growth**?
+
+- $f(t) = 200(1.15)^t$
+- $f(t) = 200(0.85)^t$ [$0.85 < 1$, so this is decay.]{.fb}
+- $f(t) = 1.15t + 200$ [This is linear: $t$ isn't in the exponent.]{.fb}
+
+::: explain
+$b = 1.15 > 1$, so it's growth at 15%.
+:::
+:::
+
+::: {.mc answer="3"}
+A town of 5,000 people grows by 4% per year. Which function models the
+population after $t$ years?
+
+- $P(t) = 5000(0.04)^t$ [Growth means $1 + r$.]{.fb}
+- $P(t) = 5000(1.4)^t$ [4% is 0.04, so $b = 1.04$.]{.fb}
+- $P(t) = 5000(1.04)^t$
+
+::: explain
+Growth with $r = 0.04$: $P(t) = 5000(1 + 0.04)^t = 5000(1.04)^t$.
+:::
+:::
+
+::: {.mc answer="2"}
+A car worth \$20,000 loses 15% of its value each year. Which base $b$ should
+its function use?
+
+- $1.15$ [Losing value is decay, so subtract from 1.]{.fb}
+- $0.85$
+- $0.15$ [The car keeps 85% of its value each year.]{.fb}
+
+::: explain
+Decay: $b = 1 - 0.15 = 0.85$. So $V(t) = 20{,}000(0.85)^t$.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+Jada buys a used laptop for \$1,200. It loses 30% of its value every year.
+
+a. Is this growth or decay?
+   [ ]{.choice options="growth;decay" answer="decay"}
+b. The base is $b =$ [ ]{.num answer="0.7" tol="0.001"}
+c. The function is
+   [ ]{.choice options="V(t) = 1200(0.70)ᵗ;V(t) = 1200(0.30)ᵗ;V(t) = 1200(1.30)ᵗ;V(t) = 1200 − 0.30t" answer="V(t) = 1200(0.70)ᵗ"}
+d. The laptop's value after 3 years: \$[ ]{.num answer="411.60" tol="0.01"}
+e. A second laptop has $V(t) = 900(0.82)^t$. Its decay rate, as a decimal,
+   is $r =$ [ ]{.num answer="0.18" tol="0.001"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. Losing value is **decay**.
+b. $b = 1 - 0.30 = 0.70$.
+c. $V(t) = 1200(0.70)^t$.
+d. $V(3) = 1200(0.70)^3 = 1200(0.343) = \$411.60$.
+e. $r = 1 - 0.82 = 0.18$, so the laptop loses 18% of its value per year.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Choose growth or decay, then give the rate $r$ as a decimal.
+
+1. $f(t) = 350(1.15)^t$: [ ]{.choice options="growth;decay" answer="growth"}, $r =$ [ ]{.num answer="0.15" tol="0.0001"}
+2. $f(t) = 80(0.97)^t$: [ ]{.choice options="growth;decay" answer="decay"}, $r =$ [ ]{.num answer="0.03" tol="0.0001"}
+3. $f(t) = 1000(1.005)^t$: [ ]{.choice options="growth;decay" answer="growth"}, $r =$ [ ]{.num answer="0.005" tol="0.00001"}
+
+Evaluate. Round to 2 decimal places.
+
+4. Bacteria: $B(t) = 500(2)^t$ after $t$ hours. $B(5) =$ [ ]{.num answer="16000" tol="0.5"}
+5. Savings: \$4,000 at 3.5% compounded yearly, after 8 years:
+   \$[ ]{.num answer="5267.24" tol="0.01"}
+6. A \$32,000 car loses 15% per year. Its value after 5 years:
+   \$[ ]{.num answer="14198.57" tol="0.01"}
+7. A town of 12,500 grows 12% per year. Its population in 10 years, to the
+   nearest person: [ ]{.num answer="38823" tol="1"}
+8. A 200 mg dose of ibuprofen leaves the body at 15% per hour. The amount
+   left after 6 hours: [ ]{.num answer="75.43" tol="0.01"} mg
+9. A city of 8,400 shrinks by 2% per year. Which function models it?
+   [ ]{.choice options="P(t) = 8400(0.98)ᵗ;P(t) = 8400(1.02)ᵗ;P(t) = 8400(0.02)ᵗ;P(t) = 8400 − 0.02t" answer="P(t) = 8400(0.98)ᵗ"}
+10. A table goes 50, 60, 72, 86.4, ... Is it linear or exponential?
+    [ ]{.choice options="linear (adds 10 each time);exponential (multiplies by 1.2 each time)" answer="exponential (multiplies by 1.2 each time)"}
+
+## Key Points
+
+::: keypoints
+- $f(t) = a(b)^t$: $a$ is the initial value, $t$ is time.
+- $b > 1$: growth, rate $r = b - 1$. $0 < b < 1$: decay, rate $r = 1 - b$.
+- Write it: growth $a(1 + r)^t$, decay $a(1 - r)^t$, with $r$ as a decimal.
+- Linear adds the same **amount**. Exponential multiplies by the same
+  **factor**, so it eventually wins.
+:::

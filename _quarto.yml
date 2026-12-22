@@ -1,0 +1,75 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - data/
+    - assets/book.js
+    - assets/graph.js
+    - R/explorer.R
+    - assets/img/
+
+book:
+  title: "Math 0850 - Math Literacy"
+  subtitle: "An interactive eBook"
+  search: true
+  chapters:
+    - index.qmd
+    - part: unit-1.qmd
+      chapters:
+        - 1-1-integers.qmd
+        - 1-2-fractions.qmd
+        - 1-3-decimals-percents.qmd
+        - 1-4-exponents-sci-notation.qmd
+        - 1-5-order-of-operations.qmd
+        - 1-6-perimeter-area-volume.qmd
+        - 1-7-unit-rates.qmd
+        - 1-8-unit-conversions.qmd
+        - 1-review.qmd
+    - part: unit-2.qmd
+      chapters:
+        - 2-1-expressions.qmd
+        - 2-2-equations.qmd
+        - 2-3-inequalities.qmd
+        - 2-4-graphing-lines.qmd
+        - 2-5-slope.qmd
+        - 2-6-slope-intercept.qmd
+        - 2-7-linear-applications.qmd
+        - 2-8-pythagorean-distance.qmd
+        - 2-review.qmd
+    - part: unit-3.qmd
+      chapters:
+        - 3-1-intro-stats.qmd
+        - 3-2-probability.qmd
+        - 3-3-bar-pie.qmd
+        - 3-4-histograms-scatterplots.qmd
+        - 3-5-center.qmd
+        - 3-6-spread-normal.qmd
+        - 3-7-regression.qmd
+        - 3-review.qmd
+    - part: unit-4.qmd
+      chapters:
+        - 4-1-functions.qmd
+        - 4-2-quadratic-graphs.qmd
+        - 4-3-factoring-qf.qmd
+        - 4-4-quadratic-applications.qmd
+        - 4-5-exponential.qmd
+        - 4-6-logarithms.qmd
+        - 4-review.qmd
+    - part: "Reference"
+      chapters:
+        - formulas.qmd
+        - data-penguins.qmd
+        - data-explorer.qmd
+
+filters:
+  - assets/callouts.lua
+
+format:
+  live-html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    number-sections: false
+    include-after-body: assets/book-js.html
+
+engine: knitr

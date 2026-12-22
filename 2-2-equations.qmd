@@ -1,0 +1,264 @@
+---
+title: "2.2 - Solving Equations"
+body-classes: chapter-page mastery
+---
+
+How many hours did the mechanic work? How many months until you've paid off
+the phone? How many cookies does a business need to sell? Each question turns
+into an equation, and solving it gives the answer. **Solving equations is a
+mastery topic**, and you'll use it in almost every chapter from here on.
+
+## Reading {.core time="5 min"}
+
+### Vocabulary
+
+- An **equation** says two expressions are equal, using an $=$ sign:
+  $3x - 7 = 14$.
+- A **solution** is a value of the variable that makes the equation true.
+  $x = 7$ is a solution of $3x - 7 = 14$ because $3(7) - 7 = 14$.
+- **Solving** an equation means finding its solution.
+
+### The big idea: keep it balanced
+
+An equation is like a balanced scale. Whatever you do to one side, you must
+do to the other side. To get the variable alone, **undo** what's being done
+to it with the opposite operation:
+
+| If the variable is… | undo it by… | Example |
+|---|---|---|
+| added to | subtracting | $x + 12 = 75 \;\to\; x = 75 - 12 = 63$ |
+| subtracted from | adding | $x - 4 = 9 \;\to\; x = 9 + 4 = 13$ |
+| multiplied by | dividing | $4x = 20 \;\to\; x = \frac{20}{4} = 5$ |
+| divided by | multiplying | $\frac{x}{3} = 7 \;\to\; x = 7 \cdot 3 = 21$ |
+
+### The steps
+
+1. **Simplify each side.** Distribute and combine like terms.
+2. **Get the variable terms on one side** by adding or subtracting.
+3. **Get the constants on the other side** by adding or subtracting.
+4. **Divide** both sides by the coefficient of the variable.
+5. **Check** by putting your answer back into the original equation.
+
+:::: cyu
+::: {.mc answer="1"}
+Is $x = 3$ a solution of $2x + 5 = 11$?
+
+- Yes, because $2(3) + 5 = 11$.
+- No, because $2 + 3 + 5 = 10$. [$2x$ means $2 \cdot x$, not $2 + x$.]{.fb}
+- You can't tell without solving. [You can always check a value by substituting it.]{.fb}
+
+::: explain
+Substitute: $2(3) + 5 = 6 + 5 = 11$. The two sides match, so $x = 3$ is a
+solution.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Two steps
+
+$$
+\begin{aligned}
+3x - 7 &= 14 \\
+3x &= 21 && \text{add 7 to both sides} \\
+x &= 7 && \text{divide both sides by 3}
+\end{aligned}
+$$
+
+Check: $3(7) - 7 = 21 - 7 = 14$ ✓
+
+### Example 2: Variables on both sides
+
+$$
+\begin{aligned}
+5x + 4 &= 2x - 11 \\
+3x + 4 &= -11 && \text{subtract } 2x \text{ from both sides} \\
+3x &= -15 && \text{subtract 4 from both sides} \\
+x &= -5 && \text{divide both sides by 3}
+\end{aligned}
+$$
+
+Check: $5(-5) + 4 = -21$ and $2(-5) - 11 = -21$ ✓
+
+### Example 3: Distributing first
+
+$$
+\begin{aligned}
+2(x - 3) + 4 &= 12 \\
+2x - 6 + 4 &= 12 && \text{distribute} \\
+2x - 2 &= 12 && \text{combine like terms} \\
+2x &= 14 && \text{add 2} \\
+x &= 7 && \text{divide by 2}
+\end{aligned}
+$$
+
+### Example 4: A negative coefficient
+
+$$
+\begin{aligned}
+10 - x &= 4 \\
+-x &= -6 && \text{subtract 10} \\
+x &= 6 && \text{divide by } -1
+\end{aligned}
+$$
+
+$-x$ means $-1 \cdot x$, so the last step divides both sides by $-1$.
+
+### Example 5: Fractions
+
+$$
+\begin{aligned}
+\frac{x}{4} + 2 &= 5 \\
+\frac{x}{4} &= 3 && \text{subtract 2} \\
+x &= 12 && \text{multiply both sides by 4}
+\end{aligned}
+$$
+
+Check: $\frac{12}{4} + 2 = 3 + 2 = 5$ ✓
+
+When the variable is multiplied by a fraction, multiply both sides by its
+**reciprocal** (the flipped fraction):
+
+$$
+\begin{aligned}
+\frac{2}{3}x &= 10 \\
+\frac{3}{2} \cdot \frac{2}{3}x &= \frac{3}{2} \cdot 10 && \text{multiply both sides by } \tfrac{3}{2} \\
+x &= 15
+\end{aligned}
+$$
+
+Check: $\frac{2}{3}(15) = 10$ ✓
+
+### Example 6: A real-world equation
+
+A gym charges a \$30 sign-up fee plus \$19.99 per month. So far you've paid
+\$249.89. How many months have you been a member?
+
+Let $x$ be the number of months. The total paid is the fee plus the monthly
+cost:
+
+$$
+\begin{aligned}
+30 + 19.99x &= 249.89 \\
+19.99x &= 219.89 && \text{subtract 30} \\
+x &= 11 && \text{divide by 19.99}
+\end{aligned}
+$$
+
+You've been a member for **11 months**.
+
+::: watch
+- **Do the same thing to both sides.** Subtracting 7 from only one side breaks
+  the balance.
+- **Undo with the opposite operation.** In $x + 5 = 12$, subtract 5. Adding
+  5 gives $x = 17$, which is wrong.
+- **Distribute to every term.** $2(x - 3)$ is $2x - 6$, not $2x - 3$.
+- **Watch the sign of the term you move.** In $5x + 4 = 2x - 11$, you
+  subtract $2x$ from both sides. The left side becomes $3x + 4$, not $7x + 4$.
+- **$-x = 6$ means $x = -6$.** Don't stop with a negative sign in front of
+  the variable.
+- **Check your answer.** It takes 30 seconds and catches most mistakes.
+:::
+
+::: calc
+Use your calculator for the arithmetic, like $219.89 \div 19.99$, but do the
+algebra steps by hand. To check, type the original equation's left side with
+your answer in parentheses, like `5*(-5) + 4`, and then the right side.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+Solve $4x + 9 = 1$.
+
+- $x = 2.5$ [You added 9 instead of subtracting it.]{.fb}
+- $x = -2$
+- $x = 2$ [$1 - 9 = -8$, so the answer is negative.]{.fb}
+
+::: explain
+Subtract 9: $4x = -8$. Divide by 4: $x = -2$.
+:::
+:::
+
+::: {.mc answer="3"}
+A student solves $6x - 4 = 2x + 20$ and starts with $8x - 4 = 20$. What went
+wrong?
+
+- Nothing. That's the right first step. [Check the sign of the $2x$ term.]{.fb}
+- They should have added 4 first. [Adding 4 first is fine, but that's not the mistake here.]{.fb}
+- They added $2x$ to the left side. To move $2x$, subtract it: $4x - 4 = 20$.
+
+::: explain
+Subtract $2x$ from both sides: $4x - 4 = 20$. Then $4x = 24$, so $x = 6$.
+:::
+:::
+
+::: {.mc answer="1"}
+Solve $3(x + 5) = 2x + 11$.
+
+- $x = -4$
+- $x = 26$ [Distribute first: $3x + 15$. Then subtract 15, don't add it.]{.fb}
+- $x = 4$ [Check the sign: $11 - 15 = -4$.]{.fb}
+
+::: explain
+$3x + 15 = 2x + 11$, so $x + 15 = 11$, so $x = -4$.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+Solve $4(x + 2) - 3 = 2x + 15$.
+
+a. Distribute and combine like terms on the left side:
+   $4x + \square = 2x + 15$, where the box is [ ]{.num answer="5" hint="4(x + 2) = 4x + 8. Then 8 - 3."}
+b. Subtract $2x$ from both sides: $\square\, x + 5 = 15$, where the box is
+   [ ]{.num answer="2"}
+c. Finish solving: $x =$ [ ]{.num answer="5"}
+d. Check: what does each side equal when you substitute your answer?
+   [ ]{.num answer="25"}
+
+::: gated
+::: {.bulb title="Full solution"}
+$$
+\begin{aligned}
+4(x + 2) - 3 &= 2x + 15 \\
+4x + 8 - 3 &= 2x + 15 \\
+4x + 5 &= 2x + 15 \\
+2x + 5 &= 15 \\
+2x &= 10 \\
+x &= 5
+\end{aligned}
+$$
+
+Check: left side $4(5 + 2) - 3 = 28 - 3 = 25$. Right side
+$2(5) + 15 = 25$. ✓
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+1. $x - 9 = -4$: $\;x =$ [ ]{.num answer="5"}
+2. $-6x = 42$: $\;x =$ [ ]{.num answer="-7"}
+3. $2x + 9 = 1$: $\;x =$ [ ]{.num answer="-4"}
+4. $7 - 3x = 22$: $\;x =$ [ ]{.num answer="-5" hint="Subtract 7 first: -3x = 15."}
+5. $6x - 4 = 2x + 20$: $\;x =$ [ ]{.num answer="6"}
+6. $5 - (x - 2) = 10$: $\;x =$ [ ]{.num answer="-3" hint="5 - x + 2 = 10, so 7 - x = 10."}
+7. $\frac{x}{5} - 3 = 1$: $\;x =$ [ ]{.num answer="20"}
+8. $\frac{3}{4}x = 12$: $\;x =$ [ ]{.num answer="16"}
+9. $0.25x + 12 = 20$: $\;x =$ [ ]{.num answer="32"}
+10. $2x + 3(x - 4) = 18$: $\;x =$ [ ]{.num answer="6"}
+11. A ride costs \$2.50 plus \$1.75 per mile. Your ride cost \$23.50. How
+    many miles was it? [ ]{.num answer="12"} miles
+12. A plumber charges a \$65 house-call fee plus \$50 per hour. The bill was
+    \$290. How many hours did the plumber work? [ ]{.num answer="4.5"} hours
+
+## Key Points
+
+::: keypoints
+- Whatever you do to one side of an equation, do to the other side.
+- Undo operations with their opposites: add/subtract, multiply/divide.
+- Steps: simplify each side, gather the variable terms, gather the constants,
+  divide by the coefficient.
+- Always check your answer in the original equation.
+:::

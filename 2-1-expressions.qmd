@@ -1,0 +1,259 @@
+---
+title: "2.1 - Algebraic Expressions"
+body-classes: chapter-page
+---
+
+Algebra uses letters to stand for numbers that can change: the hours you
+work, the number of items a business sells, the radius of a circle. This
+chapter is about **expressions**: how to plug numbers into them, and how to
+simplify them so they're easier to use. Every equation you solve in this unit
+starts with these skills.
+
+## Reading {.core time="7 min"}
+
+### Vocabulary
+
+- A **constant** is a number that doesn't change, like $2$, $1.7$, or $\pi$.
+- A **variable** is a letter that stands for a quantity that can change. In
+  $A = \pi r^2$, $A$ and $r$ are variables.
+- An **expression** is a combination of numbers, variables, and operations
+  with **no equals sign**, like $2.5x$ or $4x + y - z^2$.
+- **Terms** are the pieces of an expression separated by $+$ or $-$. The
+  expression $4x + y - z^2$ has three terms: $4x$, $y$, and $-z^2$.
+- A **coefficient** is the number multiplying a variable. In $2.5x$ the
+  coefficient is $2.5$. In $x^2$ the coefficient is $1$, and in $-x$ it's
+  $-1$.
+
+### Evaluating an expression
+
+**Evaluating** means replacing each variable with a number and then
+calculating, using the order of operations. **Put the number in parentheses**
+when you substitute, especially if it's negative.
+
+$$\text{Evaluate } x^2 - 2x \text{ for } x = -3: \quad (-3)^2 - 2(-3) = 9 + 6 = 15$$
+
+### Like terms
+
+In Chapter 1.1, like terms counted the same kind of thing in the same units.
+With variables, **like terms** have exactly the same variables with the same
+exponents. $3x + 5x = 8x$, but $3x + 5x^2$ can't be combined. Only like terms
+can be added or subtracted: add their coefficients and keep the variable
+part.
+
+| Like terms | Not like terms |
+|---|---|
+| $3x$ and $-7x$ | $3x$ and $3y$ (different variables) |
+| $2x^2$ and $5x^2$ | $2x^2$ and $5x$ (different powers) |
+| $4xy$ and $xy$ | $4xy$ and $4x$ |
+
+$$3x + 5x = 8x \qquad\qquad 3x + 5y \text{ stays } 3x + 5y$$
+
+### The distributive property
+
+To multiply a number by a group in parentheses, multiply it by **every** term
+inside:
+
+$$a(b + c) = ab + ac \qquad\qquad 5(2x + 3) = 10x + 15$$
+
+When you **subtract** a whole group in parentheses, the sign of **every** term
+inside changes. It's like distributing $-1$:
+
+$$-(3x - 5y - 8) = -3x + 5y + 8$$
+
+:::: cyu
+::: {.mc answer="3"}
+Which pair are like terms?
+
+- $4x$ and $4x^2$ [Same variable, but different powers.]{.fb}
+- $6x$ and $6y$ [Different variables.]{.fb}
+- $-2xy$ and $9xy$
+- $5$ and $5x$ [One is a constant and one has a variable.]{.fb}
+
+::: explain
+$-2xy$ and $9xy$ have exactly the same variable part, $xy$, so they combine
+to $7xy$.
+:::
+:::
+::::
+
+### Exponent rules with variables
+
+The exponent rules from Chapter 1.4 work the same way with variables, plus
+three new rules for powers of powers, products, and quotients.
+
+| Rule | In symbols | Example |
+|---|---|---|
+| Product rule | $a^m \cdot a^n = a^{m+n}$ | $x^3 \cdot x^4 = x^7$ |
+| Quotient rule | $\frac{a^m}{a^n} = a^{m-n}$ | $\frac{y^9}{y^3} = y^6$ |
+| Power of a power | $(a^m)^n = a^{mn}$ | $(x^2)^3 = x^6$ |
+| Power of a product | $(ab)^m = a^m b^m$ | $(2x)^3 = 2^3 x^3 = 8x^3$ |
+| Power of a quotient | $\left(\frac{a}{b}\right)^m = \frac{a^m}{b^m}$ | $\left(\frac{x}{3}\right)^2 = \frac{x^2}{9}$ |
+| Negative exponent | $a^{-m} = \frac{1}{a^m}$ | $x^{-2} = \frac{1}{x^2}$ |
+
+:::: cyu
+::: {.mc answer="2"}
+Simplify $(x^4)^2$.
+
+- $x^6$ [That's the product rule. For a power of a power, multiply the exponents.]{.fb}
+- $x^8$
+- $2x^4$ [The exponent 2 means multiply $x^4$ by itself, not by 2.]{.fb}
+
+::: explain
+$(x^4)^2 = x^4 \cdot x^4 = x^{4+4} = x^8$. The shortcut: multiply the
+exponents, $4 \cdot 2 = 8$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Evaluating expressions
+
+a. $3x + 5$ for $x = 4$: $\; 3(4) + 5 = 12 + 5 = 17$
+b. $-x^2$ for $x = 5$: $\; -(5)^2 = -25$. The exponent comes before the
+   negative sign.
+c. $5a - 2b$ for $a = 3$ and $b = -4$: $\; 5(3) - 2(-4) = 15 + 8 = 23$
+d. The formula $F = 1.8C + 32$ converts Celsius to Fahrenheit. For
+   $C = 20$: $\; F = 1.8(20) + 32 = 36 + 32 = 68$°F.
+
+### Example 2: Combining like terms
+
+a. $3x + 5y + 6 - x - 8$. Group the like terms: $(3x - x) + 5y + (6 - 8)$,
+   which is $2x + 5y - 2$.
+b. $7x^2y - 6x^2 + 5xy^2 - 2x^2y$. Only $7x^2y$ and $-2x^2y$ are like terms:
+   $5x^2y - 6x^2 + 5xy^2$.
+c. Adding groups: $(6x + 8y - 3) + (-3x + 4y + 8) = 3x + 12y + 5$
+d. Subtracting groups: change every sign in the second group, then combine.
+   $$(5x + 4y + 4) - (3x - 5y - 8) = 5x + 4y + 4 - 3x + 5y + 8 = 2x + 9y + 12$$
+
+### Example 3: Distributing
+
+a. $5(2x + 3) = 10x + 15$
+b. $6(3y - 4) = 18y - 24$
+c. $-2(x - 7) = -2x + 14$. A negative times a negative is positive.
+d. $4(x + 2) - 3(x - 1) = 4x + 8 - 3x + 3 = x + 11$
+
+### Example 4: Exponent rules with variables
+
+a. $(3x^2)(4x^5)$: multiply the numbers and add the exponents: $12x^7$.
+b. $\frac{10y^8}{2y^3}$: divide the numbers and subtract the exponents:
+   $5y^5$.
+c. $(2x)^3 = 2^3 x^3 = 8x^3$. The 2 gets cubed too.
+d. $(x^3)^4 = x^{12}$ (multiply the exponents).
+
+::: watch
+- **Distribute to every term.** $3(x + 4) = 3x + 12$, not $3x + 4$.
+- **When subtracting a group, change every sign inside.**
+  $10 - (x - 2) = 10 - x + 2 = 12 - x$. Changing only the first sign is the
+  most common mistake in this chapter.
+- **Use parentheses when you substitute.** For $x = -3$, $x^2$ is
+  $(-3)^2 = 9$, not $-3^2 = -9$.
+- **Only combine like terms.** $3x + 2y$ is already simplified. It is not
+  $5xy$. And $x + x^2$ is not $2x^3$.
+- **Add exponents when multiplying, multiply them for a power of a power.**
+  $x^3 \cdot x^4 = x^7$, but $(x^3)^4 = x^{12}$.
+- **A power of a product affects every factor.** $(2x)^3 = 8x^3$, not $2x^3$.
+:::
+
+::: calc
+To check an evaluation, type the expression with the number in parentheses:
+for $x^2 - 2x$ at $x = -3$, type `(-3)^2 - 2*(-3)`. To check a
+simplification, evaluate the original and your simplified answer at the same
+number, like $x = 2$. If they match, you probably simplified correctly.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+Simplify $2(x + 5) - (x - 3)$.
+
+- $x + 7$ [You changed only the first sign. $-(x - 3) = -x + 3$.]{.fb}
+- $x + 13$
+- $3x + 13$ [Subtracting the group gives $-x$, not $+x$.]{.fb}
+
+::: explain
+$2x + 10 - x + 3 = x + 13$.
+:::
+:::
+
+::: {.mc answer="1"}
+Evaluate $x^2 + 4x$ for $x = -5$.
+
+- $5$
+- $-45$ [$(-5)^2$ is positive 25.]{.fb}
+- $45$ [$4(-5) = -20$, so you subtract 20.]{.fb}
+
+::: explain
+$(-5)^2 + 4(-5) = 25 - 20 = 5$.
+:::
+:::
+
+::: {.mc answer="3"}
+Simplify $(3x^2)^2$.
+
+- $3x^4$ [The 3 is squared too.]{.fb}
+- $6x^4$ [Squaring 3 gives 9, not 6.]{.fb}
+- $9x^4$
+
+::: explain
+$(3x^2)^2 = 3^2 (x^2)^2 = 9x^4$.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+Simplify $3(2x - 5) - (x - 4)$, then evaluate it.
+
+a. Distribute the 3. $3(2x - 5) = \square\, x + \square$, where the boxes are
+   [ ]{.num answer="6"} and [ ]{.num answer="-15"}
+b. Subtract the second group. $-(x - 4) = -x + \square$, where the box is
+   [ ]{.num answer="4" hint="Subtracting a group changes the sign of every term inside."}
+c. Combine like terms. The simplified expression is $\square\, x + \square$,
+   where the boxes are [ ]{.num answer="5"} and [ ]{.num answer="-11"}
+d. Evaluate the simplified expression for $x = 2$: [ ]{.num answer="-1"}
+e. Check: evaluate the **original** expression for $x = 2$. Do you get the
+   same answer? [ ]{.choice options="Yes;No" answer="Yes"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $3(2x - 5) = 6x - 15$
+b. $-(x - 4) = -x + 4$
+c. $6x - 15 - x + 4 = 5x - 11$
+d. $5(2) - 11 = 10 - 11 = -1$
+e. $3(2 \cdot 2 - 5) - (2 - 4) = 3(-1) - (-2) = -3 + 2 = -1$. Yes, they match,
+   which is a good sign the simplification is right.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+**Evaluate.**
+
+1. $2x^2 - 3x + 1$ for $x = -2$: [ ]{.num answer="15"}
+2. $\frac{a + b}{2}$ for $a = 7$ and $b = -3$: [ ]{.num answer="2"}
+3. $A = \pi r^2$ for $r = 3$ (round to the nearest hundredth): [ ]{.num answer="28.27" tol="0.006"}
+
+**Simplify.** Pick the simplified expression.
+
+4. $4x + 7 - 2x + 3$: [ ]{.choice options="2x + 10;6x + 10;12x;2x + 4" answer="2x + 10"}
+5. $5(3y - 2)$: [ ]{.choice options="15y - 2;15y - 10;8y - 7;15y + 10" answer="15y - 10"}
+6. $-4(x - 6)$: [ ]{.choice options="-4x - 24;-4x + 24;-4x - 6;4x + 24" answer="-4x + 24"}
+7. $(8x + 3) - (5x - 2)$: [ ]{.choice options="3x + 1;3x + 5;13x + 1;3x - 5" answer="3x + 5"}
+8. $2(x + 4) + 3(x - 1)$: [ ]{.choice options="5x + 3;5x + 5;5x + 11;6x + 5" answer="5x + 5"}
+9. $x^5 \cdot x^3$: [ ]{.choice options="x⁸;x¹⁵;2x⁸;x²" answer="x⁸"}
+10. $(x^5)^3$: [ ]{.choice options="x⁸;x¹⁵;3x⁵;x¹²⁵" answer="x¹⁵"}
+11. $(2y^3)(5y^4)$: [ ]{.choice options="7y⁷;10y⁷;10y¹²;7y¹²" answer="10y⁷"}
+12. $(4x)^2$: [ ]{.choice options="4x²;8x²;16x²;16x" answer="16x²"}
+
+## Key Points
+
+::: keypoints
+- Evaluate by substituting each number **in parentheses**, then follow the
+  order of operations.
+- Combine only like terms (same variables, same powers) by adding the
+  coefficients.
+- Distribute to **every** term in the parentheses.
+- Subtracting a group changes the sign of **every** term in it.
+- Exponent rules: add exponents when multiplying, subtract when dividing,
+  multiply for a power of a power.
+:::

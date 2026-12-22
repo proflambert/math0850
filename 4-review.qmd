@@ -1,0 +1,225 @@
+---
+title: "Unit 4 Review"
+---
+
+A mix of questions from every chapter in Unit 4, deliberately in no
+particular order. Part of the skill is recognizing **which idea** a question
+is about. Each question shows its chapter after you answer.
+
+Most of the Unit 4 test comes from the four **mastery topics**, so most of
+these questions do too:
+
+- Function notation and evaluating functions ([4.1](4-1-functions.qmd))
+- Graphing quadratic functions ([4.2](4-2-quadratic-graphs.qmd))
+- Quadratic applications ([4.4](4-4-quadratic-applications.qmd))
+- Exponential growth and decay ([4.5](4-5-exponential.qmd))
+
+The test also has a few questions from the other chapters: factoring and the
+quadratic formula (4.3) and logarithms (4.6).
+
+## Mixed Practice
+
+::: {.mc answer="2"}
+For $f(x) = x^2 - 3x + 2$, find $f(-2)$.
+
+- $0$ [$(-2)^2 = 4$ and $-3(-2) = +6$.]{.fb}
+- $12$
+- $-8$ [Square with parentheses: $(-2)^2 = +4$.]{.fb}
+
+::: explain
+*Chapter 4.1.* $f(-2) = (-2)^2 - 3(-2) + 2 = 4 + 6 + 2 = 12$.
+:::
+:::
+
+::: {.mc answer="3"}
+What is the vertex of $f(x) = x^2 - 8x + 10$?
+
+- $(8, 10)$ [Use $x = \frac{-b}{2a}$.]{.fb}
+- $(-4, 58)$ [$-b$ is $-(-8) = 8$, so $x = 4$.]{.fb}
+- $(4, -6)$
+
+::: explain
+*Chapter 4.2.* $x = \frac{8}{2} = 4$, and $f(4) = 16 - 32 + 10 = -6$.
+:::
+:::
+
+::: {.mc answer="1"}
+A ball's height is $h(t) = -16t^2 + 64t + 3$ feet. What is its maximum
+height?
+
+- 67 feet
+- 2 feet [2 seconds is **when** it's highest. Evaluate $h(2)$.]{.fb}
+- 3 feet [That's the starting height.]{.fb}
+
+::: explain
+*Chapter 4.4.* $t = \frac{-64}{-32} = 2$, and $h(2) = -64 + 128 + 3 = 67$
+feet.
+:::
+:::
+
+::: {.mc answer="2"}
+What is the growth rate of $f(t) = 450(1.08)^t$?
+
+- 1.08 [That's the base. The rate is $b - 1$.]{.fb}
+- 0.08
+- 108 [That's the base written as a percent. The rate is $b - 1$.]{.fb}
+
+::: explain
+*Chapter 4.5.* $r = 1.08 - 1 = 0.08$, so it grows by 8% per period.
+:::
+:::
+
+::: {.mc answer="3"}
+Which relation is **not** a function?
+
+- $\{(1, 4), (2, 4), (3, 4)\}$ [Repeated outputs are fine.]{.fb}
+- $\{(0, 1), (1, 2), (2, 3)\}$ [Each input appears once.]{.fb}
+- $\{(5, 1), (6, 2), (5, 3)\}$
+
+::: explain
+*Chapter 4.1.* The input 5 has two outputs, 1 and 3.
+:::
+:::
+
+::: {.mc answer="4"}
+A \$15,000 boat loses 12% of its value each year. Which function gives its
+value after $t$ years?
+
+- $V(t) = 15{,}000(1.12)^t$ [Losing value is decay: $1 - r$.]{.fb}
+- $V(t) = 15{,}000(0.12)^t$ [The boat keeps 88% of its value each year.]{.fb}
+- $V(t) = 15{,}000 - 0.12t$ [A percent loss each year is exponential, not linear.]{.fb}
+- $V(t) = 15{,}000(0.88)^t$
+
+::: explain
+*Chapter 4.5.* Decay with $r = 0.12$: $b = 1 - 0.12 = 0.88$.
+:::
+:::
+
+::: {.mc answer="1"}
+Does $f(x) = -0.5x^2 + 4x - 1$ open up or down?
+
+- Down, so the vertex is a maximum
+- Up, so the vertex is a minimum [$a = -0.5$ is negative.]{.fb}
+- Down, so the vertex is a minimum [When it opens down, the vertex is the top.]{.fb}
+
+::: explain
+*Chapter 4.2.* $a$ is negative, so the parabola opens down and the vertex is
+a maximum.
+:::
+:::
+
+::: {.mc answer="2"}
+What are the zeros of $f(x) = x^2 - x - 12$?
+
+- $x = 4$ and $x = 3$ [$4 \times 3 = 12$, but we need $-12$.]{.fb}
+- $x = 4$ and $x = -3$
+- $x = -4$ and $x = 3$ [$(x + 4)(x - 3) = x^2 + x - 12$. Check the middle sign.]{.fb}
+
+::: explain
+*Chapter 4.3.* $(x - 4)(x + 3) = 0$, so $x = 4$ or $x = -3$.
+:::
+:::
+
+::: {.mc answer="3"}
+A rocket's height is $h(t) = -16t^2 + 80t$. Solving $h(t) = 0$ gives
+$t = 0$ and $t = 5$. What does $t = 5$ mean?
+
+- The rocket reaches its highest point after 5 seconds. [The top is at the vertex, $t = 2.5$.]{.fb}
+- The rocket is 5 feet high. [$t$ is time, not height.]{.fb}
+- The rocket lands after 5 seconds.
+
+::: explain
+*Chapter 4.4.* $h(t) = 0$ means the height is 0: launch at $t = 0$, landing
+at $t = 5$.
+:::
+:::
+
+::: {.mc answer="1"}
+\$2,000 is invested at 6% compounded yearly. What is it worth after 10
+years?
+
+- \$3,581.70
+- \$3,200.00 [That's simple interest. Compound interest uses $2000(1.06)^{10}$.]{.fb}
+- \$2,120.00 [That's after 1 year.]{.fb}
+
+::: explain
+*Chapter 4.5.* $2000(1.06)^{10} \approx 2000(1.79085) \approx \$3{,}581.70$.
+:::
+:::
+
+::: {.mc answer="2"}
+For $f(x) = 5x - 2$, find $x$ when $f(x) = 23$.
+
+- $113$ [That's $f(23)$. Here 23 is the output.]{.fb}
+- $5$
+- $4.2$ [Add 2 first: $5x = 25$.]{.fb}
+
+::: explain
+*Chapter 4.1.* $5x - 2 = 23$, so $5x = 25$ and $x = 5$.
+:::
+:::
+
+::: {.mc answer="3"}
+What is the y-intercept of $f(x) = -3x^2 + 6x - 7$?
+
+- $(0, -3)$ [Set $x = 0$. Only $c$ is left.]{.fb}
+- $(1, -4)$ [That's the vertex.]{.fb}
+- $(0, -7)$
+
+::: explain
+*Chapter 4.2.* $f(0) = -7$, so the y-intercept is $(0, -7)$.
+:::
+:::
+
+::: {.mc answer="4"}
+Solve $3^x = 50$.
+
+- $x \approx 16.67$ [That's $50 \div 3$.]{.fb}
+- $x \approx 0.28$ [That's $\frac{\log 3}{\log 50}$. The 50 goes on top.]{.fb}
+- $x \approx 1.22$ [That's $\log \frac{50}{3}$. Take each log first.]{.fb}
+- $x \approx 3.56$
+
+::: explain
+*Chapter 4.6.* $x = \frac{\log 50}{\log 3} \approx 3.56$.
+:::
+:::
+
+::: {.mc answer="1"}
+A company's profit is $P(x) = -3x^2 + 120x - 600$ dollars when it charges
+$x$ dollars. Which sentence interprets the vertex, $(20, 600)$?
+
+- Charging \$20 gives the maximum profit of \$600.
+- Charging \$600 gives a profit of \$20. [The input is the price, $x = 20$.]{.fb}
+- The company breaks even at \$20. [Break-even is where $P = 0$, the x-intercepts.]{.fb}
+
+::: explain
+*Chapter 4.4.* The vertex of a downward parabola is the maximum: at a price
+of \$20, profit reaches its maximum of \$600.
+:::
+:::
+
+::: {.mc answer="2"}
+The caffeine in a person's body is $C(t) = 200(0.88)^t$ mg after $t$ hours.
+How much is left after 4 hours?
+
+- 104 mg [That's $200 - 4(24)$: a linear drop. Use the exponent.]{.fb}
+- About 119.9 mg
+- About 599.7 mg [$0.88^4$ is less than 1, so the amount shrinks.]{.fb}
+
+::: explain
+*Chapter 4.5.* $200(0.88)^4 \approx 200(0.5997) \approx 119.9$ mg.
+:::
+:::
+
+::: {.mc answer="3"}
+Using the quadratic formula on $x^2 + 4x - 6 = 0$, what is
+$b^2 - 4ac$?
+
+- $-8$ [$-4(1)(-6) = +24$.]{.fb}
+- $16$ [Include $-4ac$: $-4(1)(-6) = 24$.]{.fb}
+- $40$
+
+::: explain
+*Chapter 4.3.* $4^2 - 4(1)(-6) = 16 + 24 = 40$.
+:::
+:::

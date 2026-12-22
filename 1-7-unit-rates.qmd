@@ -1,0 +1,200 @@
+---
+title: "1.7 - Unit Rates"
+body-classes: chapter-page
+---
+
+Which is the better deal, the big bottle or the small one? Is your car's gas
+mileage normal? How much does it cost to make one burrito for your food
+truck? Each of these questions is answered with a **unit rate**. Unit rates
+are also the first step of your business project.
+
+## Reading {.core time="5 min"}
+
+A **rate** is a fraction that compares two quantities, with their units.
+*Example:* Maria earned \$160 in an 8-hour shift: $\frac{\$160}{8 \text{ hr}}$.
+
+A **unit rate** is a rate where the bottom number is 1.
+*Example:* Maria earns $\frac{\$20}{1 \text{ hr}}$, or \$20 per hour.
+
+**How to make a unit rate:**
+
+1. Write a fraction with the numbers and units. The word **per** tells you
+   what goes on the bottom: "dollars per ounce" means $\frac{\text{dollars}}{\text{ounces}}$.
+2. Divide the top by the bottom.
+
+$$\frac{\$160}{8 \text{ hr}} = \frac{160 \div 8}{8 \div 8} = \frac{\$20}{1 \text{ hr}}$$
+
+**Three common uses:**
+
+- **Gas mileage** (miles per gallon) tells you if your car is running well.
+- **Average speed** (miles per hour, feet per second).
+- **Unit price** (dollars per ounce, dollars per slice) lets you compare
+  different sizes fairly. The lower unit price is the better deal.
+
+:::: cyu
+::: {.mc answer="1"}
+You want the unit price of cereal in **dollars per ounce**. What goes on the
+bottom of the fraction?
+
+- The number of ounces
+- The price in dollars [The thing after "per" goes on the bottom.]{.fb}
+- 1 [You end with 1 on the bottom, but you start with the ounces there.]{.fb}
+
+::: explain
+"Dollars per ounce" means $\frac{\text{dollars}}{\text{ounces}}$. Then divide
+to get the cost of 1 ounce.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Gas mileage
+
+A driver fills the tank with 15.119 gallons of gas. The trip counter shows
+494 miles since the last fill-up. What was the gas mileage?
+
+$$\frac{494 \text{ miles}}{15.119 \text{ gallons}} \approx \frac{32.67 \text{ miles}}{1 \text{ gallon}}$$
+
+That's **32.67 miles per gallon**, about what the car advertises (32 mpg on
+the highway). If the number were much lower, it could be a clue that
+something is wrong with the car.
+
+### Example 2: Average speed
+
+a. You drive 274.4 miles in 3.5 hours:
+   $\frac{274.4 \text{ mi}}{3.5 \text{ hr}} = \frac{78.4 \text{ mi}}{1 \text{ hr}}$, or 78.4 miles per hour.
+b. You run 100 yards (300 feet) in 12.5 seconds:
+   $\frac{300 \text{ ft}}{12.5 \text{ s}} = \frac{24 \text{ ft}}{1 \text{ s}}$, or 24 feet per second.
+
+### Example 3: Which size is the better deal?
+
+Dr. Pepper at the Ephraim Walmart:
+
+| Size | Price | Unit price (dollars per ounce) |
+|---|---|---|
+| 1.25 liter (42.2 oz) | \$1.48 | $\frac{\$1.48}{42.2 \text{ oz}} \approx \frac{\$0.0351}{1 \text{ oz}}$ |
+| 2 liter (67.6 oz) | \$1.98 | $\frac{\$1.98}{67.6 \text{ oz}} \approx \frac{\$0.0293}{1 \text{ oz}}$ |
+| 24-pack of 12-oz cans (288 oz) | \$11.68 | $\frac{\$11.68}{288 \text{ oz}} \approx \frac{\$0.0406}{1 \text{ oz}}$ |
+
+The **2-liter** has the lowest price per ounce, so it's the best deal. Notice
+that we kept 4 decimal places. Rounding to the nearest cent would make all
+three look like \$0.03 or \$0.04.
+
+### Example 4: It depends on the unit
+
+Two loaves of white bread:
+
+| Bread | Price | Per ounce | Per slice |
+|---|---|---|---|
+| Sara Lee, 20 oz, 20 slices | \$2.62 | $\frac{\$2.62}{20 \text{ oz}} = \frac{\$0.131}{1 \text{ oz}}$ | $\frac{\$2.62}{20 \text{ slices}} = \frac{\$0.131}{1 \text{ slice}}$ |
+| Grandma Sycamore, 24 oz, 19 slices | \$2.98 | $\frac{\$2.98}{24 \text{ oz}} \approx \frac{\$0.124}{1 \text{ oz}}$ | $\frac{\$2.98}{19 \text{ slices}} \approx \frac{\$0.157}{1 \text{ slice}}$ |
+
+Grandma Sycamore costs less **per ounce**, but Sara Lee costs less **per
+slice**. If you make sandwiches, you care about slices. The "best deal"
+depends on what you're actually buying.
+
+### Example 5: The cost to make one item
+
+You're pricing a burrito for a food truck. Tortillas cost \$3.98 for a pack
+of 10:
+
+$$\frac{\$3.98}{10 \text{ tortillas}} = \frac{\$0.398}{1 \text{ tortilla}} = \$0.398 \text{ per tortilla}$$
+
+Do this for every ingredient, multiply by how much one burrito uses, and add
+them up. That's the cost to make one burrito. You'll do exactly this in your
+business project.
+
+::: watch
+- **Put the thing after "per" on the bottom.** Miles per gallon is
+  $\frac{\text{miles}}{\text{gallons}}$. Flipping it gives gallons per mile,
+  a different (and tiny) number.
+- **Keep extra decimal places when comparing unit prices.** Rounding \$0.0293
+  and \$0.0351 to cents makes them look almost the same.
+- **Compare the same units.** Don't compare dollars per ounce with dollars
+  per slice.
+- **Lower unit price is the better deal**, but only if you'll use it all.
+- **Label your answer with both units**, like "miles per gallon" or
+  "dollars per ounce."
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+A student finds gas mileage by computing $12 \text{ gallons} \div 360 \text{ miles} = 0.033$.
+What went wrong?
+
+- Nothing. The car gets 0.033 mpg. [A car that goes 0.033 miles on a gallon would barely move!]{.fb}
+- They divided upside down. Miles per gallon is $360 \div 12 = 30$ mpg.
+- They should have multiplied. [Rates are found by dividing.]{.fb}
+
+::: explain
+"Miles per gallon" puts miles on top and gallons on the bottom:
+$\frac{360}{12} = 30$ miles per gallon.
+:::
+:::
+
+::: {.mc answer="3"}
+Which of these is a **unit rate**?
+
+- $\frac{\$45}{3 \text{ hr}}$ [This is a rate, but the bottom number isn't 1. Divide to make it a unit rate.]{.fb}
+- $\frac{3 \text{ hr}}{\$45}$ [This is upside down, and the bottom isn't 1.]{.fb}
+- $\frac{\$15}{1 \text{ hr}}$
+- $\$15$ [The number is right, but a unit rate shows both units: dollars per 1 hour.]{.fb}
+
+::: explain
+A unit rate has 1 on the bottom, with units on the top and bottom:
+$\frac{\$45}{3 \text{ hr}} = \frac{\$15}{1 \text{ hr}}$.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+A store sells two sizes of the same shampoo: 12 oz for \$4.49 and 28 oz for
+\$8.97.
+
+a. Unit price of the 12-oz bottle, in dollars per ounce (round to 3 decimal
+   places): $\frac{\$4.49}{12 \text{ oz}} \approx \frac{\$\,?}{1 \text{ oz}}$, where ? $=$ [ ]{.num answer="0.374" tol="0.0006"}
+b. Unit price of the 28-oz bottle: $\frac{\$8.97}{28 \text{ oz}} \approx \frac{\$\,?}{1 \text{ oz}}$, where ? $=$ [ ]{.num answer="0.320" tol="0.0006" hint="Divide the price by the ounces: 8.97 ÷ 28."}
+c. Which is the better deal? [ ]{.choice options="the 12-oz bottle;the 28-oz bottle;they're the same" answer="the 28-oz bottle"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $\frac{\$4.49}{12 \text{ oz}} \approx \frac{\$0.374}{1 \text{ oz}}$, or \$0.374 per ounce
+b. $\frac{\$8.97}{28 \text{ oz}} \approx \frac{\$0.320}{1 \text{ oz}}$, or \$0.320 per ounce
+c. The **28-oz bottle** costs less per ounce. Buying in bulk usually costs
+   less per unit, but not always, so it's worth checking.
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+1. You earn \$612 for 40 hours of work. What is your hourly rate?
+   \$ [ ]{.num answer="15.30" tol="0.005"} per hour
+2. A car goes 325 miles on 11.2 gallons. What is its gas mileage? Round to
+   the nearest hundredth. [ ]{.num answer="29.02" tol="0.005"} miles per gallon
+3. A sprinter runs 100 meters in 12.4 seconds. What is the average speed?
+   Round to the nearest hundredth.
+   [ ]{.num answer="8.06" tol="0.005"} meters per second
+4. A dozen eggs costs \$3.29. What is the price per egg? Round to 3 decimal
+   places. \$ [ ]{.num answer="0.274" tol="0.0006"}
+5. An 18-pack of eggs costs \$4.59. What is the price per egg?
+   \$ [ ]{.num answer="0.255" tol="0.0006"}
+6. Which pack of eggs is the better deal?
+   [ ]{.choice options="the 12-pack;the 18-pack" answer="the 18-pack"}
+7. A 6-inch sub costs \$8.59 and a 12-inch sub costs \$12.89. How much more
+   per inch does the 6-inch cost? Round to the nearest cent.
+   \$ [ ]{.num answer="0.36" tol="0.006" hint="Find each price per inch (8.59 ÷ 6 and 12.89 ÷ 12), then subtract."}
+8. You count 18 heartbeats in 15 seconds. What is your heart rate in beats
+   per second? [ ]{.num answer="1.2"} beats per second
+
+## Key Points
+
+::: keypoints
+- A unit rate has 1 on the bottom. Find it by dividing the top by the bottom.
+- Always write a unit rate as a full fraction with units, like $\frac{\$0.398}{1 \text{ tortilla}}$.
+- The word **per** tells you what goes on the bottom.
+- When comparing prices, compare the unit prices and keep enough decimal
+  places to see the difference.
+- The lower unit price is the better deal.
+:::

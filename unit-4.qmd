@@ -1,0 +1,15 @@
+---
+title: "Unit 4 - Functions"
+---
+
+Unit 4 introduces functions and three families of them: linear, quadratic, and exponential. We graph them, find their key points, and use them to model things like projectiles, savings accounts, and car values.
+
+## Mastery topics
+
+Most of the Unit 4 test comes from these four topics. Chapters marked
+**★ Mastery topic** deserve extra practice.
+
+- Function notation and evaluating functions ([4.1](4-1-functions.qmd))
+- Graphing quadratic functions ([4.2](4-2-quadratic-graphs.qmd))
+- Quadratic applications ([4.4](4-4-quadratic-applications.qmd))
+- Exponential growth and decay ([4.5](4-5-exponential.qmd))

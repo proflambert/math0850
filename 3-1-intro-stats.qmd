@@ -1,0 +1,297 @@
+---
+title: "3.1 - Introduction to Statistics"
+body-classes: chapter-page
+---
+
+```{r}
+#| include: false
+source("R/plots.R")
+```
+
+**Statistics** is the math of learning from data: designing studies,
+collecting data, summarizing and graphing it, and then drawing conclusions
+about the real world. All of Unit 3 uses one real data set, measurements of
+344 penguins from Antarctica, so you can focus on the ideas instead of
+learning a new story every chapter.
+
+## Reading {.core time="7 min"}
+
+### Meet the penguins
+
+From 2007 to 2009, scientists at Palmer Station, Antarctica, measured 344
+penguins of three species on three islands. Here are the first few rows.
+**Each row is one penguin**, and **each column is a variable**.
+
+```{=html}
+<div class="data-preview" data-src="data/penguins.csv" data-rows="6"></div>
+```
+
+You can see the whole data set on the [Palmer Penguins](data-penguins.qmd)
+page, and make your own graphs in the [Data Explorer](data-explorer.qmd).
+
+### Variables
+
+A **variable** is a characteristic that can be different from one subject to
+the next. Each variable is one of two types, and each type splits in two:
+
+- **Categorical** (qualitative): the values are categories or groups.
+  - **Nominal:** the categories have no natural order. *Species, island, eye
+    color.*
+  - **Ordinal:** the categories have a natural order. *Small / medium /
+    large, a 1–5 star rating.*
+- **Numeric** (quantitative): the values are numbers, **and subtracting two
+  values makes sense**.
+  - **Discrete:** a countable list of values, usually whole numbers.
+    *Number of eggs in a nest, number of siblings.*
+  - **Continuous:** measurements that could be any value in a range, even if
+    we round them. *Flipper length, body mass, height.*
+
+::: {.callout-tip title="The subtraction test"}
+A zip code or a jersey number is made of digits,
+but "84321 minus 84101" means nothing. If subtracting two values doesn't make
+sense, the variable is categorical, even if it looks like a number.
+:::
+
+:::: cyu
+::: {.mc answer="3"}
+In the penguin data, what type of variable is `body_mass_g` (body mass in
+grams)?
+
+- Categorical, nominal [Body mass is a number, and subtracting two masses makes sense.]{.fb}
+- Numeric, discrete [Mass is a measurement. It could be any value in a range, even though it's rounded.]{.fb}
+- Numeric, continuous
+
+::: explain
+Body mass is a measurement, so it's numeric and continuous. One penguin
+weighing 400 grams more than another is a meaningful difference.
+:::
+:::
+::::
+
+### Population and sample
+
+- The **population** is everyone (or everything) we want to learn about. A
+  **parameter** is a number that describes the population, like the mean
+  mass of **all** Adelie penguins.
+- A **sample** is the smaller group we actually collect data from. A
+  **statistic** is a number that describes the sample, like the mean mass of
+  the 151 Adelie penguins weighed in our data.
+
+We use statistics to estimate parameters. That only works well when the
+sample **represents** the population, which is why samples should be
+**randomly** selected.
+
+The penguin data is **not** a random sample. The scientists measured the
+penguins they could reach at their study sites, so it's a **convenience
+sample**. It's great for learning statistics, but we should be careful about
+stretching its results to all penguins.
+
+::: {.callout-tip title="Memory trick"}
+**P**opulation goes with **P**arameter. **S**ample goes
+with **S**tatistic.
+:::
+
+### Two kinds of studies
+
+- In an **observational study**, researchers collect data **without**
+  changing anything. The penguin study is observational: scientists measured
+  penguins but didn't feed them special diets.
+- In an **experiment**, researchers **impose a treatment** on the subjects,
+  like giving one group a new medicine and another group a placebo.
+
+Words for experiments:
+
+- The **control group** is the group that doesn't get the treatment. It's
+  used for comparison.
+- A **placebo** is a fake treatment that looks like the real one but has no
+  active effect, like a sugar pill.
+- **Randomized (random assignment):** researchers randomly assign subjects to
+  the treatment groups, using chance to decide who goes in which group.
+- **Blind:** the subjects don't know which treatment they are receiving.
+  Blinding is done with a placebo.
+- **Double-blind:** the subjects *and* the researchers evaluating them don't
+  know which treatment each subject received.
+
+Studies explore relationships between variables:
+
+- The **response variable** is the outcome we care about.
+- The **explanatory variable** might explain or influence the response.
+
+A **confounding variable** (or lurking variable) affects **both** the
+explanatory and response variables. Because of confounding, a relationship in
+an observational study shows **correlation, not causation**. Only a
+well-designed **randomized, controlled, double-blind** experiment can
+cautiously show cause and effect, because random assignment spreads the
+confounding variables evenly across the groups.
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Types of penguin variables
+
+| Variable | Example value | Type |
+|---|---|---|
+| `species` | Gentoo | Categorical, nominal |
+| `island` | Biscoe | Categorical, nominal |
+| `flipper_length_mm` | 217 | Numeric, continuous |
+| `sex` | female | Categorical, nominal |
+| `year` | 2008 | Numeric, discrete (only 2007, 2008, or 2009) |
+
+Suppose the scientists had also recorded each penguin's **size class**
+(small, medium, or large) and its **number of chicks**. Size class is
+categorical **ordinal**, because the classes have an order. Number of chicks
+is numeric **discrete**, because you count it.
+
+### Example 2: Population, sample, parameter, statistic
+
+Researchers want to know the average flipper length of **all** Gentoo
+penguins. They measure the flippers of 123 Gentoo penguins and get a mean of 217.2 mm.
+
+- **Population:** all Gentoo penguins.
+- **Sample:** the 123 Gentoo penguins that were measured.
+- **Statistic:** 217.2 mm, the mean of the sample.
+- **Parameter:** the mean flipper length of all Gentoo penguins, which we
+  don't know. The 217.2 mm is our estimate of it.
+
+Tip: find the **sample** first. It's the group that was actually measured.
+
+### Example 3: Correlation is not causation
+
+A city notices that on days when more ice cream is sold, more people get
+sunburned. Does ice cream cause sunburns?
+
+No. A confounding variable, **hot sunny weather**, increases **both** ice
+cream sales and sunburns. Banning ice cream wouldn't prevent a single
+sunburn.
+
+::: watch
+- **Numbers aren't always numeric.** Zip codes, phone numbers, and jersey
+  numbers are categorical. Use the subtraction test.
+- **Discrete vs. continuous:** count it → discrete. Measure it → continuous.
+- **The sample is who was measured**, not who the study is about.
+- **Observational studies can't prove cause and effect**, no matter how
+  strong the relationship looks.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+A survey asks students to rate the cafeteria food as *poor*, *fair*,
+*good*, or *excellent*. What type of variable is the rating?
+
+- Categorical, nominal [These categories do have a natural order.]{.fb}
+- Categorical, ordinal
+- Numeric, discrete [The answers are words, not numbers you could subtract.]{.fb}
+
+::: explain
+The ratings are categories with a natural order (poor < fair < good <
+excellent), so the variable is categorical and ordinal.
+:::
+:::
+
+::: {.mc answer="1"}
+A pollster calls 800 randomly chosen voters in Utah and finds that 41% of
+them support a new law. What is the 41%?
+
+- A statistic
+- A parameter [It describes the 800 voters in the sample, not all Utah voters.]{.fb}
+- A population [41% is a number that describes a group, not a group itself.]{.fb}
+
+::: explain
+The 41% describes the sample of 800 voters, so it's a statistic. It
+estimates the parameter, the percent of **all** Utah voters who support the
+law.
+:::
+:::
+
+::: {.mc answer="3"}
+Researchers randomly assign 100 volunteers to take either a new sleep aid or
+a sugar pill, then compare how long they sleep. What kind of study is this?
+
+- Observational study [The researchers are giving the volunteers a treatment.]{.fb}
+- A survey [A survey only asks questions. Here the researchers assign pills.]{.fb}
+- Experiment
+
+::: explain
+The researchers impose a treatment (the sleep aid or the sugar pill), so
+it's an experiment.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+The scientists wonder whether penguins that live on different islands have
+different body masses. They compare the masses of the penguins in the data
+set by island.
+
+a. The variable `island` is
+   [ ]{.choice options="categorical, nominal;categorical, ordinal;numeric, discrete;numeric, continuous" answer="categorical, nominal"}
+b. The variable `body_mass_g` is
+   [ ]{.choice options="categorical, nominal;categorical, ordinal;numeric, discrete;numeric, continuous" answer="numeric, continuous"}
+c. The response variable is
+   [ ]{.choice options="island;body mass" answer="body mass"}
+d. This study is
+   [ ]{.choice options="an observational study;an experiment" answer="an observational study"}
+e. Penguins on Biscoe Island turn out to be heavier on average. Biscoe is
+   the only island where Gentoo penguins live, and Gentoos are the largest
+   species. In this study, species is
+   [ ]{.choice options="the response variable;a confounding variable;the sample" answer="a confounding variable"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. Islands are names with no natural order: **categorical, nominal**.
+b. Mass is a measurement: **numeric, continuous**.
+c. The question is whether island **explains** mass, so body mass is the
+   response and island is the explanatory variable.
+d. Nobody assigned penguins to islands, so it's an **observational study**.
+e. Species affects both which island a penguin lives on and how heavy it
+   is, so it's a **confounding variable**. The island itself may not make
+   penguins heavier. It just has more of the big species.
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+James, a high school counselor, wants to know what affects whether seniors
+plan to go to college. A computer randomly selects 30 seniors from the
+school's database. James interviews each one and also records data from
+their school records. Here is part of the data.
+
+| StudentID | Sex | Height (in) | GPA | ACT | CE Credits | Athlete | Satisfaction | Plans College? |
+|---|---|---|---|---|---|---|---|---|
+| T21056 | M | 70 | 3.47 | 28 | 6 | Y | High | Y |
+| T21156 | F | 64 | 3.70 | 29 | 8 | Y | Med | Y |
+| T21237 | M | 68.5 | 2.10 | 19 | 0 | Y | Low | N |
+| T21258 | M | 69.5 | 4.00 | 31 | 9 | N | High | Y |
+| T21314 | F | 67 | 2.72 | 24 | 0 | N | Low | N |
+
+Choose the type of each variable.
+
+1. Height (in): [ ]{.choice options="nominal;ordinal;discrete;continuous" answer="continuous"}
+2. CE Credits (number of concurrent enrollment credits): [ ]{.choice options="nominal;ordinal;discrete;continuous" answer="discrete"}
+3. Satisfaction (Low / Med / High): [ ]{.choice options="nominal;ordinal;discrete;continuous" answer="ordinal"}
+4. Athlete (Y / N): [ ]{.choice options="nominal;ordinal;discrete;continuous" answer="nominal"}
+5. StudentID: [ ]{.choice options="nominal;ordinal;discrete;continuous" answer="nominal"}
+6. The population is
+   [ ]{.choice options="the 30 interviewed seniors;all seniors at the school;all high school students in the U.S." answer="all seniors at the school"}
+7. The sample is
+   [ ]{.choice options="the 30 interviewed seniors;all seniors at the school;all high school students in the U.S." answer="the 30 interviewed seniors"}
+8. The response variable is
+   [ ]{.choice options="GPA;Plans College?;CE Credits;Athlete" answer="Plans College?"}
+9. James finds that seniors with more CE credits are more likely to plan on
+   college. If the school **requires** every student to take more CE
+   credits, should it expect more students to plan on college?
+   [ ]{.choice options="Yes, CE credits cause college plans;Not necessarily, this is an observational study" answer="Not necessarily, this is an observational study"}
+10. Which is a possible confounding variable for CE credits and college
+    plans? [ ]{.choice options="GPA (motivated students do both);StudentID;Height" answer="GPA (motivated students do both)"}
+
+## Key Points
+
+::: keypoints
+- Categorical variables are **nominal** (no order) or **ordinal**
+  (ordered). Numeric variables are **discrete** (counted) or **continuous**
+  (measured).
+- **P**opulation → **p**arameter. **S**ample → **s**tatistic. A random
+  sample is the best way to represent a population.
+- Observational studies observe. Experiments impose treatments.
+- Confounding variables mean that **correlation is not causation**.
+:::

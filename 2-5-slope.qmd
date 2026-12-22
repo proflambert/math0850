@@ -1,0 +1,284 @@
+---
+title: "2.5 - Slope"
+body-classes: chapter-page mastery
+---
+
+How steep is a wheelchair ramp? How fast is a phone bill growing each month?
+How much does profit go up with each item sold? All three questions ask for
+the same number: the **slope**. **Slope is part of a mastery topic** (lines,
+Chapters 2.4–2.6).
+
+## Reading {.core time="6 min"}
+
+### Rise over run
+
+The **slope** of a line measures how steep it is. It compares the vertical
+change (the **rise**) to the horizontal change (the **run**) between any two
+points on the line:
+
+$$
+\text{slope} = m = \frac{\text{rise}}{\text{run}} = \frac{\text{change in } y}{\text{change in } x}
+$$
+
+Mathematicians use the letter $m$ for slope.
+
+::: {.graph points="-2,-1;4,3" lines="0.6667,0.3333" tri="-2,-1,4,3" labels="true"}
+:::
+
+From $(-2, -1)$ to $(4, 3)$, the line **rises 4** and **runs 6**, so
+$m = \frac{4}{6} = \frac{2}{3}$.
+
+### The slope formula
+
+For two points $(x_1, y_1)$ and $(x_2, y_2)$:
+
+$$
+m = \frac{y_2 - y_1}{x_2 - x_1}
+$$
+
+It doesn't matter which point you call "1" and which you call "2", as long as
+you **stay consistent**: the point you start with on top must also start on
+the bottom.
+
+:::: cyu
+::: {.mc answer="2"}
+Find the slope through $(1, 2)$ and $(3, 8)$.
+
+- $\frac{1}{3}$ [That's run over rise. Slope is rise over run.]{.fb}
+- $3$
+- $6$ [That's just the rise. Divide by the run, too.]{.fb}
+
+::: explain
+$m = \frac{8 - 2}{3 - 1} = \frac{6}{2} = 3$.
+:::
+:::
+::::
+
+### Four kinds of slope
+
+Read a line from **left to right**, the same way you read a sentence.
+
+| Slope | The line... | Example |
+|---|---|---|
+| **Positive** | goes **up** (uphill) | $m = 2$ |
+| **Negative** | goes **down** (downhill) | $m = -\frac{1}{2}$ |
+| **Zero** | is **horizontal** (flat) | $y = 3$ |
+| **Undefined** | is **vertical** | $x = -4$ |
+
+::::: g-grid4
+:::: g-cell
+**Positive slope** \
+$y = 2x + 1$, $\;m = 2$
+
+::: {.graph lines="2,1" range="6"}
+:::
+::::
+:::: g-cell
+**Negative slope** \
+$y = -\frac{1}{2}x - 2$, $\;m = -\frac{1}{2}$
+
+::: {.graph lines="-0.5,-2" range="6"}
+:::
+::::
+:::: g-cell
+**Zero slope** \
+$y = 3$, $\;m = 0$
+
+::: {.graph lines="0,3" range="6"}
+:::
+::::
+:::: g-cell
+**Undefined slope** \
+$x = -4$, $\;m$ is undefined
+
+::: {.graph vlines="-4" range="6"}
+:::
+::::
+:::::
+
+A horizontal line has a rise of 0, so $m = \frac{0}{\text{run}} = 0$. A
+vertical line has a run of 0, and you **can't divide by 0**, so its slope is
+**undefined**.
+
+::: {.callout-tip title="A memory trick"}
+"**HOY VUX**." **H**orizontal lines have **0** slope and
+equations like **y** = 3. **V**ertical lines have **U**ndefined slope and
+equations like **x** = $-4$.
+:::
+
+### Parallel and perpendicular lines
+
+- **Parallel** lines never cross. They have the **same slope**.
+- **Perpendicular** lines cross at a right angle. Their slopes are **opposite
+  reciprocals**: flip the fraction and change the sign. Slopes of $\frac{2}{3}$
+  and $-\frac{3}{2}$ are perpendicular.
+
+### Explore it
+
+Drag either point. Watch how the rise, run, and slope change. Try to make a
+slope of 0, a negative slope, and an undefined slope.
+
+::: {.slope-explorer p1="-3,-2" p2="3,2"}
+:::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: A negative slope
+
+Find the slope through $(-4, 5)$ and $(2, 1)$.
+
+$$
+m = \frac{1 - 5}{2 - (-4)} = \frac{-4}{6} = -\frac{2}{3}
+$$
+
+The slope is negative, so the line goes **downhill**.
+
+::: {.graph points="-4,5;2,1" lines="-0.6667,2.3333" tri="-4,5,2,1" labels="true"}
+:::
+
+### Example 2: Careful with negatives
+
+Find the slope through $(-3, -2)$ and $(1, -8)$.
+
+$$
+m = \frac{-8 - (-2)}{1 - (-3)} = \frac{-8 + 2}{1 + 3} = \frac{-6}{4} = -\frac{3}{2}
+$$
+
+Subtracting a negative turns into adding, so write those steps out.
+
+### Example 3: Zero and undefined
+
+- $(-6, 4)$ and $(3, 4)$: $\; m = \frac{4 - 4}{3 - (-6)} = \frac{0}{9} = 0$. A
+  horizontal line, $y = 4$.
+- $(5, -1)$ and $(5, 7)$: $\; m = \frac{7 - (-1)}{5 - 5} = \frac{8}{0}$, which
+  is **undefined**. A vertical line, $x = 5$.
+
+### Example 4: Slope as a rate
+
+A plant is 4 cm tall on day 2 and 13 cm tall on day 8. Find the slope and say
+what it means.
+
+$$
+m = \frac{13 - 4}{8 - 2} = \frac{9 \text{ cm}}{6 \text{ days}} = \frac{1.5 \text{ cm}}{1 \text{ day}}
+$$
+
+The plant grows **1.5 cm per day**. In a real situation, slope is a **unit
+rate**, just like in Chapter 1.7. Its units are "y-units per x-unit."
+
+### Example 5: Parallel or perpendicular?
+
+Line A goes through $(0, 1)$ and $(2, 5)$. Line B goes through $(1, 0)$ and
+$(3, -1)$.
+
+- $m_A = \frac{5 - 1}{2 - 0} = \frac{4}{2} = 2$
+- $m_B = \frac{-1 - 0}{3 - 1} = -\frac{1}{2}$
+
+Flip 2 (which is $\frac{2}{1}$) to get $\frac{1}{2}$, then change the sign:
+$-\frac{1}{2}$. That's $m_B$, so the lines are **perpendicular**.
+
+::: watch
+- **Rise over run, not run over rise.** The y-values go on top.
+- **Stay consistent.** If $y_2$ comes from the second point, $x_2$ must too.
+  Mixing them flips the sign of your answer.
+- **Watch double negatives.** $-8 - (-2)$ is $-8 + 2 = -6$.
+- **Zero vs. undefined.** $\frac{0}{9} = 0$ is a fine number. $\frac{8}{0}$ is
+  undefined. Horizontal is 0, vertical is undefined.
+- **Simplify the fraction.** $\frac{4}{6}$ should be written $\frac{2}{3}$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+Find the slope through $(2, -3)$ and $(6, 5)$.
+
+- $\frac{1}{2}$ [That's run over rise.]{.fb}
+- $\frac{1}{4}$ [Check the rise: $5 - (-3) = 8$, not 2.]{.fb}
+- $2$
+
+::: explain
+$m = \frac{5 - (-3)}{6 - 2} = \frac{8}{4} = 2$.
+:::
+:::
+
+::: {.mc answer="2"}
+What is the slope of the line $x = 7$?
+
+- $0$ [A slope of 0 is a horizontal line, like $y = 7$.]{.fb}
+- Undefined
+- $7$ [The 7 tells where the line is, not how steep.]{.fb}
+
+::: explain
+$x = 7$ is a vertical line. Its run is 0, so its slope is undefined.
+:::
+:::
+
+::: {.mc answer="1"}
+A line has slope $-4$. What is the slope of a line **perpendicular** to it?
+
+- $\frac{1}{4}$
+- $4$ [Flip it, too: perpendicular slopes are reciprocals.]{.fb}
+- $-4$ [That's the slope of a parallel line.]{.fb}
+- $-\frac{1}{4}$ [Change the sign as well as flipping.]{.fb}
+
+::: explain
+Flip $-4$ to $-\frac{1}{4}$, then change the sign: $\frac{1}{4}$.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+Find the slope of the line through $(-1, 6)$ and $(3, -2)$.
+
+a. Rise: $y_2 - y_1 = -2 - 6 =$ [ ]{.num answer="-8"}
+b. Run: $x_2 - x_1 = 3 - (-1) =$ [ ]{.num answer="4"}
+c. Slope (simplified): $m =$ [ ]{.num answer="-2"}
+d. From left to right, the line goes
+   [ ]{.choice options="uphill;downhill;flat;straight up and down" answer="downhill"}
+e. A line **parallel** to this one has slope [ ]{.num answer="-2"}
+
+::: gated
+::: {.bulb title="Full solution"}
+$$
+m = \frac{-2 - 6}{3 - (-1)} = \frac{-8}{4} = -2
+$$
+
+The slope is negative, so the line goes downhill. Parallel lines have the
+same slope, $-2$.
+
+::: {.graph points="-1,6;3,-2" lines="-2,4" tri="-1,6,3,-2" labels="true"}
+:::
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+Find each slope. Write fractions in simplest form, like `-3/8`.
+
+1. $(1, 1)$ and $(5, 9)$: [ ]{.num answer="2"}
+2. $(3, -4)$ and $(-5, -1)$: [ ]{.num answer="-3/8" simplest="true"}
+3. $(-2, 0)$ and $(4, 3)$: [ ]{.num answer="1/2" simplest="true"}
+4. $(0, 2)$ and $(-4, 2)$: [ ]{.num answer="0"}
+5. $(-6, -5)$ and $(-2, -13)$: [ ]{.num answer="-2" hint="Rise: -13 - (-5) = -8. Run: -2 - (-6) = 4."}
+6. $(-3, 4)$ and $(-3, -2)$: the slope is
+   [ ]{.choice options="0;undefined;6;-6" answer="undefined"}
+7. A line rises 3 for every 4 it runs to the right. Its slope is
+   [ ]{.num answer="3/4" simplest="true"}
+8. Lines with slopes $\frac{5}{2}$ and $-\frac{2}{5}$ are
+   [ ]{.choice options="parallel;perpendicular;neither" answer="perpendicular"}
+9. Lines with slopes $3$ and $-3$ are
+   [ ]{.choice options="parallel;perpendicular;neither" answer="neither"}
+10. A car's gas tank holds 14 gallons after 0 miles and 8 gallons after 180
+    miles. The slope, in gallons per mile, rounded to 3 decimals, is
+    [ ]{.num answer="-0.033" tol="0.001"}
+
+## Key Points
+
+::: keypoints
+- Slope $= m = \frac{\text{rise}}{\text{run}} = \frac{y_2 - y_1}{x_2 - x_1}$.
+  Stay consistent with the order of the points.
+- Uphill is positive, downhill is negative, horizontal is 0, vertical is
+  undefined.
+- Parallel lines have equal slopes. Perpendicular slopes are opposite
+  reciprocals.
+- In a real situation, slope is a unit rate: y-units per x-unit.
+:::

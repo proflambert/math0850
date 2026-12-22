@@ -1,0 +1,237 @@
+---
+title: "1.3 - Decimals and Percents"
+body-classes: chapter-page mastery
+---
+
+Paychecks, prices, tips, discounts, and sales tax are all decimals and
+percents. Your calculator does the arithmetic. Your job is to set the problem
+up correctly and make sure the answer makes sense.
+
+## Reading {.core time="6 min"}
+
+### Decimals
+
+A **decimal number** uses a decimal point to separate the whole part from the
+fractional part. In $12.75$, the whole part is $12$ and the fractional part is
+$0.75$.
+
+Use a calculator to add, subtract, multiply, and divide decimals. You only
+need two skills by hand:
+
+- **Fraction to decimal:** divide the top by the bottom.
+  $\frac{3}{8} = 3 \div 8 = 0.375$
+- **Decimal to fraction:** multiply by the power of 10 (10, 100, 1000, …) that
+  removes the decimal point. The result is the numerator and the power of 10
+  is the denominator. Then simplify.
+  $0.45 = \frac{45}{100} = \frac{9}{20}$
+
+**Rounding:** look at the digit just to the right of the place you're rounding
+to. If it's 5 or more, round up. Otherwise, leave the digit alone. Round money
+to the nearest cent (two decimal places).
+
+### Proportions and percents
+
+A **proportion** is a part of a whole written as a number out of 1. It is
+found by dividing the amount by the total, and it is always between 0 and 1.
+
+A **percentage** is the same part of a whole, scaled out of 100 and written
+with the $\%$ symbol.
+
+*Example:* Suzie got 34 out of 50 points on a quiz. The proportion correct is
+$\frac{34}{50} = 0.68$. The percent correct is $68\%$.
+
+| To go from… | Do this | Example |
+|---|---|---|
+| proportion to percent | multiply by 100 (decimal point 2 places right) | $0.68 \to 68\%$ |
+| percent to proportion | divide by 100 (decimal point 2 places left) | $6.5\% \to 0.065$ |
+
+### Two formulas
+
+$$p = \frac{a}{t} \qquad\qquad a = p \cdot t$$
+
+where $p$ is the proportion, $a$ is the amount, and $t$ is the total.
+
+- Use $p = \frac{a}{t}$ to **find a percent**. Then multiply by 100.
+- Use $a = p \cdot t$ to **find an amount** (a tip, a discount, a tax). If
+  you're given a percent, change it to a proportion first.
+
+:::: cyu
+::: {.mc answer="3"}
+A restaurant tip is $18\%$. What number do you multiply the bill by to find
+the tip?
+
+- $18$ [That would make the tip 18 times the bill!]{.fb}
+- $1.8$ [Move the decimal point **two** places left, not one.]{.fb}
+- $0.18$
+- $0.018$ [That's 1.8%. Move the decimal two places, not three.]{.fb}
+
+::: explain
+Percent to proportion: divide by 100. $18\% = 0.18$.
+:::
+:::
+::::
+
+:::: cyu
+::: {.mc answer="2"}
+Write $0.35$ as a fraction in simplest form.
+
+- $\frac{35}{10}$ [Two decimal places means the denominator is 100.]{.fb}
+- $\frac{7}{20}$
+- $\frac{35}{100}$ [Right idea, but it isn't simplified. Divide the top and bottom by 5.]{.fb}
+
+::: explain
+$0.35 = \frac{35}{100}$. Divide the top and bottom by 5 to get $\frac{7}{20}$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Converting and rounding
+
+a. $\frac{5}{8} = 5 \div 8 = 0.625$
+b. $0.125 = \frac{125}{1000} = \frac{1}{8}$ (divide the top and bottom by 125)
+c. Round $3.14159$ to the nearest hundredth. The digit after the 4 is 1, so
+   leave the 4 alone: $3.14$.
+d. Round \$12.3462 to the nearest cent. The digit after the 4 is 6, so round
+   up: \$12.35.
+
+### Example 2: Finding a percent
+
+18 of the 24 students in a class passed the first test. What percent passed?
+
+$$p = \frac{a}{t} = \frac{18}{24} = 0.75 \quad\to\quad 75\%$$
+
+### Example 3: A tip
+
+Your meal costs \$46.50 (tax included) and you want to leave an $18\%$ tip.
+
+- Tip: $a = 0.18 \cdot 46.50 = 8.37$, so the tip is **\$8.37**.
+- Total: $46.50 + 8.37 =$ **\$54.87**.
+
+### Example 4: A discount
+
+A pair of shoes has a sticker price of \$79.99 and is $25\%$ off.
+
+- Discount: $0.25 \cdot 79.99 = 19.9975 \approx$ **\$20.00**.
+- New price: $79.99 - 20.00 =$ **\$59.99**.
+
+### Example 5: Sales tax
+
+Your subtotal is \$64.20 and the sales tax rate is $6.5\%$.
+
+- Tax: $0.065 \cdot 64.20 = 4.173 \approx$ **\$4.17**.
+- Grand total: $64.20 + 4.17 =$ **\$68.37**.
+
+### Example 6: A paycheck and a shopping budget
+
+a. Jason earns \$15.50 per hour. He works 32 hours one week and 28.5 hours
+   the next. His pay for the two weeks is
+   $15.50 \cdot (32 + 28.5) = 15.50 \cdot 60.5 =$ **\$937.75**.
+b. Maria has \$20 and wants to buy smoothies that cost \$3.49 each.
+   $20 \div 3.49 = 5.73\ldots$. She can buy **5** smoothies. You round
+   *down* here: she can't afford a sixth one.
+
+::: watch
+- **Change the percent to a decimal before you multiply.** $18\%$ of \$46.50
+  is $0.18 \cdot 46.50$, not $18 \cdot 46.50$.
+- **Watch single-digit percents.** $6.5\% = 0.065$, not $0.65$. Always move
+  the decimal point exactly two places.
+- **Finish the problem.** The tip, discount, or tax is only part of the
+  answer. Add it to the bill, or subtract it from the price, to get the total.
+- **Round money to the nearest cent, and round at the end.** Rounding in the
+  middle can make your total a penny or two off.
+- **Some answers round down, no matter what.** You can't buy 5.73 smoothies.
+- **Ask whether the answer makes sense.** A $20\%$ tip on a \$40 meal should
+  be about \$8, not \$80 or \$0.80.
+:::
+
+::: calc
+- Many calculators have a **%** key, but it works differently on different
+  calculators. It's safer to convert the percent yourself: type `0.18`, not
+  `18%`.
+- To find a total with tax in one step, multiply by $1$ plus the rate:
+  $64.20 \cdot 1.065 = 68.373$. To find a sale price in one step, multiply by
+  $1$ minus the discount: $79.99 \cdot 0.75 = 59.99$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+A student finds a $6.5\%$ sales tax on \$40 by computing $0.65 \cdot 40 = 26$.
+What went wrong?
+
+- $6.5\% = 0.065$, so the tax is $0.065 \cdot 40 = \$2.60$.
+- Nothing. The tax is \$26. [Does a tax of more than half the price make sense?]{.fb}
+- They should have divided: $40 \div 6.5$. [Finding an amount uses $a = p \cdot t$.]{.fb}
+
+::: explain
+Move the decimal point exactly two places: $6.5\% = 0.065$. A quick sense
+check also helps: tax on \$40 should be a few dollars.
+:::
+:::
+
+::: {.mc answer="3"}
+A \$50 shirt is $20\%$ off. What is the sale price?
+
+- \$10 [That's the discount, not the price you pay.]{.fb}
+- \$30 [The discount is $0.20 \cdot 50 = 10$, not 20.]{.fb}
+- \$40
+- \$49.80 [Change 20% to 0.20 before you use it.]{.fb}
+
+::: explain
+Discount: $0.20 \cdot 50 = 10$. Sale price: $50 - 10 = \$40$.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+A jacket has a sticker price of \$64.00 and is $30\%$ off. Sales tax is
+$7\%$.
+
+a. How much is the discount? \$ [ ]{.num answer="19.20" tol="0.005"}
+b. What is the sale price before tax? \$ [ ]{.num answer="44.80" tol="0.005" hint="Subtract the discount from 64.00."}
+c. How much is the sales tax on the sale price? Round to the nearest cent.
+   \$ [ ]{.num answer="3.14" tol="0.005" hint="Change 7% to 0.07 and multiply by the sale price."}
+d. What is the total you pay? \$ [ ]{.num answer="47.94" tol="0.005"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $0.30 \cdot 64.00 = 19.20$
+b. $64.00 - 19.20 = 44.80$
+c. $0.07 \cdot 44.80 = 3.136 \approx 3.14$
+d. $44.80 + 3.14 = 47.94$
+
+Notice the tax is figured on the **sale price**, not the original price.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+1. Write $\frac{5}{8}$ as a decimal. [ ]{.num answer="0.625"}
+2. Write $0.24$ as a fraction in simplest form. [ ]{.num answer="6/25" simplest="true"}
+3. Round $7.4862$ to the nearest hundredth. [ ]{.num answer="7.49"}
+4. Write $0.042$ as a percent. [ ]{.num answer="4.2"} %
+5. Write $135\%$ as a decimal. [ ]{.num answer="1.35"}
+6. What is $15\%$ of 240? [ ]{.num answer="36"}
+7. 42 of 56 people surveyed own a dog. What percent is that? [ ]{.num answer="75"} %
+8. Your meal is \$38.75 and you leave a $20\%$ tip. What is the total?
+   \$ [ ]{.num answer="46.50" tol="0.005"}
+9. A phone costs \$899 and is $15\%$ off. What is the sale price?
+   \$ [ ]{.num answer="764.15" tol="0.005"}
+10. You earn \$14.25 per hour and work 23.5 hours. What is your pay?
+    \$ [ ]{.num answer="334.88" tol="0.005"}
+11. You have \$25 to spend on notebooks that cost \$3.79 each. How many can
+    you buy? [ ]{.num answer="6" hint="25 ÷ 3.79 = 6.59..., but can you buy part of a notebook?"}
+
+## Key Points
+
+::: keypoints
+- Fraction to decimal: divide the top by the bottom.
+- Decimal to fraction: put it over 10, 100, 1000, …, then simplify.
+- Percent to decimal: divide by 100 (move the decimal point 2 places left).
+- Find a percent with $p = \frac{a}{t}$. Find an amount with $a = p \cdot t$.
+- Tips and taxes are **added** to the price. Discounts are **subtracted**.
+- Round money to the nearest cent, at the end. Check that the answer makes
+  sense.
+:::

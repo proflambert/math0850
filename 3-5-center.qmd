@@ -1,0 +1,253 @@
+---
+title: "3.5 - Measures of Center"
+body-classes: chapter-page mastery
+---
+
+What's a "typical" Gentoo penguin's weight? What's a typical home price in
+your town? A **measure of center** boils a whole list of numbers down to one
+typical value. There are three: the mean, the median, and the mode. Knowing
+which one to trust is as important as computing it. **Measures of center are
+a mastery topic.**
+
+## Reading {.core time="6 min"}
+
+### The mean
+
+The **mean** (the average) is the sum of the values divided by how many
+values there are.
+
+$$
+\bar{x} = \frac{\sum x}{n} \qquad\qquad \mu = \frac{\sum X}{N}
+$$
+
+- $\sum$ (the uppercase Greek letter sigma) means "add them all up."
+- $\bar{x}$ ("x-bar") is a **sample** mean, from $n$ values.
+- $\mu$ ("myoo") is a **population** mean, from all $N$ values.
+
+### The median
+
+The **median** is the middle value when the data are sorted from low to high.
+
+1. Sort the values.
+2. If there's an **odd** number of values, the median is the middle one.
+3. If there's an **even** number, the median is the **mean of the two middle
+   values**.
+
+### The mode
+
+The **mode** is the value that occurs most often. A data set can have **no
+mode** (every value appears once), **one mode**, or **several modes** (a
+tie).
+
+### Which one should I use?
+
+The mean uses every value, so one extreme value (an **outlier**) can drag it
+far from the rest. The median only cares about the middle, so outliers barely
+move it.
+
+- **Roughly symmetric data, no outliers:** the mean and median are close.
+  Use either. The mean is most common.
+- **Skewed data or outliers:** use the **median**. The mean gets pulled
+  toward the long tail.
+
+That's why news reports give the **median** home price and the **median**
+income: a few mansions or billionaires would make the mean misleading.
+
+::: {.say #sls-center}
+"The [mean or median]{.tmpl} [variable]{.tmpl} of the [group]{.tmpl} is
+[value with units]{.tmpl}."
+
+*Example:* "The median body mass of the 151 Adelie penguins with a recorded mass is
+3,700 grams."
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+Find the median of 8, 3, 10, 5, 6.
+
+- 10 [That's the middle of the list as written. Sort it first.]{.fb}
+- 6
+- 6.4 [That's the mean.]{.fb}
+
+::: explain
+Sorted: 3, 5, **6**, 8, 10. The middle value is 6.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Mean, median, and mode
+
+Here are the body masses (in grams) of 7 Gentoo penguins:
+
+> 4500, 5700, 4450, 5550, 4800, 5000, 5100
+
+**Mean:**
+
+$$
+\bar{x} = \frac{4500 + 5700 + 4450 + 5550 + 4800 + 5000 + 5100}{7} = \frac{35{,}100}{7} \approx 5014.3 \text{ g}
+$$
+
+**Median:** sort first: 4450, 4500, 4800, **5000**, 5100, 5550, 5700. There
+are 7 values, so the middle one is the 4th: **5,000 g**.
+
+**Mode:** every value appears once, so there is **no mode**.
+
+The mean and median are close, so the data are fairly symmetric.
+
+### Example 2: An even number of values
+
+The flipper lengths (mm) of 6 Chinstrap penguins:
+
+> 196, 188, 201, 193, 210, 192
+
+Sorted: 188, 192, **193, 196**, 201, 210. The two middle values are 193 and
+196, so
+
+$$
+\text{median} = \frac{193 + 196}{2} = 194.5 \text{ mm}
+$$
+
+The mean is $\frac{1180}{6} \approx 196.7$ mm. It's a bit higher than the
+median because the 210 pulls it up.
+
+### Example 3: An outlier
+
+Five friends' hourly pay: \$12, \$14, \$15, \$15, \$94. (One friend is a
+freelance programmer.)
+
+- Mean: $\frac{12 + 14 + 15 + 15 + 94}{5} = \frac{150}{5} = \$30$
+- Median: \$15
+- Mode: \$15
+
+Four of the five friends make \$15 or less, so a "typical" pay of \$30 is
+misleading. The **median** of \$15 describes this group much better.
+
+### Example 4: The whole penguin data set
+
+For all 342 penguins with a recorded mass, the mean is about 4,202 g and the
+median is 4,050 g. The mean is higher because the big Gentoo penguins form a
+long right tail.
+
+::: calc
+**Mean on a scientific calculator (TI-30XS):** press `data`, type each value
+into L1 (press the down arrow after each), then press `2nd` `data` (STAT),
+choose **1-Var Stats**, pick L1, and press enter. $\bar{x}$ is the mean and
+`Med` is the median. On any calculator, you can also add the values and
+divide: `(4500 + 5700 + 4450 + 5550 + 4800 + 5000 + 5100) ÷ 7`.
+**Use the parentheses**, or only the last value gets divided by 7.
+:::
+
+::: watch
+- **Sort before finding the median.** The middle of an unsorted list means
+  nothing.
+- **Even number of values?** Average the two middle numbers.
+- **Parentheses around the sum.** $4500 + 5700 + \dots + 5100 \div 7$
+  divides only the last value.
+- **No repeats means no mode**, not "mode = 0."
+- **Outliers pull the mean, not the median.** For skewed data, report the
+  median.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+Find the mean of 4, 9, 6, 9, 12.
+
+- 8
+- 9 [That's the median and the mode.]{.fb}
+- 40 [That's the sum. Divide by 5.]{.fb}
+
+::: explain
+$\frac{4 + 9 + 6 + 9 + 12}{5} = \frac{40}{5} = 8$.
+:::
+:::
+
+::: {.mc answer="3"}
+Find the median of 21, 15, 30, 18.
+
+- 18 [With an even number of values, average the two middle ones.]{.fb}
+- 22.5 [That's the mean of the smallest and largest.]{.fb}
+- 19.5
+
+::: explain
+Sorted: 15, **18, 21**, 30. Median $= \frac{18 + 21}{2} = 19.5$.
+:::
+:::
+
+::: {.mc answer="2"}
+The prices of homes in a neighborhood are strongly skewed right. Which
+measure gives the best "typical" price?
+
+- The mean [A few very expensive homes would pull the mean up.]{.fb}
+- The median
+- The mode [Home prices rarely repeat exactly, so the mode isn't useful.]{.fb}
+
+::: explain
+For skewed data, the median is the better measure of center. It isn't
+pulled by the few very expensive homes.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+The bill lengths (mm) of 8 Adelie penguins:
+
+> 39.1, 37.8, 41.1, 36.7, 39.3, 38.9, 39.2, 41.1
+
+a. Sum of the values: [ ]{.num answer="313.2" tol="0.01"}
+b. Mean (exact): $\bar{x} =$ [ ]{.num answer="39.15" tol="0.005"} mm
+c. Median: [ ]{.num answer="39.15" tol="0.005"} mm
+d. Mode: [ ]{.num answer="41.1" tol="0.001"} mm
+e. Is the mean or the median the better measure of center here?
+   [ ]{.choice options="the mean (they're equal, so either works);the median (there's a big outlier)" answer="the mean (they're equal, so either works)"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $39.1 + 37.8 + 41.1 + 36.7 + 39.3 + 38.9 + 39.2 + 41.1 = 313.2$.
+b. $\bar{x} = \frac{313.2}{8} = 39.15$ mm.
+c. Sorted: 36.7, 37.8, 38.9, **39.1, 39.2**, 39.3, 41.1, 41.1. Median $=
+   \frac{39.1 + 39.2}{2} = 39.15$ mm.
+d. 41.1 appears twice, more than any other value, so the mode is 41.1 mm.
+e. The mean and median are equal and there are no outliers, so the data are
+   symmetric and the mean works well.
+
+"The mean bill length of these 8 Adelie penguins is 39.15 mm."
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Round to 2 decimal places when needed.
+
+1. Mean of 72, 85, 90, 68, 85: [ ]{.num answer="80"}
+2. Median of 72, 85, 90, 68, 85: [ ]{.num answer="85"}
+3. Mode of 72, 85, 90, 68, 85: [ ]{.num answer="85"}
+4. Median of 3.4, 1.2, 5.8, 2.6, 4.1, 3.0: [ ]{.num answer="3.2" tol="0.001"}
+5. Mean of 3.4, 1.2, 5.8, 2.6, 4.1, 3.0: [ ]{.num answer="3.35" tol="0.005"}
+6. Mean of $-4$, 7, $-2$, 0, 9 (daily low temperatures, °F):
+   [ ]{.num answer="2" tol="0.001"}
+7. How many modes does 2, 5, 5, 7, 9, 9, 11 have?
+   [ ]{.choice options="none;one;two" answer="two"}
+8. Your quiz scores are 8, 9, 7, and 10. What score on the fifth quiz gives
+   a mean of 8.6? [ ]{.num answer="9" hint="A mean of 8.6 for 5 quizzes means the total is 5 × 8.6 = 43."}
+9. Annual salaries at a small company: six workers earn \$38,000 to
+   \$45,000, and the owner earns \$310,000. The mean is \$80,000. The median
+   is most likely
+   [ ]{.choice options="higher than $80,000;about $80,000;between $38,000 and $45,000" answer="between $38,000 and $45,000"}
+10. The mean body mass of the Gentoo penguins is 5,076 g and the median is
+    5,000 g. The distribution is probably
+    [ ]{.choice options="roughly symmetric;strongly skewed left;strongly skewed right" answer="roughly symmetric"}
+
+## Key Points
+
+::: keypoints
+- **Mean:** add the values, divide by how many. Sample mean $\bar{x}$,
+  population mean $\mu$.
+- **Median:** the middle of the **sorted** values (average the two middle
+  values if there's an even number).
+- **Mode:** the most common value. There can be none, one, or several.
+- Outliers and skew pull the mean but not the median. For skewed data,
+  report the **median**.
+:::

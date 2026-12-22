@@ -1,0 +1,121 @@
+# Welcome {.unnumbered}
+
+This eBook is your first stop for every Math 0850 topic. Before each class,
+read the assigned chapter, work through its examples, and take the short
+Canvas quiz. Plan on about **15–20 minutes**. Class time then builds on what
+you did here, so we can spend most of the period *doing* math together.
+
+You don't have to understand everything perfectly before class. Show up with
+your best attempt and your questions. That's what class time is for.
+
+## How each chapter works
+
+Every chapter has the same parts:
+
+- **Reading:** the key ideas and vocabulary.
+- **Worked Examples:** fully solved problems, including the most common
+  mistakes. Read them with a pencil.
+- **Self-Check:** a few quick multiple choice questions, checked instantly.
+- **Try It:** a longer problem with blanks for you to fill in. Check each
+  blank as you go.
+- **Extra Practice:** more problems, if you want them or need them.
+- **Key Points:** a summary to review before quizzes and tests.
+
+Sections marked [Core]{.sec-badge .badge-core} are what you need before
+class, and the Canvas quiz covers them. Sections marked
+[Extra practice]{.sec-badge .badge-extra} are optional. Each badge shows
+about how long the section takes.
+
+Some chapters are **mastery topics**, marked
+[★ Mastery topic]{.sec-badge .badge-mastery} beside the chapter title. Most
+of each unit test is built from these topics, so they deserve extra
+attention. Each unit's intro page lists its mastery topics.
+
+## The boxes you'll see
+
+::: cyu
+A quick question right after a key idea. Most are multiple choice and are
+checked instantly. Try one:
+
+:::: {.mc answer="2"}
+What will you find inside a Check Your Understanding box?
+
+- A long homework problem [These are short: one question at a time.]{.fb}
+- A quick question about the idea you just read
+- The answers to the Canvas quiz [Nice try.]{.fb}
+
+::: explain
+These questions don't count for points. They tell you right away whether an
+idea clicked, before you move on.
+:::
+::::
+:::
+
+::: watch
+These boxes list the mistakes students make most often. Reading them is one
+of the fastest ways to raise your score.
+:::
+
+::: {.bulb title="Lightbulb boxes hide answers. Click to open."}
+Lightbulbs hold answers, hints, and explanations. Try to answer the question
+yourself **before** you open one. Peeking first makes the answer *feel*
+familiar without actually helping you learn it.
+:::
+
+::: calc
+Any scientific calculator works for this class. The TI-30XS is the one we
+recommend, and a phone calculator works for most problems. These boxes
+show you what to look for on your calculator.
+:::
+
+::: keypoints
+Every chapter ends with a box like this one: the few ideas from the chapter
+you should remember.
+:::
+
+::: {.deeper title="Why does a rule work? Click to open."}
+These optional boxes go a little further, like *why* a rule works. They're
+never on the Canvas quiz, but they can make a rule much easier to remember.
+:::
+
+::: {.callout-tip title="Tips"}
+Tip boxes hold memory tricks and shortcuts, like "Population goes with
+Parameter."
+:::
+
+::: {.say #sls-welcome}
+In the statistics unit (Unit 3), these boxes give you a sentence template for
+explaining a result, like "The [mean or median]{.tmpl} [variable]{.tmpl} of
+the [group]{.tmpl} is [value with units]{.tmpl}." Fill in the blanks.
+:::
+
+**Explore it** sections have interactive graphs with sliders or points you
+can drag. Play with them: they show how a formula behaves faster than any
+paragraph can.
+
+Every formula and conversion factor in the book is collected on the
+[Formulas](formulas.qmd) page, and the penguin data from Unit 3 is on the
+[Palmer Penguins](data-penguins.qmd) page and in the
+[Data Explorer](data-explorer.qmd).
+
+## Answer boxes
+
+- Type numbers like `12`, `-3.5`, or `$1,250.75`. Dollar signs, commas, and
+  spaces are ignored.
+- Type fractions with a slash, like `3/4` or `-5/6`. Some questions ask for
+  **simplest form**.
+- Solutions unlock after you try every question above them. Try first, even
+  if you're guessing. Nothing in the eBook is graded.
+
+## About this book
+
+| | |
+|---|---|
+| **Primary author** | {{< var author-name >}}, {{< var author-credential >}}: original author of the course notes, course design, project lead, editing and proofreading, QA, and final approval of all content |
+| **Secondary author** | Claude (Anthropic): drafting and adapting chapters from the course notes, writing additional examples and practice problems, editing and proofreading, page layout and design, interactive features, and checking every answer key |
+
+**Data sources**
+
+- **Palmer Penguins:** collected by Dr. Kristen Gorman and the Palmer Station
+  Long Term Ecological Research program, and distributed in the
+  [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/) R package.

@@ -1,0 +1,253 @@
+---
+title: "1.2 - Fractions"
+body-classes: chapter-page mastery
+---
+
+Fractions show up everywhere: recipes, tape measures, sale prices, and later
+in this class, slopes and probabilities. Fractions are a **mastery topic**, so
+expect several questions like these on the Unit 1 test.
+
+## Reading {.core time="6 min"}
+
+### What a fraction is
+
+A **fraction** is a number that represents part of a whole. It is written
+$\frac{a}{b}$ where $b \neq 0$, and it means $a \div b$.
+
+- The **numerator** is the number on top. It counts how many parts you have.
+- The **denominator** is the number on the bottom. It tells how many equal
+  parts make one whole.
+- An **improper fraction** has a numerator larger than its denominator, like
+  $\frac{7}{4}$. It is worth more than 1.
+- Any whole number can be written as a fraction over 1: $5 = \frac{5}{1}$.
+
+:::: cyu
+::: {.mc answer="3"}
+Which fraction is worth more than 1?
+
+- $\frac{4}{7}$ [The top is smaller than the bottom, so this is less than 1.]{.fb}
+- $\frac{5}{5}$ [This one equals exactly 1.]{.fb}
+- $\frac{7}{4}$
+
+::: explain
+$\frac{7}{4}$ is improper because the numerator is bigger than the
+denominator. It equals $1.75$.
+:::
+:::
+::::
+
+### The four rules
+
+| Skill | Rule | Example |
+|---|---|---|
+| **Simplify (reduce)** | Divide the top and bottom by the same number until the only common factor left is 1 | $\frac{18}{24} = \frac{18 \div 6}{24 \div 6} = \frac{3}{4}$ |
+| **Multiply** | Multiply tops, multiply bottoms: $\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}$ | $\frac{2}{3} \cdot \frac{3}{4} = \frac{6}{12} = \frac{1}{2}$ |
+| **Divide** | Multiply the first fraction by the **reciprocal** (flip) of the second: $\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c}$ | $\frac{3}{4} \div \frac{1}{8} = \frac{3}{4} \cdot \frac{8}{1} = \frac{24}{4} = 6$ |
+| **Add or subtract** | Get a **common denominator** first. Then add or subtract the tops and keep the bottom: $\frac{a}{d} + \frac{b}{d} = \frac{a+b}{d}$ | $\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$ |
+
+::: {.bulb title="Think first: why do we need a common denominator to add, but not to multiply?"}
+For the same reason you can't add 2 feet and 3 inches and get 5 of anything.
+You have to change them to the same unit first. Halves and thirds are
+different-sized pieces, so we cut both into sixths before adding.
+Multiplying is different: $\frac{1}{2} \cdot \frac{1}{3}$ means "half of a
+third," which you can find directly.
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+What is $\frac{2}{5} + \frac{1}{5}$?
+
+- $\frac{3}{10}$ [Don't add the denominators. Fifths plus fifths are still fifths.]{.fb}
+- $\frac{3}{5}$
+- $\frac{2}{25}$ [That's what you'd get by multiplying, not adding.]{.fb}
+
+::: explain
+The denominators already match, so add the numerators and keep the
+denominator: $\frac{2+1}{5} = \frac{3}{5}$.
+:::
+:::
+::::
+
+::: {.deeper title="Why flip and multiply works, and mixed numbers"}
+**Why do we flip?** Division asks "how many of these fit into that?" How many
+halves fit into 3 whole pizzas? Each pizza has 2 halves, so 3 pizzas have
+$3 \cdot 2 = 6$ halves. That's exactly what flipping does:
+$$3 \div \frac{1}{2} = 3 \cdot \frac{2}{1} = 6$$
+Dividing by a fraction smaller than 1 gives a *bigger* answer, because lots of
+small pieces fit.
+
+**Mixed numbers.** Recipes and tape measures often use mixed numbers like
+$1\frac{1}{2}$, which means $1 + \frac{1}{2}$. To do math with one, turn it
+into an improper fraction first: multiply the whole number by the
+denominator, add the numerator, and keep the denominator.
+$$1\tfrac{1}{2} = \frac{1 \cdot 2 + 1}{2} = \frac{3}{2} \qquad 2\tfrac{3}{4} = \frac{2 \cdot 4 + 3}{4} = \frac{11}{4}$$
+:::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Simplifying
+
+Simplify $\frac{18}{24}$.
+
+Both numbers are even, so divide by 2: $\frac{18}{24} = \frac{9}{12}$. Both
+are divisible by 3: $\frac{9}{12} = \frac{3}{4}$. Now 3 and 4 have no common
+factor except 1, so we're done: $\frac{3}{4}$.
+
+You can also do it in one step by dividing by 6, the largest common factor.
+Either way gives the same answer.
+
+### Example 2: Multiplying
+
+a. $\frac{2}{3} \cdot \frac{3}{4} = \frac{2 \cdot 3}{3 \cdot 4} = \frac{6}{12} = \frac{1}{2}$
+b. A whole number times a fraction: write the whole number over 1.
+   $3 \cdot \frac{2}{5} = \frac{3}{1} \cdot \frac{2}{5} = \frac{6}{5}$.
+   This is improper, so it is a little more than 1 (it equals 1.2).
+c. A recipe uses $\frac{3}{4}$ cup of flour. To make half a batch:
+   $\frac{1}{2} \cdot \frac{3}{4} = \frac{3}{8}$ cup.
+
+### Example 3: Dividing
+
+a. You have $\frac{3}{4}$ cup of sugar and a $\frac{1}{8}$-cup scoop. How
+   many scoops is that?
+   $$\frac{3}{4} \div \frac{1}{8} = \frac{3}{4} \cdot \frac{8}{1} = \frac{24}{4} = 6 \text{ scoops}$$
+b. Split $\frac{2}{5}$ of a pizza equally among 4 people.
+   $$\frac{2}{5} \div 4 = \frac{2}{5} \cdot \frac{1}{4} = \frac{2}{20} = \frac{1}{10} \text{ of the pizza each}$$
+
+### Example 4: Adding and subtracting
+
+a. Same denominator: $\frac{1}{8} + \frac{3}{8} = \frac{4}{8} = \frac{1}{2}$
+b. Different denominators: $\frac{1}{2} + \frac{1}{3}$. Both 2 and 3 go into
+   6, so 6 is a common denominator. Multiply each fraction by a form of 1:
+   $$\frac{1}{2} \cdot \frac{3}{3} + \frac{1}{3} \cdot \frac{2}{2} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$$
+c. Subtracting: $\frac{5}{6} - \frac{1}{4}$. A common denominator is 12.
+   $$\frac{5}{6} \cdot \frac{2}{2} - \frac{1}{4} \cdot \frac{3}{3} = \frac{10}{12} - \frac{3}{12} = \frac{7}{12}$$
+d. With a negative answer:
+   $\frac{1}{3} - \frac{3}{4} = \frac{4}{12} - \frac{9}{12} = -\frac{5}{12}$
+
+::: watch
+- **Don't add straight across.** $\frac{1}{2} + \frac{1}{3}$ is **not**
+  $\frac{2}{5}$. Sanity check: $\frac{2}{5}$ is *less* than $\frac{1}{2}$,
+  but you added something to $\frac{1}{2}$, so the answer has to be bigger.
+- **When dividing, flip the second fraction, not the first.**
+  $\frac{2}{3} \div \frac{4}{5} = \frac{2}{3} \cdot \frac{5}{4}$.
+- **You don't need a common denominator to multiply or divide.** Only adding
+  and subtracting need one.
+- **Simplify by dividing, never by subtracting.** Taking 1 off the top and
+  bottom changes the value: $\frac{3}{4}$ is not $\frac{2}{3}$.
+- **Simplify your final answer.** $\frac{6}{12}$ is correct but not finished.
+  Write $\frac{1}{2}$.
+- **One negative sign makes the whole fraction negative.**
+  $-\frac{3}{4} = \frac{-3}{4} = \frac{3}{-4}$.
+:::
+
+::: calc
+Use a calculator to *check* your work, not replace it.
+
+- Any fraction is a division, so $\frac{5}{6}$ is `5 ÷ 6 = 0.8333...`. If
+  your hand answer and the calculator agree as decimals, you're right. This
+  works on any calculator, including your phone.
+- Many scientific calculators can do fractions directly. Look for a fraction
+  key (often labeled **n/d** or **a b/c**) and a key that switches an answer
+  between a fraction and a decimal (often labeled **f◄►d** or **F◄►D**). On
+  the TI-30XS, use **n/d** to enter a fraction and **f◄►d** to switch.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+Which step correctly starts $\frac{2}{3} \div \frac{4}{5}$?
+
+- $\frac{3}{2} \cdot \frac{4}{5}$ [You flipped the first fraction. Flip the second one.]{.fb}
+- $\frac{2}{3} \cdot \frac{4}{5}$ [You changed to multiplication but forgot to flip.]{.fb}
+- $\frac{2}{3} \cdot \frac{5}{4}$
+- Find a common denominator of 15. [Common denominators are for adding and subtracting.]{.fb}
+
+::: explain
+Keep the first fraction, change $\div$ to $\cdot$, and flip the second
+fraction. The answer is $\frac{10}{12} = \frac{5}{6}$.
+:::
+:::
+
+::: {.mc answer="1"}
+A student writes $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$. What went wrong?
+
+- They added straight across. They needed a common denominator: $\frac{4}{12} + \frac{3}{12} = \frac{7}{12}$.
+- Nothing. That's how you add fractions. [Check: $\frac{2}{7}$ is smaller than $\frac{1}{3}$, but they added something to $\frac{1}{3}$.]{.fb}
+- They should have multiplied to get $\frac{1}{12}$. [The problem says to add.]{.fb}
+
+::: explain
+You can only add fractions that have the same denominator. Thirds and fourths
+both become twelfths: $\frac{4}{12} + \frac{3}{12} = \frac{7}{12}$.
+:::
+:::
+
+::: {.mc answer="2"}
+Which fraction is in simplest form?
+
+- $\frac{6}{9}$ [Both are divisible by 3.]{.fb}
+- $\frac{8}{15}$
+- $\frac{10}{14}$ [Both are even.]{.fb}
+
+::: explain
+8 and 15 share no common factor except 1, so $\frac{8}{15}$ can't be
+simplified.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+You and a friend order a pizza cut into 8 slices. You eat $\frac{1}{4}$ of
+the pizza and your friend eats $\frac{3}{8}$ of it. Type fractions with a
+slash, like `3/4`.
+
+a. Rewrite $\frac{1}{4}$ with a denominator of 8:
+   $\frac{1}{4} = \frac{?}{8}$, where ? $=$ [ ]{.num answer="2"}
+b. What fraction of the pizza did the two of you eat? Write it in simplest
+   form. [ ]{.num answer="5/8" simplest="true" hint="Add 2/8 + 3/8. Same denominators, so add the tops."}
+c. What fraction of the pizza is left?
+   [ ]{.num answer="3/8" simplest="true" hint="The whole pizza is 8/8. Subtract what was eaten."}
+d. Three roommates split the leftovers equally. What fraction of the whole
+   pizza does each roommate get?
+   [ ]{.num answer="1/8" simplest="true" hint="Divide your answer to part c by 3, which is the same as multiplying by 1/3."}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $\frac{1}{4} \cdot \frac{2}{2} = \frac{2}{8}$, so ? $= 2$.
+b. $\frac{2}{8} + \frac{3}{8} = \frac{5}{8}$
+c. $\frac{8}{8} - \frac{5}{8} = \frac{3}{8}$
+d. $\frac{3}{8} \div 3 = \frac{3}{8} \cdot \frac{1}{3} = \frac{3}{24} = \frac{1}{8}$.
+   Each roommate gets one slice.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Give every answer in simplest form.
+
+1. Simplify $\frac{12}{16}$. [ ]{.num answer="3/4" simplest="true"}
+2. Simplify $\frac{30}{42}$. [ ]{.num answer="5/7" simplest="true" hint="Both are divisible by 6."}
+3. $\frac{3}{5} \cdot \frac{10}{21} =$ [ ]{.num answer="2/7" simplest="true"}
+4. $\frac{5}{6} \div \frac{5}{12} =$ [ ]{.num answer="2" simplest="true" hint="Flip the second fraction: 5/6 · 12/5."}
+5. $\frac{3}{10} + \frac{1}{5} =$ [ ]{.num answer="1/2" simplest="true" hint="Change 1/5 to tenths first."}
+6. $\frac{7}{8} - \frac{1}{6} =$ [ ]{.num answer="17/24" simplest="true" hint="A common denominator is 24."}
+7. $-\frac{2}{3} + \frac{1}{4} =$ [ ]{.num answer="-5/12" simplest="true"}
+8. $\left(-\frac{4}{9}\right)\left(-\frac{3}{8}\right) =$ [ ]{.num answer="1/6" simplest="true"}
+9. A recipe calls for $\frac{2}{3}$ cup of sugar. How many cups do you need
+   for a triple batch? [ ]{.num answer="2"} cups
+10. A board is 6 feet long. How many $\frac{3}{4}$-foot pieces can you cut
+    from it? [ ]{.num answer="8" hint="How many 3/4's fit in 6? Divide: 6 ÷ 3/4."} pieces
+11. You hike $\frac{3}{5}$ of a mile, rest, then hike another $\frac{1}{4}$ of
+    a mile. How far did you hike in total?
+    [ ]{.num answer="17/20" simplest="true"} miles
+
+## Key Points
+
+::: keypoints
+- A fraction $\frac{a}{b}$ means $a \div b$. The bottom can never be 0.
+- **Simplify** by dividing the top and bottom by the same number.
+- **Multiply:** tops times tops, bottoms times bottoms.
+- **Divide:** keep the first fraction, change to multiply, and flip the
+  second.
+- **Add or subtract:** get a common denominator first, then combine the tops.
+- Always simplify your final answer.
+:::

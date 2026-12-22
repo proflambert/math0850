@@ -1,0 +1,351 @@
+---
+title: "3.4 - Histograms and Scatterplots"
+body-classes: chapter-page
+---
+
+```{r}
+#| include: false
+source("R/plots.R")
+```
+
+Bar charts work for categories. For **numeric** data, like body mass or
+flipper length, we need different tools. A **histogram** shows how one
+numeric variable is spread out. A **scatterplot** shows how two numeric
+variables relate to each other. This chapter covers histograms first, then
+scatterplots.
+
+## Reading {.core time="8 min"}
+
+### Frequency distributions
+
+A **frequency distribution** groups numeric data into equal-width
+**classes** (or bins) and counts how many values land in each one.
+
+Here are the body masses of the 342 penguins that were weighed, in classes
+500 grams wide:
+
+| Body mass (g) | Frequency |
+|---|---|
+| [2500, 3000) | 9 |
+| [3000, 3500) | 62 |
+| [3500, 4000) | 94 |
+| [4000, 4500) | 59 |
+| [4500, 5000) | 51 |
+| [5000, 5500) | 34 |
+| [5500, 6000) | 29 |
+| [6000, 6500) | 4 |
+
+The notation $[3000, 3500)$ means "3000 up to, but not including, 3500." A
+penguin that weighs exactly 3500 g goes in the **next** class,
+$[3500, 4000)$. Every class has the same width (500 g), and each class
+starts right where the last one ended, so every value fits in exactly one
+class.
+
+### Histograms
+
+A **histogram** draws the frequency distribution:
+
+- The x-axis shows the variable. The class limits are the tick marks, evenly
+  spaced.
+- The y-axis shows the frequency and **starts at 0**.
+- Each bar's height is the class frequency. **The bars touch**, because the
+  classes touch. (A gap means a class with 0 values.)
+
+```{r}
+#| echo: false
+#| fig-width: 6.5
+#| fig-height: 3.6
+#| fig-alt: "Histogram of penguin body mass. The tallest bar is 3500 to 4000 grams, and the bars get shorter toward 6500 grams, with a longer tail on the right."
+hist_plot(penguins$body_mass_g, breaks = seq(2500, 6500, 500), xlab = "Body mass (g)",
+          main = "Body mass of 342 penguins")
+```
+
+### Describing a histogram
+
+When you describe a histogram, talk about its **shape**, **center**, and any
+**unusual values**. These are the four shapes to know:
+
+```{r}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 2.4
+#| fig-alt: "Four sketches of histogram shapes: symmetric (a single hump in the middle), skewed right (hump on the left with a long tail to the right), skewed left (hump on the right with a long tail to the left), and bimodal (two humps)."
+shape <- function(h, main) {
+  par(mar = c(0.6, 0.4, 1.8, 0.4))
+  barplot(h, space = 0, col = pal$main, border = "white", axes = FALSE, main = main,
+          col.main = pal$text, cex.main = 1.1)
+  abline(h = 0, col = "grey60")
+}
+par(mfrow = c(1, 4))
+shape(c(1, 3, 6, 9, 10, 9, 6, 3, 1), "Symmetric")
+shape(c(4, 10, 9, 6, 4, 3, 2, 1, 0.5), "Skewed right")
+shape(c(0.5, 1, 2, 3, 4, 6, 9, 10, 4), "Skewed left")
+shape(c(2, 6, 9, 5, 2, 5, 9, 6, 2), "Bimodal")
+```
+
+- **Symmetric:** the left and right sides are roughly mirror images.
+- **Skewed right:** a long tail stretches to the **right** (a few very large
+  values).
+- **Skewed left:** a long tail stretches to the **left** (a few very small
+  values).
+- **Bimodal:** two humps. That usually means two different groups are mixed
+  together.
+
+**Center:** roughly where the middle of the data is. **Unusual values:**
+values far from the rest, called **outliers**.
+
+> The penguin body masses are skewed right, with most penguins between 3,000
+> and 5,000 g and a center around 4,000 g. There are no clear outliers.
+
+:::: cyu
+::: {.mc answer="3"}
+A class is $[40, 50)$. A value of exactly 50 goes in which class?
+
+- $[40, 50)$ [The parenthesis means 50 is not included in this class.]{.fb}
+- Neither. It's left out. [Every value belongs in exactly one class.]{.fb}
+- $[50, 60)$
+
+::: explain
+$[40, 50)$ stops just before 50, so 50 starts the next class, $[50, 60)$.
+:::
+:::
+::::
+
+### Scatterplots
+
+A **scatterplot** shows two numeric variables at once. Each subject becomes
+one point: the explanatory (independent) variable on the x-axis and the
+response (dependent) variable on the y-axis. The points are **not**
+connected.
+
+Here is each penguin's flipper length and body mass:
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 4
+#| fig-alt: "Scatterplot of body mass against flipper length for 342 penguins. The points rise from lower left to upper right in a fairly tight band."
+scatter_plot(penguins$flipper_length_mm, penguins$body_mass_g, xlab = "Flipper length (mm)",
+             ylab = "Body mass (g)", main = "Body mass vs. flipper length")
+```
+
+Look for the **trend**: Do the points go up from left to right (positive),
+down (negative), or show no pattern? Do they follow a line (linear) or a
+curve (non-linear)? What's the trend in this scatterplot?
+
+::: {.bulb title="Show answer"}
+The points go **up** from left to right, roughly along a straight line: the
+trend is **positive** and **linear**. Penguins with longer flippers tend to
+weigh more. You'll measure exactly how strong this trend is in Chapter 3.7.
+:::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Penguin flipper lengths
+
+Here is a frequency distribution of the flipper lengths of the 342 penguins
+that have one recorded, using classes 5 mm wide.
+
+| Flipper length (mm) | Frequency |
+|---|---|
+| [170, 175) | 2 |
+| [175, 180) | 6 |
+| [180, 185) | 24 |
+| [185, 190) | 45 |
+| [190, 195) | 62 |
+| [195, 200) | 51 |
+| [200, 205) | 19 |
+| [205, 210) | 19 |
+| [210, 215) | 35 |
+| [215, 220) | 36 |
+| [220, 225) | 24 |
+| [225, 230) | 11 |
+| [230, 235) | 8 |
+
+```{r}
+#| echo: false
+#| fig-width: 6.5
+#| fig-height: 3.6
+#| fig-alt: "Histogram of penguin flipper lengths with two humps, one near 190 mm and one near 215 mm."
+hist_plot(penguins$flipper_length_mm, breaks = seq(170, 235, 5), xlab = "Flipper length (mm)",
+          main = "Flipper lengths of 342 penguins")
+```
+
+The histogram is **bimodal**: one hump around 190 mm and another around 215
+mm. Why? Two groups are mixed together. Gentoo penguins have much longer
+flippers than Adelie and Chinstrap penguins.
+
+### Example 2: A negative trend
+
+How does a penguin's bill depth (how tall its bill is) relate to its flipper
+length?
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 4
+#| fig-alt: "Scatterplot of bill depth against flipper length. Overall the points drift downward from upper left to lower right."
+scatter_plot(penguins$flipper_length_mm, penguins$bill_depth_mm, xlab = "Flipper length (mm)",
+             ylab = "Bill depth (mm)", main = "Bill depth vs. flipper length")
+```
+
+> Overall, as flipper length increases, bill depth tends to **decrease**:
+> a **negative** trend. The points are more spread out than in the body mass
+> scatterplot, so the trend is weaker.
+
+::: watch
+- **Use the bracket rule.** A value equal to the right end of a class goes
+  in the **next** class.
+- **Keep class widths equal.** $[10, 15), [15, 25), [25, 30)$ is not
+  allowed.
+- **Histogram bars touch; bar chart bars don't.** Histograms are for
+  numeric data, bar charts for categories.
+- **Start the y-axis at 0.**
+- **Skewed right means the tail is on the right**, not the hump.
+- **Don't connect the dots** on a scatterplot.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+Which graph should you use to show the distribution of penguin bill lengths?
+
+- A bar chart [Bill length is numeric, not categorical.]{.fb}
+- A histogram
+- A pie chart [Pie charts are for categories.]{.fb}
+
+::: explain
+Bill length is one numeric variable, so a histogram shows its distribution.
+:::
+:::
+
+::: {.mc answer="1"}
+Most people in a town earn modest incomes, but a few earn millions. A
+histogram of incomes would most likely be:
+
+- Skewed right
+- Skewed left [The long tail goes toward the large values, on the right.]{.fb}
+- Symmetric [A few huge incomes stretch the right side out.]{.fb}
+
+::: explain
+The few very large incomes make a long tail on the right, so it's skewed
+right.
+:::
+:::
+
+::: {.mc answer="3"}
+A scatterplot of hours of TV watched per day (x) and hours of sleep (y)
+shows points going down from left to right. The trend is:
+
+- Positive [Positive trends go up from left to right.]{.fb}
+- No trend [Going down is a pattern.]{.fb}
+- Negative
+
+::: explain
+As TV time increases, sleep tends to decrease: a negative trend.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+Here are the body masses (in grams) of 15 Adelie penguins:
+
+> 3400, 3650, 3200, 3900, 3550, 3700, 4100, 3450, 3800, 3600, 3300, 3750,
+> 4250, 3500, 3950
+
+Fill in the frequency distribution.
+
+a. $[3000, 3500)$: [ ]{.num answer="4"}
+b. $[3500, 4000)$: [ ]{.num answer="9" hint="Don't forget 3500. It belongs in this class."}
+c. $[4000, 4500)$: [ ]{.num answer="2"}
+d. The class width is [ ]{.num answer="500"} grams.
+e. The histogram's tallest bar is over
+   [ ]{.choice options="3000 to 3500;3500 to 4000;4000 to 4500" answer="3500 to 4000"}
+
+::: gated
+::: {.bulb title="Full solution"}
+| Body mass (g) | Values | Frequency |
+|---|---|---|
+| [3000, 3500) | 3400, 3200, 3450, 3300 | 4 |
+| [3500, 4000) | 3650, 3900, 3550, 3700, 3800, 3600, 3750, 3500, 3950 | 9 |
+| [4000, 4500) | 4100, 4250 | 2 |
+
+The frequencies add to 15 ✓. The value 3500 goes in $[3500, 4000)$ because
+$[3000, 3500)$ doesn't include 3500. Each class is $3500 - 3000 = 500$
+grams wide.
+
+```{r}
+#| echo: false
+#| fig-width: 5
+#| fig-height: 3.2
+#| fig-alt: "Histogram with three bars: 4, 9, and 2."
+m <- c(3400, 3650, 3200, 3900, 3550, 3700, 4100, 3450, 3800, 3600, 3300, 3750, 4250, 3500, 3950)
+hist_plot(m, breaks = seq(3000, 4500, 500), xlab = "Body mass (g)", main = "Body mass of 15 Adelie penguins")
+```
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+**Gas mileage.** Here are the gas mileages of a random sample of 57
+gas-powered 2024 cars.
+
+| Class (mpg) | Frequency |
+|---|---|
+| [10, 15) | 3 |
+| [15, 20) | 14 |
+| [20, 25) | 19 |
+| [25, 30) | 12 |
+| [30, 35) | 5 |
+| [35, 40) | 2 |
+| [40, 45) | 1 |
+| [45, 50) | 0 |
+| [50, 55) | 1 |
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 3.6
+#| fig-alt: "Histogram of gas mileage for 57 cars. Most cars get 15 to 30 mpg, the tallest bar is 20 to 25, and a few cars stretch out to the right up to 55 mpg."
+mpg <- rep(c(12.5, 17.5, 22.5, 27.5, 32.5, 37.5, 42.5, 52.5), c(3, 14, 19, 12, 5, 2, 1, 1))
+hist_plot(mpg, breaks = seq(10, 55, 5), xlab = "Gas mileage (mpg)", main = "Gas mileage of 57 cars (2024 models)")
+```
+
+1. How many cars get at least 30 mpg? [ ]{.num answer="9"}
+2. What proportion of the cars get from 15 up to (not including) 25 mpg?
+   Round to 3 decimals. [ ]{.num answer="0.579" tol="0.001"}
+3. The shape of the histogram is
+   [ ]{.choice options="symmetric;skewed right;skewed left;bimodal" answer="skewed right"}
+4. Why is there a gap between 45 and 50?
+   [ ]{.choice options="No cars got 45 to 50 mpg;The histogram is drawn wrong;45 to 50 is not a valid class" answer="No cars got 45 to 50 mpg"}
+
+**Penguin flippers.** Use the flipper length frequency distribution from
+Example 1.
+
+5. How many penguins have flippers of at least 220 mm?
+   [ ]{.num answer="43" hint="Add the last three classes."}
+6. What proportion of the 342 penguins have flippers under 180 mm? Round to
+   3 decimals. [ ]{.num answer="0.023" tol="0.001"}
+
+**Shapes and trends.** Choose the best description.
+
+7. Test scores where most students scored 85–100 and a few scored very low:
+   [ ]{.choice options="skewed right;skewed left;symmetric;bimodal" answer="skewed left"}
+8. Heights of a mixed group of second graders and their parents:
+   [ ]{.choice options="skewed right;skewed left;symmetric;bimodal" answer="bimodal"}
+9. A scatterplot of a car's age (x) and its value (y) most likely shows a
+   [ ]{.choice options="positive trend;negative trend;no trend" answer="negative trend"}
+10. A scatterplot of shoe size (x) and test score (y) for adults most likely
+    shows [ ]{.choice options="a positive trend;a negative trend;no trend" answer="no trend"}
+
+## Key Points
+
+::: keypoints
+- A **frequency distribution** counts values in equal-width classes. In
+  $[a, b)$, $b$ belongs to the next class.
+- A **histogram** draws it: bars touch, y-axis starts at 0.
+- Describe a histogram's **shape** (symmetric, skewed right/left, bimodal),
+  **center**, and **outliers**.
+- A **scatterplot** shows two numeric variables. Describe the trend:
+  positive, negative, or none; linear or not.
+:::

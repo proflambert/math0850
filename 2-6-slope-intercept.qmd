@@ -1,0 +1,277 @@
+---
+title: "2.6 - Slope-Intercept Form"
+body-classes: chapter-page mastery
+---
+
+If you know where a line **starts** and how fast it **changes**, you know
+everything about it. Slope-intercept form, $y = mx + b$, puts both facts right
+in the equation. It's the form you'll use for the business project. **Writing
+and graphing lines is part of a mastery topic** (lines, Chapters 2.4–2.6).
+
+## Reading {.core time="6 min"}
+
+### y = mx + b
+
+$$
+y = mx + b
+$$
+
+- $m$ is the **slope** (the rate of change).
+- $b$ is the **y-intercept**. The line crosses the y-axis at $(0, b)$ (the
+  starting value).
+
+| Equation | Slope $m$ | y-intercept |
+|---|---|---|
+| $y = 3x + 5$ | $3$ | $(0, 5)$ |
+| $y = -\frac{2}{3}x + 1$ | $-\frac{2}{3}$ | $(0, 1)$ |
+| $y = 4x - 7$ | $4$ | $(0, -7)$ |
+| $y = -x$ | $-1$ | $(0, 0)$ |
+| $y = 6$ | $0$ | $(0, 6)$ |
+
+Notice $y = 4x - 7$ means $b = -7$: the minus sign goes with the number. And
+$y = -x$ has a hidden slope of $-1$ and a hidden $b = 0$.
+
+### Graphing from y = mx + b
+
+1. Plot the y-intercept $(0, b)$.
+2. From there, use the slope as $\frac{\text{rise}}{\text{run}}$ to find a
+   second point. Run to the **right**. Rise **up** if the rise is positive,
+   **down** if it's negative.
+3. Draw the line through the two points.
+
+### Explore it
+
+Move the sliders. Which slider tilts the line? Which one slides it up and
+down without changing its tilt?
+
+::: {.line-explorer m="1" b="2"}
+:::
+
+:::: cyu
+::: {.mc answer="3"}
+In $y = -5x + 2$, what are the slope and the y-intercept?
+
+- slope $2$, y-intercept $(0, -5)$ [The number multiplying $x$ is the slope.]{.fb}
+- slope $5$, y-intercept $(0, 2)$ [The slope keeps its negative sign.]{.fb}
+- slope $-5$, y-intercept $(0, 2)$
+
+::: explain
+$m$ is the coefficient of $x$, which is $-5$. $b$ is the constant, $2$.
+:::
+:::
+::::
+
+### Writing an equation
+
+To write $y = mx + b$, you need two things: $m$ and $b$.
+
+- **From a graph:** read $b$ where the line crosses the y-axis. Count the rise
+  and run between two clear points to get $m$.
+- **From a slope and a point:** put $m$, $x$, and $y$ into $y = mx + b$ and
+  solve for $b$.
+- **From two points:** find $m$ with the slope formula first. Then use either
+  point to find $b$.
+
+## Worked Examples {.core time="8 min"}
+
+### Example 1: Graph a line
+
+Graph $y = \frac{2}{3}x - 4$.
+
+- Plot the y-intercept $(0, -4)$.
+- The slope is $\frac{2}{3}$: go right 3, up 2, to $(3, -2)$.
+- Do it again for a third point to check: $(6, 0)$.
+
+::: {.graph points="0,-4;3,-2;6,0" lines="0.6667,-4" tri="0,-4,3,-2" labels="true"}
+:::
+
+### Example 2: Graph a negative slope
+
+Graph $y = -3x + 2$. Write the slope as $\frac{-3}{1}$.
+
+- Plot $(0, 2)$.
+- Go right 1, **down** 3, to $(1, -1)$.
+
+::: {.graph points="0,2;1,-1" lines="-3,2" tri="0,2,1,-1" labels="true"}
+:::
+
+### Example 3: Write an equation from a graph
+
+::: {.graph points="0,1;2,-4" lines="-2.5,1" tri="0,1,2,-4" labels="true"}
+:::
+
+The line crosses the y-axis at $(0, 1)$, so $b = 1$. From $(0, 1)$ to
+$(2, -4)$ it runs 2 and falls 5, so $m = \frac{-5}{2}$.
+
+$$
+y = -\frac{5}{2}x + 1
+$$
+
+### Example 4: From a slope and a point
+
+Write the line with slope 4 through $(2, 3)$.
+
+$$
+\begin{aligned}
+y &= mx + b \\
+3 &= 4(2) + b && \text{put in } m = 4,\ x = 2,\ y = 3 \\
+3 &= 8 + b \\
+-5 &= b
+\end{aligned}
+$$
+
+So $y = 4x - 5$. Check: $4(2) - 5 = 3$ ✓.
+
+### Example 5: From two points
+
+Write the line through $(1, 7)$ and $(3, 11)$.
+
+1. Slope: $m = \frac{11 - 7}{3 - 1} = \frac{4}{2} = 2$.
+2. Use $(1, 7)$: $\; 7 = 2(1) + b$, so $b = 5$.
+
+So $y = 2x + 5$. Check the other point: $2(3) + 5 = 11$ ✓.
+
+### Example 6: Getting into y = mx + b form
+
+Find the slope and y-intercept of $4x + 2y = 10$. Solve for $y$:
+
+$$
+\begin{aligned}
+4x + 2y &= 10 \\
+2y &= -4x + 10 && \text{subtract } 4x \\
+y &= -2x + 5 && \text{divide every term by 2}
+\end{aligned}
+$$
+
+The slope is $-2$ and the y-intercept is $(0, 5)$.
+
+::: watch
+- **Start at $b$, not at the origin.** Plot $(0, b)$ first, then use the
+  slope.
+- **Rise first, then run.** For $m = \frac{2}{3}$, go up 2 and right 3, not
+  up 3 and right 2.
+- **A whole number slope is over 1.** $m = -3$ means right 1, down 3.
+- **The sign goes with the number.** In $y = 4x - 7$, $b = -7$.
+- **Solve for y first.** In $4x + 2y = 10$ the slope is not 4. Get $y$ by
+  itself, and divide **every** term.
+- **Check your equation** by putting in a point you know is on the line.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+Which equation has slope $\frac{1}{2}$ and y-intercept $(0, -3)$?
+
+- $y = -3x + \frac{1}{2}$ [The slope and intercept are switched.]{.fb}
+- $y = \frac{1}{2}x - 3$
+- $y = \frac{1}{2}x + 3$ [The intercept is $-3$, so it's $-3$.]{.fb}
+
+::: explain
+$y = mx + b$ with $m = \frac{1}{2}$ and $b = -3$.
+:::
+:::
+
+::: {.mc answer="1"}
+A line has slope $-2$ and goes through $(3, 1)$. What is $b$?
+
+- $7$
+- $-5$ [Check: $1 = -2(3) + b$, so $1 = -6 + b$.]{.fb}
+- $1$ [That's the y-value of the point, not the y-intercept.]{.fb}
+
+::: explain
+$1 = -2(3) + b$, so $1 = -6 + b$ and $b = 7$. The line is $y = -2x + 7$.
+:::
+:::
+
+::: {.mc answer="3"}
+What is the slope of $3x + y = 8$?
+
+- $3$ [Solve for $y$ first: $y = -3x + 8$.]{.fb}
+- $8$ [That's the y-intercept.]{.fb}
+- $-3$
+
+::: explain
+Subtract $3x$: $y = -3x + 8$. The slope is $-3$.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+**Part 1.** Graph $y = -\frac{1}{2}x + 3$.
+
+a. Enter the full y-intercept as an $(x, y)$ point: [ ]{.pt answer="0,3"}
+b. From there, go right 2 and
+   [ ]{.choice options="up 1;down 1;up 2;down 2" answer="down 1"}
+c. Click those two points to graph the line.
+
+::: {.graph-line answer="-0.5,3"}
+:::
+
+**Part 2.** Write the equation of the line through $(2, 1)$ and $(6, 9)$.
+
+d. Slope: $m =$ [ ]{.num answer="2"}
+e. Put in $(2, 1)$ and solve: $b =$ [ ]{.num answer="-3"}
+f. The equation is
+   [ ]{.choice options="y = 2x - 3;y = -3x + 2;y = 2x + 1;y = 2x + 3" answer="y = 2x - 3"}
+
+::: gated
+::: {.bulb title="Full solution"}
+**Part 1:** Start at $(0, 3)$. The slope $-\frac{1}{2}$ means right 2, down 1,
+which lands on $(2, 2)$.
+
+::: {.graph points="0,3;2,2" lines="-0.5,3" tri="0,3,2,2" labels="true"}
+:::
+
+**Part 2:** $m = \frac{9 - 1}{6 - 2} = \frac{8}{4} = 2$. Then
+$1 = 2(2) + b$, so $1 = 4 + b$ and $b = -3$. The line is $y = 2x - 3$.
+Check: $2(6) - 3 = 9$ ✓.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Give the slope, and the y-intercept as an $(x, y)$ point.
+
+1. $y = 7x - 2$: $\;m =$ [ ]{.num answer="7"}, $\;$y-intercept: [ ]{.pt answer="0,-2"}
+2. $y = -x + 9$: $\;m =$ [ ]{.num answer="-1"}, $\;$y-intercept: [ ]{.pt answer="0,9"}
+3. $6x + 3y = 12$: $\;m =$ [ ]{.num answer="-2"}, $\;$y-intercept: [ ]{.pt answer="0,4"}
+
+Graph each line by clicking two points on it.
+
+4. $y = 3x - 4$
+
+::: {.graph-line answer="3,-4"}
+:::
+
+5. $y = -\frac{2}{5}x + 2$
+
+::: {.graph-line answer="-0.4,2"}
+:::
+
+Write the equation.
+
+6. Slope $-3$ through $(1, 4)$:
+   [ ]{.choice options="y = -3x + 7;y = -3x + 1;y = 4x - 3;y = -3x - 7" answer="y = -3x + 7"}
+7. Through $(0, -6)$ and $(2, 0)$:
+   [ ]{.choice options="y = 3x - 6;y = -3x - 6;y = 3x + 2;y = -6x + 3" answer="y = 3x - 6"}
+8. Through $(-2, 5)$ and $(4, 2)$:
+   [ ]{.choice options="y = −(1/2)x + 4;y = −2x + 1;y = (1/2)x + 6;y = −(1/2)x + 6" answer="y = −(1/2)x + 4"}
+9. Write the equation of the line graphed below:
+   [ ]{.choice options="y = (3/4)x − 2;y = (4/3)x − 2;y = −2x + 3/4;y = (3/4)x + 2" answer="y = (3/4)x − 2"}
+
+::: {.graph lines="0.75,-2" points="0,-2;4,1" labels="true"}
+:::
+
+10. A gym charges a \$25 sign-up fee plus \$18 per month. Write the total
+    cost $y$ after $x$ months:
+    [ ]{.choice options="y = 18x + 25;y = 25x + 18;y = 43x;y = 18x - 25" answer="y = 18x + 25"}
+
+## Key Points
+
+::: keypoints
+- In $y = mx + b$, $m$ is the slope and $(0, b)$ is the y-intercept.
+- To graph: plot $(0, b)$, then use rise over run to find another point.
+- To write an equation: find $m$, then put a point into $y = mx + b$ to find
+  $b$.
+- Solve for $y$ first if the equation isn't already in $y = mx + b$ form.
+:::

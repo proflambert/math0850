@@ -1,0 +1,298 @@
+---
+title: "4.2 - Graphing Quadratic Functions"
+body-classes: chapter-page mastery
+---
+
+Toss a ball, and its path is a curve: up, over the top, and back down. That
+curve is a **parabola**, the graph of a quadratic function. Parabolas also
+model stopping distances, suspension bridge cables, and the price that brings
+a business the most profit. **Graphing quadratic functions is a mastery
+topic.**
+
+## Reading {.core time="7 min"}
+
+### Quadratic functions
+
+A **quadratic function** can be written in the form
+
+$$
+f(x) = ax^2 + bx + c \qquad (a \neq 0)
+$$
+
+The key: the **largest exponent on $x$ is 2**.
+
+| Quadratic | Not quadratic |
+|---|---|
+| $f(x) = x^2 - 5x + 4$ | $f(x) = x^3 - 2x^2 + 8$ (has an $x^3$) |
+| $g(x) = -2x^2 + 8$ (here $b = 0$) | $g(x) = 3x + 1$ (no $x^2$: it's linear) |
+| $h(x) = 2x^2$ ($b = 0$ and $c = 0$) | $h(x) = 2x^2 + \frac{1}{x}$ (has $x$ in a denominator) |
+
+### Parts of a parabola
+
+- The parabola is a symmetric **U shape**.
+- If $a$ is **positive**, it opens **up** (positive → smile 🙂), and the
+  vertex is the **minimum**.
+- If $a$ is **negative**, it opens **down** (negative → frown 🙁), and the
+  vertex is the **maximum**.
+- The **vertex** is the turning point at the bottom or top.
+- The **line of symmetry** is the vertical line $x = h$ through the vertex,
+  where $h$ is the x-value of the vertex.
+  The two sides of the parabola are mirror images across it.
+- The **y-intercept** is always $(0, c)$. Every parabola has exactly one.
+- A parabola can have **0, 1, or 2** x-intercepts.
+
+Here is $f(x) = x^2 - 5x + 4$:
+
+::: {.graph fn="x^2-5*x+4" dashed="2.5" points="1,0;4,0;0,4;2.5,-2.25" labels="true"}
+:::
+
+- x-intercepts: $(1, 0)$ and $(4, 0)$
+- y-intercept: $(0, 4)$
+- vertex: $(2.5, -2.25)$, a **minimum** because $a = 1$ is positive
+- line of symmetry (dashed): $x = 2.5$
+
+### The vertex formula
+
+The x-coordinate of the vertex is
+
+$$
+x = \frac{-b}{2a}
+$$
+
+Then find the y-coordinate by **evaluating** the function at that $x$.
+
+### Explore it
+
+Move the sliders. What does $a$ do? What happens when $a$ is negative? What
+does $c$ do? Can you make a parabola with no x-intercepts?
+
+::: {.quad-explorer a="1" b="-2" c="-3"}
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+Does $f(x) = -3x^2 + 6x + 1$ open up or down, and is its vertex a minimum or
+a maximum?
+
+- Up, minimum [Look at the sign of $a$, the number in front of $x^2$.]{.fb}
+- Down, maximum
+- Down, minimum [When a parabola opens down, its vertex is the highest point.]{.fb}
+
+::: explain
+$a = -3$ is negative, so the parabola opens down (frown) and the vertex is a
+maximum.
+:::
+:::
+::::
+
+## Worked Examples {.core time="8 min"}
+
+### Example 1: Reading a graph
+
+Here is $g(x) = -2x^2 + 8$:
+
+::: {.graph fn="-2*x^2+8" points="-2,0;2,0;0,8" labels="true"}
+:::
+
+- x-intercepts: $(-2, 0)$ and $(2, 0)$
+- y-intercept and vertex: both $(0, 8)$
+- The vertex is a **maximum** ($a = -2$ is negative).
+- Line of symmetry: $x = 0$ (the y-axis).
+
+### Example 2: Using the vertex formula
+
+Find the vertex of $f(x) = -2x^2 + 6x + 8$. Here $a = -2$, $b = 6$, $c = 8$.
+
+$$
+x = \frac{-b}{2a} = \frac{-6}{2(-2)} = \frac{-6}{-4} = 1.5
+$$
+
+$$
+f(1.5) = -2(1.5)^2 + 6(1.5) + 8 = -2(2.25) + 9 + 8 = 12.5
+$$
+
+The vertex is $(1.5, 12.5)$, a maximum.
+
+### Example 3: More vertices
+
+| Function | $x = \frac{-b}{2a}$ | $y$ | Vertex |
+|---|---|---|---|
+| $f(x) = 3x^2 - 6$ | $\frac{-0}{6} = 0$ | $3(0)^2 - 6 = -6$ | $(0, -6)$ |
+| $f(x) = x^2 - 4x + 4$ | $\frac{4}{2} = 2$ | $4 - 8 + 4 = 0$ | $(2, 0)$ |
+| $f(x) = 7x^2 - 28x + 12$ | $\frac{28}{14} = 2$ | $28 - 56 + 12 = -16$ | $(2, -16)$ |
+
+When there's no $b$ term ($b = 0$), the vertex is on the y-axis, at the
+y-intercept.
+
+### Example 4: Graphing a parabola
+
+Graph $f(x) = -x^2 + 4x + 2$.
+
+1. **y-intercept:** $(0, 2)$.
+2. **Vertex:** $x = \frac{-4}{2(-1)} = 2$, and $f(2) = -4 + 8 + 2 = 6$. The
+   vertex is $(2, 6)$.
+3. **More points:** use the symmetry. $f(1) = -1 + 4 + 2 = 5$, so $(1, 5)$.
+   The mirror point across $x = 2$ is $(3, 5)$. The mirror of $(0, 2)$ is
+   $(4, 2)$.
+4. **Connect** the points with a smooth U shape (here, upside down).
+
+::: {.graph fn="-x^2+4*x+2" dashed="2" points="0,2;1,5;2,6;3,5;4,2" labels="true" labelpos="1,5:left:0:12"}
+:::
+
+::: watch
+- **The sign of $a$ decides up or down**, not the sign of $b$ or $c$.
+- **The vertex formula has a negative:** $x = \frac{-b}{2a}$. If $b = -4$,
+  then $-b = 4$.
+- **Don't forget step 2.** $\frac{-b}{2a}$ is only the x-coordinate. Plug it
+  in to get $y$.
+- **Square negatives with parentheses:** $-(1.5)^2 = -2.25$, and
+  $(-3)^2 = 9$.
+- **Draw a smooth U, not a V.** The bottom (or top) is rounded.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+What is the y-intercept of $f(x) = 2x^2 - 7x + 5$?
+
+- $(5, 0)$ [The y-intercept is on the y-axis, so $x = 0$.]{.fb}
+- $(0, 2)$ [Set $x = 0$. The $x^2$ and $x$ terms disappear.]{.fb}
+- $(0, 5)$
+
+::: explain
+$f(0) = 2(0)^2 - 7(0) + 5 = 5$. The y-intercept is $(0, c) = (0, 5)$.
+:::
+:::
+
+::: {.mc answer="1"}
+What is the x-coordinate of the vertex of $f(x) = x^2 + 8x + 3$?
+
+- $-4$
+- $4$ [$x = \frac{-b}{2a}$, and $b = 8$, so the top is $-8$.]{.fb}
+- $-8$ [Divide by $2a = 2$.]{.fb}
+
+::: explain
+$x = \frac{-8}{2(1)} = -4$.
+:::
+:::
+
+::: {.mc answer="2"}
+A parabola has its vertex at $(3, -1)$. What is its line of symmetry?
+
+- $y = -1$ [The line of symmetry is vertical.]{.fb}
+- $x = 3$
+- $x = -1$ [Use the x-coordinate of the vertex.]{.fb}
+
+::: explain
+The line of symmetry is the vertical line through the vertex: $x = 3$.
+:::
+:::
+
+## Try It {.core time="12 min"}
+
+### Try It 1
+
+Graph $f(x) = x^2 - 2x - 3$.
+
+a. Enter the y-intercept as a point: [ ]{.pt answer="0,-3"}
+b. The x-coordinate of the vertex is $x = \frac{-b}{2a} =$ [ ]{.num answer="1"}
+c. Enter the vertex as a point: [ ]{.pt answer="1,-4"}
+d. The vertex is a
+   [ ]{.choice options="minimum;maximum" answer="minimum"}
+e. Find $f(-1)$, $f(2)$, and $f(3)$. Then plot these five points on the
+   grid: $x = -1, 0, 1, 2, 3$.
+
+::: {.plot-points answer="-1,0;0,-3;1,-4;2,-3;3,0" connect="curve" curve="x^2-2*x-3" labelpos="0,-3:left:0:12;1,-4:right:4:12"}
+:::
+
+f. The x-intercepts are
+   [ ]{.choice options="(−1, 0) and (3, 0);(1, 0) and (−3, 0);(0, −3) only;there are none" answer="(−1, 0) and (3, 0)"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $f(0) = -3$: the y-intercept is $(0, -3)$.
+b. $x = \frac{-(-2)}{2(1)} = \frac{2}{2} = 1$.
+c. $f(1) = 1 - 2 - 3 = -4$: the vertex is $(1, -4)$.
+d. $a = 1$ is positive, so it opens up and the vertex is a **minimum**.
+e. $f(-1) = 1 + 2 - 3 = 0$, $f(2) = 4 - 4 - 3 = -3$, $f(3) = 9 - 6 - 3 = 0$.
+
+::: {.graph fn="x^2-2*x-3" dashed="1" points="-1,0;0,-3;1,-4;2,-3;3,0" labels="true" labelpos="0,-3:left:0:12;1,-4:right:4:12"}
+:::
+
+f. The graph crosses the x-axis at $(-1, 0)$ and $(3, 0)$. The line of
+   symmetry is $x = 1$.
+:::
+:::
+
+### Try It 2
+
+Now one with $a = -1$. Graph $f(x) = -x^2 + 4x - 3$.
+
+a. Enter the y-intercept as a point: [ ]{.pt answer="0,-3"}
+b. The x-coordinate of the vertex is $x = \frac{-b}{2a} =$ [ ]{.num answer="2" hint="Here a = −1 and b = 4. Watch the signs: the bottom is 2(−1) = −2."}
+c. Enter the vertex as a point: [ ]{.pt answer="2,1"}
+d. The vertex is a
+   [ ]{.choice options="minimum;maximum" answer="maximum"}
+e. Find $f(1)$, $f(3)$, and $f(4)$. Then plot these five points on the
+   grid: $x = 0, 1, 2, 3, 4$.
+
+::: {.plot-points answer="0,-3;1,0;2,1;3,0;4,-3" connect="curve" curve="-x^2+4*x-3" labelpos="1,0:left"}
+:::
+
+f. The x-intercepts are
+   [ ]{.choice options="(1, 0) and (3, 0);(−1, 0) and (−3, 0);(0, −3) only;there are none" answer="(1, 0) and (3, 0)"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $f(0) = -0^2 + 4(0) - 3 = -3$: the y-intercept is $(0, -3)$.
+b. $x = \frac{-4}{2(-1)} = \frac{-4}{-2} = 2$.
+c. $f(2) = -(2)^2 + 4(2) - 3 = -4 + 8 - 3 = 1$: the vertex is $(2, 1)$.
+d. $a = -1$ is negative, so it opens down and the vertex is a **maximum**.
+e. $f(1) = -1 + 4 - 3 = 0$, $f(3) = -9 + 12 - 3 = 0$,
+   $f(4) = -16 + 16 - 3 = -3$. (Careful: $-x^2$ means square first, then
+   make it negative, so $-(3)^2 = -9$, not $9$.)
+
+::: {.graph fn="-x^2+4*x-3" dashed="2" points="0,-3;1,0;2,1;3,0;4,-3" labels="true" labelpos="1,0:left"}
+:::
+
+f. The graph crosses the x-axis at $(1, 0)$ and $(3, 0)$. The line of
+   symmetry is $x = 2$.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+For each function, does it open up or down? Then enter the vertex as a
+point.
+
+1. $f(x) = x^2 - 6x + 5$: [ ]{.choice options="up;down" answer="up"}, vertex [ ]{.pt answer="3,-4"}
+2. $f(x) = -x^2 - 2x + 8$: [ ]{.choice options="up;down" answer="down"}, vertex [ ]{.pt answer="-1,9"}
+3. $f(x) = 2x^2 - 9$: [ ]{.choice options="up;down" answer="up"}, vertex [ ]{.pt answer="0,-9"}
+4. $f(x) = 0.5x^2 + 2x$: [ ]{.choice options="up;down" answer="up"}, vertex [ ]{.pt answer="-2,-2"}
+5. Which is a quadratic function?
+   [ ]{.choice options="f(x) = 4x - 9;f(x) = 3 - x²;f(x) = x³ + x²;f(x) = 2ˣ" answer="f(x) = 3 - x²"}
+6. Plot the vertex, the y-intercept, and the points at $x = 1$ and $x = -1$
+   for $f(x) = -x^2 + 9$. (Hint: the vertex and y-intercept are the same
+   point here, so that's 3 points.)
+
+::: {.plot-points answer="0,9;1,8;-1,8"}
+:::
+
+7. Read this graph. The vertex is [ ]{.pt answer="-2,1"}, and the
+   y-intercept is [ ]{.pt answer="0,5"}
+
+::: {.graph fn="x^2+4*x+5"}
+:::
+
+## Key Points
+
+::: keypoints
+- A quadratic function has the form $f(x) = ax^2 + bx + c$. Its graph is a
+  **parabola**.
+- $a > 0$: opens up, vertex is a minimum. $a < 0$: opens down, vertex is a
+  maximum.
+- **y-intercept:** $(0, c)$. **Vertex:** $x = \frac{-b}{2a}$, then evaluate
+  to get $y$. **Line of symmetry:** $x = \frac{-b}{2a}$.
+- To graph: plot the y-intercept and vertex, add a few points (use
+  symmetry), and draw a smooth U.
+:::

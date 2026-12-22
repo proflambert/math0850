@@ -1,0 +1,15 @@
+---
+title: "Unit 2 - Equations and Linear Models"
+---
+
+Unit 2 moves from numbers to algebra. We simplify expressions, solve equations and inequalities, and graph lines, then use linear equations to model a real business, including the break-even point.
+
+## Mastery topics
+
+Most of the Unit 2 test comes from these four topics. Chapters marked
+**★ Mastery topic** deserve extra practice.
+
+- Solving equations ([2.2](2-2-equations.qmd))
+- Solving inequalities ([2.3](2-3-inequalities.qmd))
+- Lines: slope, graphing, and writing y = mx + b ([2.4](2-4-graphing-lines.qmd), [2.5](2-5-slope.qmd), [2.6](2-6-slope-intercept.qmd))
+- Linear models and the break-even point ([2.7](2-7-linear-applications.qmd))

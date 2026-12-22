@@ -1,0 +1,255 @@
+---
+title: "4.6 - Logarithms"
+body-classes: chapter-page
+---
+
+Steve's \$25,000 grows by 2% a year. **How long** until it doubles? Now the
+unknown is the **time**, and time is in the exponent: $25{,}000(1.02)^t =
+50{,}000$. Subtracting, dividing, and square roots can't get a variable out
+of an exponent. We need a new tool: the **logarithm**.
+
+## Reading {.core time="7 min"}
+
+### Undoing operations
+
+Each operation has an opposite that undoes it:
+
+| To solve | Undo it with | Because |
+|---|---|---|
+| $x + 12 = 75$ | subtraction | subtraction undoes addition |
+| $4x = 20$ | division | division undoes multiplication |
+| $x^2 = 81$ | a square root | a square root undoes squaring |
+| $10^x = 10{,}000$ | a **logarithm** | a logarithm undoes an exponent |
+
+### What a logarithm is
+
+The **logarithm** base $b$ of a number asks: "**$b$ to what power** gives
+this number?"
+
+$$
+\log_b a = x \quad \text{means} \quad b^x = a
+$$
+
+- $\log_{10} 10{,}000 = 4$, because $10^4 = 10{,}000$.
+- $\log_2 8 = 3$, because $2^3 = 8$.
+
+### Common log and natural log
+
+- The **common log** has base 10. It's so common that we leave the 10 off:
+  $\log 1000$ means $\log_{10} 1000 = 3$. The `log` key on a calculator is
+  base 10.
+- The **natural log** has base $e \approx 2.718$, a special number like
+  $\pi$ that shows up all over nature. We write $\ln$ instead of $\log_e$.
+  The `ln` key is base $e$.
+
+### The change of base formula
+
+Most calculators only have `log` (base 10) and `ln` (base $e$). For any other
+base, use the **change of base formula**:
+
+$$
+\log_b a = \frac{\log a}{\log b}
+$$
+
+### Solving an exponential equation
+
+To solve $b^x = a$:
+
+1. Get the exponential part by itself.
+2. Rewrite in log form: $x = \log_b a$.
+3. Calculate with change of base: $x = \frac{\log a}{\log b}$.
+
+:::: cyu
+::: {.mc answer="2"}
+What is $\log_3 9$?
+
+- 3 [$3^3 = 27$, not 9.]{.fb}
+- 2
+- 6 [The log asks for an exponent, not a product.]{.fb}
+
+::: explain
+$3$ to what power is $9$? $3^2 = 9$, so $\log_3 9 = 2$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: A whole-number answer
+
+Solve $10^x = 10{,}000$.
+
+$$
+x = \log_{10} 10{,}000 = \log 10{,}000 = 4
+$$
+
+Check: $10^4 = 10{,}000$ ✓.
+
+### Example 2: Change of base
+
+Solve $5^x = 999$.
+
+$$
+x = \log_5 999 = \frac{\log 999}{\log 5} \approx \frac{2.9996}{0.6990} \approx 4.2914
+$$
+
+Check: $5^{4.2914} \approx 998.99$. (It's a hair off because 4.2914 is
+rounded.)
+
+### Example 3: Converting between forms
+
+- Exponential form → log form: $5^2 = 25$ becomes $\log_5 25 = 2$.
+- Log form → exponential form: $\log_4 64 = 3$ becomes $4^3 = 64$.
+
+The base of the log becomes the base of the power. The answer to the log
+becomes the exponent.
+
+### Example 4: How long to double?
+
+Steve's account is $A(t) = 25{,}000(1.02)^t$. When will it reach \$50,000?
+
+$$
+\begin{aligned}
+25{,}000(1.02)^t &= 50{,}000 \\
+(1.02)^t &= 2 && \text{divide both sides by 25,000} \\
+t &= \frac{\log 2}{\log 1.02} \approx 35.0 && \text{change of base}
+\end{aligned}
+$$
+
+The account doubles in about **35 years**.
+
+### Example 5: Decay
+
+A new car's value is $V(t) = 25{,}699(0.82)^t$. When will it be worth
+\$10,000?
+
+$$
+\begin{aligned}
+25{,}699(0.82)^t &= 10{,}000 \\
+(0.82)^t &= \frac{10{,}000}{25{,}699} \approx 0.38912 \\
+t &= \frac{\log 0.38912}{\log 0.82} \approx 4.76
+\end{aligned}
+$$
+
+In a little under 5 years.
+
+### Example 6: The natural log
+
+The `ln` key works just like `log`, but its base is $e \approx 2.718$.
+
+a. Rewrite $\ln 20 = x$ in exponential form. The base of $\ln$ is $e$, so
+   it becomes $e^x = 20$. On a calculator, $\ln 20 \approx 3.00$. Check:
+   $e^{3} \approx 20.09$ ✓.
+b. Solve $e^x = 50$. Rewrite in log form with base $e$:
+   $$x = \ln 50 \approx 3.91$$
+   Check: $e^{3.91} \approx 49.9$ ✓. (No change of base needed, because the
+   calculator has an `ln` key.)
+
+::: calc
+For $\frac{\log 999}{\log 5}$, type `log(999) ÷ log(5)` and press enter.
+Close each parenthesis! Typing `log(999 ÷ log(5))` gives a wrong answer.
+`ln(999) ÷ ln(5)` works too and gives the same answer.
+:::
+
+::: watch
+- **$\frac{\log a}{\log b}$ is not $\log \frac{a}{b}$.** Take each log
+  first, then divide.
+- **The base goes on the bottom.** For $5^x =
+  999$: $\frac{\log 999}{\log 5}$, not $\frac{\log 5}{\log 999}$.
+- **Divide off the starting value first.** In $25{,}000(1.02)^t = 50{,}000$,
+  get $(1.02)^t$ alone before taking logs.
+- **A log is an exponent.** $\log_2 8 = 3$ because $2^3 = 8$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+Solve $2^x = 32$.
+
+- $x = 5$
+- $x = 16$ [That's $32 \div 2$. Ask: 2 to what power is 32?]{.fb}
+- $x = 6$ [$2^6 = 64$.]{.fb}
+
+::: explain
+$2^5 = 32$, so $x = 5$.
+:::
+:::
+
+::: {.mc answer="3"}
+Which is the exponential form of $\log_6 216 = 3$?
+
+- $3^6 = 216$ [The base of the log is 6, so 6 is the base of the power.]{.fb}
+- $216^3 = 6$ [The log's answer, 3, is the exponent.]{.fb}
+- $6^3 = 216$
+
+::: explain
+$\log_6 216 = 3$ means $6^3 = 216$.
+:::
+:::
+
+::: {.mc answer="2"}
+Which expression solves $7^x = 40$?
+
+- $\frac{\log 7}{\log 40}$ [The 40 goes on top.]{.fb}
+- $\frac{\log 40}{\log 7}$
+- $\log \frac{40}{7}$ [Take the log of each number, then divide.]{.fb}
+
+::: explain
+$x = \log_7 40 = \frac{\log 40}{\log 7} \approx 1.896$.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+a. Solve $3^x = 200$. Round to 4 decimals: $x \approx$
+   [ ]{.num answer="4.8227" tol="0.0001"}
+b. The exponential form of $\log_3 81 = 4$ is
+   [ ]{.choice options="3⁴ = 81;4³ = 81;81⁴ = 3;3⁸¹ = 4" answer="3⁴ = 81"}
+c. Maria invests \$1,000 at 5% compounded yearly:
+   $A(t) = 1000(1.05)^t$. To find when it reaches \$3,000, first divide both
+   sides by 1,000 to get $(1.05)^t =$ [ ]{.num answer="3"}
+d. So $t = \frac{\log 3}{\log 1.05} \approx$ [ ]{.num answer="22.52" tol="0.01"} years (2 decimals)
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $x = \log_3 200 = \frac{\log 200}{\log 3} \approx \frac{2.3010}{0.4771}
+   \approx 4.8227$.
+b. The base 3 stays the base, and the 4 becomes the exponent: $3^4 = 81$.
+c. $1000(1.05)^t = 3000$, so $(1.05)^t = 3$.
+d. $t = \frac{\log 3}{\log 1.05} \approx 22.52$ years. Maria's money triples
+   in about 22 and a half years.
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+Solve. Round to 4 decimal places when needed.
+
+1. $2^x = 64$: [ ]{.num answer="6"}
+2. $2^x = 100$: [ ]{.num answer="6.6439" tol="0.0001"}
+3. $2^x = \frac{1}{16}$: [ ]{.num answer="-4" hint="2 to what power is 1/16? Think negative exponents."}
+4. $5^x = 500$: [ ]{.num answer="3.8614" tol="0.0001"}
+5. $4^x = 50$: [ ]{.num answer="2.8219" tol="0.0001"}
+
+Convert to exponential form.
+
+6. $\log_2 32 = 5$: [ ]{.choice options="2⁵ = 32;5² = 32;32⁵ = 2" answer="2⁵ = 32"}
+7. $\log_5 125 = 3$: [ ]{.choice options="3⁵ = 125;5³ = 125;125³ = 5" answer="5³ = 125"}
+8. $\ln 4 = x$: [ ]{.choice options="eˣ = 4;4ˣ = e;xᵉ = 4;10ˣ = 4" answer="eˣ = 4"}
+
+9. A town of 12,500 grows 12% a year: $P(t) = 12{,}500(1.12)^t$. How many
+   years until it doubles to 25,000? (2 decimals)
+   [ ]{.num answer="6.12" tol="0.01"}
+10. $\log 1000 =$ [ ]{.num answer="3"}
+11. Solve $e^x = 10$. Round to 4 decimals: [ ]{.num answer="2.3026" tol="0.0001" hint="x = ln 10"}
+12. $\ln 1 =$ [ ]{.num answer="0" hint="e to what power is 1?"}
+
+## Key Points
+
+::: keypoints
+- A logarithm undoes an exponent: $\log_b a = x$ means $b^x = a$.
+- $\log$ means base 10. $\ln$ means base $e$.
+- **Change of base:** $\log_b a = \frac{\log a}{\log b}$.
+- To solve for an exponent: get the power alone, then
+  $x = \frac{\log(\text{result})}{\log(\text{base})}$.
+:::

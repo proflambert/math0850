@@ -1,0 +1,33 @@
+---
+title: "Palmer Penguins"
+---
+
+```{r}
+#| include: false
+source("R/dataset_page.R")
+```
+
+Measurements of **344 penguins** of three species, observed on three islands
+in the Palmer Archipelago, Antarctica, from 2007 to 2009. Each row is one
+penguin. The penguins weren't chosen at random, so this is a **convenience
+sample**: great for exploring and describing, but use caution when
+generalizing to all penguins.
+
+```{=html}
+<div class="data-preview" data-src="data/penguins.csv" data-rows="10"></div>
+```
+
+<a class="btn btn-primary" href="data-explorer.html?data=penguins">Open in the Data Explorer</a>
+<a class="btn btn-outline-secondary" href="data/penguins.csv" download>Download the CSV file</a>
+
+## Variables
+
+```{r}
+#| echo: false
+#| results: asis
+dataset_table("penguins")
+```
+
+**Source:** collected by Dr. Kristen Gorman and the Palmer Station Long Term
+Ecological Research program, and distributed in the
+[palmerpenguins](https://allisonhorst.github.io/palmerpenguins/) R package.

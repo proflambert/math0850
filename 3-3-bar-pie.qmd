@@ -1,0 +1,246 @@
+---
+title: "3.3 - Bar Charts and Pie Charts"
+body-classes: chapter-page
+---
+
+```{r}
+#| include: false
+source("R/plots.R")
+sp_order <- c("Adelie", "Gentoo", "Chinstrap")
+```
+
+How many penguins of each species are in the data? A list of 344 names
+doesn't answer that at a glance, but a table of counts or a quick chart
+does. This chapter is about summarizing **categorical** data with numbers
+(counts and proportions) and with pictures (bar charts and pie charts).
+
+## Reading {.core time="6 min"}
+
+### Counts and proportions
+
+- The **count** (or frequency) of a category is how many values fall in it.
+- The **proportion** is the fraction of the whole:
+
+$$
+\text{proportion} = \frac{\text{count}}{\text{total}}
+$$
+
+A proportion is a number between 0 and 1. Multiply by 100 to get a percent.
+All the proportions in a table add up to 1 (or very close, after rounding).
+
+### Bar charts
+
+A **bar chart** draws one bar for each category. The height of the bar is
+the count (or proportion).
+
+1. Put the categories along the x-axis. If they have a natural order (like
+   small, medium, large), use it. If not, order the bars from **most to
+   least**.
+2. Start the y-axis at **0** and mark it in equal steps up to a friendly
+   number just above the biggest count.
+3. Draw bars of equal width with gaps between them. Label both axes and give
+   the chart a title.
+
+### Pie charts
+
+A **pie chart** splits a circle into slices, one per category. Each slice's
+size matches the category's proportion of the whole. A full circle is 360°,
+so:
+
+$$
+\text{central angle} = \text{proportion} \times 360^\circ
+$$
+
+Label each slice with its category and **percent** (not the count or the
+degrees).
+
+::: {.callout-tip title="Which is better?"}
+Bar charts make it easy to compare categories, even
+ones that are close in size, and they can show counts. Pie charts make it
+easy to see each category as a **part of the whole**. Pie charts get hard to
+read with more than about 5 slices.
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+In a pie chart, a category has a proportion of 0.25. What is its central
+angle?
+
+- 25° [Multiply the proportion by 360°, not 100.]{.fb}
+- 90°
+- 250° [Use the decimal 0.25, not 25.]{.fb}
+
+::: explain
+$0.25 \times 360^\circ = 90^\circ$, a quarter of the circle.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Penguin species table
+
+Count the penguins of each species, then find each proportion and central
+angle. There are 344 penguins in all.
+
+| Species | Count | Proportion | Central angle |
+|---|---|---|---|
+| Adelie | 152 | $\frac{152}{344} \approx 0.44$ | $0.4419 \times 360^\circ \approx 159^\circ$ |
+| Gentoo | 124 | $\frac{124}{344} \approx 0.36$ | $0.3605 \times 360^\circ \approx 130^\circ$ |
+| Chinstrap | 68 | $\frac{68}{344} \approx 0.20$ | $0.1977 \times 360^\circ \approx 71^\circ$ |
+| **Total** | **344** | **1.00** | **360°** |
+
+::: calc
+Keep the full decimal when you find the angle. Type `152 ÷ 344 × 360` all at
+once and press enter to get `159.0697674`, about 159°. If you round to 0.44
+first, you get 158.4°, which is a little off.
+:::
+
+### Example 2: The bar chart
+
+The species have no natural order, so the bars go from most to least.
+
+```{r}
+#| echo: false
+#| fig-width: 5.5
+#| fig-height: 3.6
+#| fig-alt: "Bar chart of penguin species counts: Adelie 152, Gentoo 124, Chinstrap 68."
+bar_plot(penguins$species, order = sp_order, xlab = "Species",
+         main = "Penguins in the Palmer data, by species",
+         cols = unname(pal$groups[sp_order]))
+```
+
+### Example 3: The pie chart
+
+```{r}
+#| echo: false
+#| fig-width: 4.5
+#| fig-height: 4.2
+#| fig-alt: "Pie chart of penguin species: Adelie 44.2 percent, Gentoo 36 percent, Chinstrap 19.8 percent."
+pie_plot(penguins$species, order = sp_order, main = "Penguins by species",
+         cols = unname(pal$groups[sp_order]))
+```
+
+Notice the Adelie slice is a little less than half the circle, matching its
+proportion of 0.44.
+
+::: watch
+- **Divide by the total**, not by another category. Adelie is
+  $\frac{152}{344}$, not $\frac{152}{124}$.
+- **Use the proportion, not the percent**, for the angle: $0.44 \times
+  360$, not $44 \times 360$.
+- **Start the bar chart's y-axis at 0.** Starting higher makes small
+  differences look huge.
+- **A bar chart is not a histogram.** Bar chart bars have gaps and stand
+  for categories. (Histograms are in Chapter 3.4.)
+- **Label slices with percents**, not degrees.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+In a class of 30 students, 12 have brown eyes. What proportion have brown
+eyes?
+
+- 12 [That's the count.]{.fb}
+- 0.12 [Divide the count by the total: 12 ÷ 30.]{.fb}
+- 0.40
+
+::: explain
+$\frac{12}{30} = 0.40$, or 40%.
+:::
+:::
+
+::: {.mc answer="1"}
+A category's slice in a pie chart has a central angle of 180°. What percent
+of the data is in that category?
+
+- 50%
+- 18% [180° out of 360° is half the circle.]{.fb}
+- 180% [A percent of the whole can't be more than 100%.]{.fb}
+
+::: explain
+$180^\circ \div 360^\circ = 0.5$, which is 50%.
+:::
+:::
+
+::: {.mc answer="2"}
+Which chart is the better choice to compare 12 different car brands?
+
+- A pie chart [Twelve slices would be very hard to read.]{.fb}
+- A bar chart
+
+::: explain
+With many categories, a bar chart is much easier to read and compare.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+The penguins came from three islands: **168** from Biscoe, **124** from
+Dream, and **52** from Torgersen, for a total of 344. Round proportions to 2
+decimal places and angles to the nearest degree.
+
+a. Proportion from Biscoe: [ ]{.num answer="0.49" tol="0.005"}
+b. Proportion from Torgersen: [ ]{.num answer="0.15" tol="0.005"}
+c. Central angle for Biscoe: [ ]{.num answer="176" tol="1"} degrees
+d. Central angle for Torgersen: [ ]{.num answer="54" tol="1"} degrees
+e. In a bar chart, the bars should go in the order
+   [ ]{.choice options="Biscoe, Dream, Torgersen (most to least);Torgersen, Dream, Biscoe (least to most);Dream, Biscoe, Torgersen" answer="Biscoe, Dream, Torgersen (most to least)"}
+
+::: gated
+::: {.bulb title="Full solution"}
+| Island | Count | Proportion | Central angle |
+|---|---|---|---|
+| Biscoe | 168 | $\frac{168}{344} \approx 0.49$ | $\frac{168}{344} \times 360^\circ \approx 176^\circ$ |
+| Dream | 124 | $\frac{124}{344} \approx 0.36$ | $\frac{124}{344} \times 360^\circ \approx 130^\circ$ |
+| Torgersen | 52 | $\frac{52}{344} \approx 0.15$ | $\frac{52}{344} \times 360^\circ \approx 54^\circ$ |
+
+```{r}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 3.6
+#| fig-alt: "Bar chart and pie chart of penguins by island: Biscoe 168, Dream 124, Torgersen 52."
+par(mfrow = c(1, 2))
+bar_plot(penguins$island, order = c("Biscoe", "Dream", "Torgersen"), xlab = "Island", main = "Penguins by island")
+pie_plot(penguins$island, order = c("Biscoe", "Dream", "Torgersen"), main = "Penguins by island")
+```
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+Forty students named their favorite fast-food place.
+
+| Place | Count |
+|---|---|
+| Tacos | 14 |
+| Burgers | 10 |
+| Chicken | 8 |
+| Pizza | 6 |
+| Subs | 2 |
+
+1. Proportion who chose Tacos: [ ]{.num answer="0.35" tol="0.005"}
+2. Proportion who chose Pizza: [ ]{.num answer="0.15" tol="0.005"}
+3. Central angle for Burgers: [ ]{.num answer="90" tol="0.5"} degrees
+4. Central angle for Chicken: [ ]{.num answer="72" tol="0.5"} degrees
+5. Central angle for Subs: [ ]{.num answer="18" tol="0.5"} degrees
+6. What do all five central angles add up to? [ ]{.num answer="360"} degrees
+7. In a survey of 250 people, 30% said they prefer texting to calling. How
+   many people is that? [ ]{.num answer="75"}
+8. A pie chart slice has a central angle of 36°. What percent of the data is
+   in it? [ ]{.num answer="10" tol="0.01"} %
+9. True or false: on a bar chart, the bars should touch.
+   [ ]{.choice options="True;False" answer="False"}
+
+## Key Points
+
+::: keypoints
+- Summarize categorical data with **counts** and **proportions**:
+  proportion = count ÷ total.
+- **Bar chart:** one bar per category, y-axis starts at 0, bars ordered most
+  to least (unless the categories have a natural order).
+- **Pie chart:** central angle = proportion × 360°. Label slices with
+  percents.
+- Bar charts are best for comparing. Pie charts show parts of a whole.
+:::

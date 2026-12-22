@@ -1,0 +1,124 @@
+---
+title: "Formulas and Conversion Factors"
+---
+
+Every formula from the book in one place, organized by unit. The chapter
+where each one is taught is in parentheses.
+
+## Unit 1: Number sense and measurement
+
+**Percents (1.3)**
+
+| To find | Use |
+|---|---|
+| a percent | $p = \frac{a}{t}$ (part ÷ total), then × 100 |
+| an amount | $a = p \cdot t$ (with $p$ as a decimal) |
+
+**Scientific notation (1.4):** $a \cdot 10^n$ with $1 \le a < 10$.
+
+**Order of operations (1.5):** parentheses, exponents, multiply and divide
+(left to right), add and subtract (left to right).
+
+**Perimeter, area, and volume (1.6)**
+
+| Shape | Area | Perimeter |
+|---|---|---|
+| Rectangle | $A = lw$ | $P = 2l + 2w$ |
+| Square | $A = s^2$ | $P = 4s$ |
+| Triangle | $A = \frac{1}{2}bh$ | add the three sides |
+| Circle | $A = \pi r^2$ | $C = 2\pi r = \pi d$ |
+
+| Solid | Volume |
+|---|---|
+| Box | $V = lwh$ |
+| Cube | $V = s^3$ |
+| Cylinder | $V = \pi r^2 h$ |
+| Sphere | $V = \frac{4}{3}\pi r^3$ |
+
+**Unit rates (1.7):** write the rate as a fraction with units, then divide so
+the bottom is 1, like $\frac{\$0.398}{1 \text{ tortilla}}$.
+
+**Conversion factors (1.8)**
+
+| Length | Volume | Time | Mass / Weight |
+|---|---|---|---|
+| 12 in = 1 ft | 3 teaspoons = 1 tablespoon | 60 seconds = 1 minute | 1 kg = 1000 g |
+| 3 ft = 1 yd | 8 fl oz = 1 cup | 60 minutes = 1 hour | 16 oz = 1 lb |
+| 5280 ft = 1 mi | 2 cups = 1 pint | 24 hours = 1 day | 2.2 lb = 1 kg |
+| 1 mi = 1.61 km | 2 pints = 1 quart | 7 days = 1 week | 28.3 g = 1 oz |
+| 2.54 cm = 1 in | 4 quarts = 1 gallon | 52 weeks = 1 year | |
+| 1 m = 3.28 ft | 3.785 L = 1 gallon | 365 days = 1 year | |
+| 1 km = 1000 m | 1 L = 1000 mL | | |
+| | 1 cc = 1 cm³ = 1 mL | | |
+
+## Unit 2: Equations and lines
+
+**Exponent rules (2.1)**
+
+| Rule | In symbols |
+|---|---|
+| Product rule | $a^m \cdot a^n = a^{m+n}$ |
+| Quotient rule | $\frac{a^m}{a^n} = a^{m-n}$ |
+| Power of a power | $(a^m)^n = a^{mn}$ |
+| Power of a product | $(ab)^m = a^m b^m$ |
+| Power of a quotient | $\left(\frac{a}{b}\right)^m = \frac{a^m}{b^m}$ |
+| Negative exponent | $a^{-m} = \frac{1}{a^m}$ |
+
+**Inequalities (2.3):** flip the symbol when you multiply or divide by a
+negative.
+
+**Lines (2.4–2.6)**
+
+| | Formula |
+|---|---|
+| Slope | $m = \frac{y_2 - y_1}{x_2 - x_1}$ |
+| Slope-intercept form | $y = mx + b$ |
+| Standard form | $Ax + By = C$ |
+| Parallel lines | equal slopes |
+| Perpendicular lines | opposite reciprocal slopes |
+
+**Profit (2.7):** $y = mx + b$, where $m$ = sales price − cost per item and
+$b$ = −(startup costs). Break-even: set $y = 0$ and round up.
+
+**Pythagorean Theorem and distance (2.8)**
+
+$$
+a^2 + b^2 = c^2 \qquad d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+## Unit 3: Statistics
+
+| | Formula |
+|---|---|
+| Theoretical probability (3.2) | $p = \frac{X}{N}$ |
+| Sample proportion (3.2) | $\hat{p} = \frac{x}{n}$ |
+| Proportion (3.3) | $\frac{\text{count}}{\text{total}}$ |
+| Pie chart angle (3.3) | proportion × 360° |
+| Mean (3.5) | $\bar{x} = \frac{\sum x}{n}$, $\;\mu = \frac{\sum X}{N}$ |
+| Sample standard deviation (3.6) | $s = \sqrt{\frac{\sum (x - \bar{x})^2}{n - 1}}$ |
+| Regression line (3.7) | $\hat{y} = mx + b$ |
+
+**Empirical rule (3.6):** about 68% of values are within 1 standard deviation
+of the mean, 95% within 2, and 99.7% within 3. Each side of the curve:
+34%, 13.5%, 2.35%, 0.15%.
+
+**Correlation strength (3.7):** $0.7$ to $1$ strong positive, $0.3$ to $0.7$
+moderate positive, $0$ to $0.3$ weak positive, exactly $0$ no correlation, $0$
+to $-0.3$ weak negative, $-0.3$ to $-0.7$ moderate negative, $-0.7$ to $-1$
+strong negative.
+
+## Unit 4: Functions
+
+| | Formula |
+|---|---|
+| Quadratic function (4.2) | $f(x) = ax^2 + bx + c$ |
+| Vertex (4.2) | $x = \frac{-b}{2a}$, then $y = f\!\left(\frac{-b}{2a}\right)$ |
+| Quadratic formula (4.3) | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ |
+| Projectile height in feet (4.4) | $h(t) = -16t^2 + v_0 t + h_0$ |
+| Exponential function (4.5) | $f(t) = a(b)^t$ |
+| Exponential growth (4.5) | $f(t) = a(1 + r)^t$ |
+| Exponential decay (4.5) | $f(t) = a(1 - r)^t$ |
+| Simple interest (4.5) | $A(t) = P + Prt$ |
+| Compound interest (4.5) | $A(t) = P(1 + r)^t$ |
+| Logarithm (4.6) | $\log_b a = x$ means $b^x = a$ |
+| Change of base (4.6) | $\log_b a = \frac{\log a}{\log b}$ |

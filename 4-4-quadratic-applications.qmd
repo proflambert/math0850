@@ -1,0 +1,242 @@
+---
+title: "4.4 - Quadratic Applications"
+body-classes: chapter-page mastery
+---
+
+Now we put Chapters 4.1–4.3 to work. In a real quadratic problem, every
+key point of the parabola answers a real question. The **y-intercept** is
+the starting value, the **vertex** is the highest (or lowest) value and when
+it happens, and the **x-intercepts** are where the output is zero, like when
+a ball hits the ground or a business breaks even. **Quadratic applications
+are a mastery topic.**
+
+## Reading {.core time="5 min"}
+
+### What each point means
+
+| Point | How to find it | What it usually means |
+|---|---|---|
+| **y-intercept** $(0, c)$ | Put in 0 for the input | The starting value (launch height, profit when you spend nothing) |
+| **vertex** | $x = \frac{-b}{2a}$, then evaluate | The **maximum** (or minimum) output, and the input where it happens |
+| **x-intercepts** | Set the function = 0; use the quadratic formula | When the output is 0 (hits the ground, breaks even) |
+| A given output | Set the function = that value, get 0 on one side, use the formula | When the output reaches a certain value |
+
+### Projectiles
+
+When something is thrown or launched, its height in **feet** after $t$
+seconds is often modeled by
+
+$$
+h(t) = -16t^2 + v_0 t + h_0
+$$
+
+where $h_0$ is the starting height and $v_0$ is the starting upward speed.
+The $-16$ comes from gravity. Because $a = -16$ is negative, the parabola
+opens **down**, and the vertex is the **maximum height**.
+
+### Answer in context
+
+Always answer with a sentence that uses the units. "The vertex is (1.25, 37)"
+is not enough. Say: "After 1.25 seconds, the boulder reaches its maximum
+height of 37 feet."
+
+:::: cyu
+::: {.mc answer="3"}
+A ball's height is $h(t) = -16t^2 + 48t + 4$. Which value tells you the
+ball's maximum height?
+
+- The y-value of the y-intercept [That's the starting height, at $t = 0$.]{.fb}
+- The x-value of the vertex [That's **when** the ball is highest (the time), not how high it is.]{.fb}
+- The y-value of the vertex
+- The x-value of the x-intercept [That's the time when the height is 0: when it lands.]{.fb}
+
+::: explain
+The parabola opens down ($a = -16$), so the vertex is the highest point. Its
+x-value is the time, and its y-value is the height, so the **y-value of the
+vertex** is the maximum height.
+:::
+:::
+::::
+
+## Worked Examples {.core time="9 min"}
+
+### Example 1: The catapult
+
+A boulder is launched from a 12-foot catapult. Its height in feet after $t$
+seconds is $h(t) = -16t^2 + 40t + 12$.
+
+::: {.graph fn="-16*x^2+40*x+12" xmin="0" xmax="3" ymin="0" ymax="40" xstep="0.25" ystep="5" xlabelstep="0.5" ylabelstep="10" xlabel="t (seconds)" ylabel="h (feet)" points="0,12;1.25,37;2.771,0" labels="true"}
+:::
+
+**y-intercept:** $h(0) = 12$. The boulder starts 12 feet up (the top of the
+catapult).
+
+**Vertex:** $t = \frac{-40}{2(-16)} = \frac{-40}{-32} = 1.25$, and
+$h(1.25) = -16(1.5625) + 40(1.25) + 12 = -25 + 50 + 12 = 37$.
+
+> After 1.25 seconds, the boulder reaches its maximum height of 37 feet.
+
+**When does it hit the ground?** Set $h(t) = 0$ and use the formula with
+$a = -16$, $b = 40$, $c = 12$:
+
+$$
+t = \frac{-40 \pm \sqrt{40^2 - 4(-16)(12)}}{2(-16)} = \frac{-40 \pm \sqrt{2368}}{-32} \approx \frac{-40 \pm 48.66}{-32}
+$$
+
+$t \approx -0.27$ or $t \approx 2.77$. Time can't be negative, so the
+boulder hits the ground after about **2.77 seconds**.
+
+**When is it 30 feet high?** Set $h(t) = 30$, then subtract 30 to get 0 on
+one side:
+
+$$
+-16t^2 + 40t + 12 = 30 \quad\to\quad -16t^2 + 40t - 18 = 0
+$$
+
+$$
+t = \frac{-40 \pm \sqrt{1600 - 1152}}{-32} = \frac{-40 \pm \sqrt{448}}{-32} \approx \frac{-40 \pm 21.17}{-32}
+$$
+
+$t \approx 0.59$ s (on the way up) and $t \approx 1.91$ s (on the way
+down). Check the graph: it crosses 30 feet twice.
+
+### Example 2: Advertising and profit
+
+A company's monthly profit is $P(x) = -2x^2 + 16x - 8$, where $x$ is the
+advertising budget and $P$ is the profit, both in **thousands** of dollars.
+
+::: {.graph fn="-2*x^2+16*x-8" xmin="0" xmax="8" ymin="-10" ymax="30" xstep="1" ystep="5" ylabelstep="10" xlabel="x (ad budget, $1000s)" ylabel="P ($1000s)" points="0,-8;4,24" labels="true"}
+:::
+
+- **y-intercept:** $P(0) = -8$. With no advertising, the company **loses**
+  \$8,000 a month.
+- **Vertex:** $x = \frac{-16}{2(-2)} = 4$ and $P(4) = -32 + 64 - 8 = 24$.
+  "Spending \$4,000 on advertising gives the maximum profit of \$24,000 a
+  month."
+- **Break-even:** set $P(x) = 0$:
+  $x = \frac{-16 \pm \sqrt{256 - 64}}{-4} \approx \frac{-16 \pm 13.86}{-4}$,
+  so $x \approx 0.54$ or $x \approx 7.46$. The company breaks even when it
+  spends about \$540 or about \$7,460. Between those amounts, it makes a
+  profit.
+
+::: watch
+- **Ignore negative times.** A negative answer for $t$ happened "before
+  launch" and doesn't make sense.
+- **Get 0 on one side** before using the formula for a given height:
+  $h(t) = 30$ becomes $-16t^2 + 40t - 18 = 0$.
+- **Watch the units.** If $x$ and $P$ are in thousands, $x = 4$ means
+  \$4,000.
+- **The vertex has two parts.** The input says **when** (or how much), and
+  the output says **how high** (or how much profit).
+- **Square first, then multiply by $-16$:** $-16(1.25)^2 = -16(1.5625) =
+  -25$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+A ball's height is $h(t) = -16t^2 + 32t + 6$. When does it reach its maximum
+height?
+
+- At $t = 2$ seconds [$t = \frac{-b}{2a} = \frac{-32}{-32}$.]{.fb}
+- At $t = 6$ seconds [6 is the starting height, not a time.]{.fb}
+- At $t = 1$ second
+
+::: explain
+$t = \frac{-32}{2(-16)} = 1$ second.
+:::
+:::
+
+::: {.mc answer="1"}
+Same ball. What is its maximum height?
+
+- 22 feet
+- 6 feet [That's the starting height.]{.fb}
+- 54 feet [Evaluate at $t = 1$: $-16 + 32 + 6$.]{.fb}
+
+::: explain
+$h(1) = -16(1)^2 + 32(1) + 6 = 22$ feet.
+:::
+:::
+
+::: {.mc answer="2"}
+Solving $h(t) = 0$ for a thrown ball gives $t \approx -0.2$ and
+$t \approx 3.4$. When does the ball land?
+
+- After 0.2 seconds [Negative time happened before the throw, so throw it out.]{.fb}
+- After about 3.4 seconds
+- Both times [Only one of them makes sense in the real situation.]{.fb}
+
+::: explain
+Time can't be negative, so the ball lands after about 3.4 seconds.
+:::
+:::
+
+## Try It {.core time="7 min"}
+
+At a basketball game, a T-shirt cannon launches a shirt from 5 feet up. Its
+height after $t$ seconds is $h(t) = -16t^2 + 64t + 5$.
+
+a. The starting height: [ ]{.num answer="5"} feet
+b. The time of the maximum height: $t =$ [ ]{.num answer="2"} seconds
+c. The maximum height: [ ]{.num answer="69"} feet
+d. Use the quadratic formula. Nobody catches the shirt, and it hits the
+   floor after about [ ]{.num answer="4.08" tol="0.01"} seconds (2
+   decimals)
+e. Complete the sentence: after 2 seconds, the shirt reaches its
+   [ ]{.choice options="maximum;minimum" answer="maximum"} height of 69 feet.
+
+::: gated
+::: {.bulb title="Full solution"}
+::: {.graph fn="-16*x^2+64*x+5" xmin="0" xmax="4.5" ymin="0" ymax="75" xstep="0.5" ystep="5" xlabelstep="1" ylabelstep="10" xlabel="t (seconds)" ylabel="h (feet)" points="0,5;2,69;4.077,0" labels="true"}
+:::
+
+a. $h(0) = 5$ feet.
+b. $t = \frac{-64}{2(-16)} = 2$ seconds.
+c. $h(2) = -16(4) + 128 + 5 = 69$ feet.
+d. $t = \frac{-64 \pm \sqrt{64^2 - 4(-16)(5)}}{2(-16)} = \frac{-64 \pm
+   \sqrt{4416}}{-32} \approx \frac{-64 \pm 66.45}{-32}$, so
+   $t \approx -0.08$ (throw out) or $t \approx 4.08$ seconds.
+e. "After 2 seconds, the shirt reaches its maximum height of 69 feet."
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+A diver jumps from a 10-foot board. Her height above the water after $t$
+seconds is $h(t) = -16t^2 + 8t + 10$.
+
+1. Time of her maximum height: [ ]{.num answer="0.25" tol="0.001"} seconds
+2. Her maximum height: [ ]{.num answer="11" tol="0.001"} feet
+3. When she hits the water (2 decimals): [ ]{.num answer="1.08" tol="0.01"} seconds
+
+A small business sells phone cases. Its weekly profit is
+$P(x) = -5x^2 + 200x - 1500$ dollars when it charges $x$ dollars per case.
+
+4. The price that gives the maximum profit: \$[ ]{.num answer="20" tol="0.001"}
+5. The maximum weekly profit: \$[ ]{.num answer="500" tol="0.001"}
+6. The business breaks even at two prices. The lower one is
+   \$[ ]{.num answer="10" tol="0.01"} and the higher one is
+   \$[ ]{.num answer="30" tol="0.01"}
+7. $P(0) = -1500$. What does that mean?
+   [ ]{.choice options="Giving the cases away free loses $1,500 a week;The business sells 1,500 cases;The maximum profit is $1,500" answer="Giving the cases away free loses $1,500 a week"}
+
+A rocket is launched from the ground: $h(t) = -16t^2 + 96t$.
+
+8. Maximum height: [ ]{.num answer="144"} feet
+9. When does it reach 80 feet on the way **up**? (2 decimals)
+   [ ]{.num answer="1" tol="0.01"} seconds
+10. When does it land? [ ]{.num answer="6" tol="0.01"} seconds
+
+## Key Points
+
+::: keypoints
+- **y-intercept:** the starting value. **Vertex:** the maximum (or minimum)
+  and when it happens. **x-intercepts:** when the output is 0.
+- Projectile height in feet: $h(t) = -16t^2 + v_0 t + h_0$. It opens down,
+  so the vertex is the maximum height.
+- For a given output, set the function equal to it, get 0 on one side, and
+  use the quadratic formula.
+- Throw out answers that don't make sense (like negative time), and answer in
+  a sentence with units.
+:::

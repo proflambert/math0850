@@ -1,0 +1,225 @@
+---
+title: "1.4 - Exponents and Scientific Notation"
+body-classes: chapter-page
+---
+
+Scientists, economists, and engineers work with numbers that are huge (the
+national debt, the distance to the sun) or tiny (the size of an atom).
+Scientific notation makes those numbers easy to write and compare, and it's
+built on exponents, especially powers of 10.
+
+## Reading {.core time="6 min"}
+
+### Exponents
+
+An **exponent** tells how many times to multiply a number, the **base**, by
+itself.
+
+$$2^4 = 2 \cdot 2 \cdot 2 \cdot 2 = 16$$
+
+Here 2 is the base and 4 is the exponent. We say "2 to the 4th power."
+
+| Rule | In symbols | Example |
+|---|---|---|
+| Zero exponent | $a^0 = 1$ | $7^0 = 1$ |
+| Exponent of one | $a^1 = a$ | $7^1 = 7$ |
+| Product rule (same base) | $a^m \cdot a^n = a^{m+n}$ | $2^3 \cdot 2^4 = 2^7 = 128$ |
+| Quotient rule (same base) | $\frac{a^m}{a^n} = a^{m-n}$ | $\frac{10^8}{10^5} = 10^3 = 1000$ |
+| Negative exponent | $a^{-m} = \frac{1}{a^m}$ | $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$ |
+
+### Powers of 10
+
+| $10^3$ | $10^2$ | $10^1$ | $10^0$ | $10^{-1}$ | $10^{-2}$ | $10^{-3}$ |
+|---|---|---|---|---|---|---|
+| $1000$ | $100$ | $10$ | $1$ | $0.1$ | $0.01$ | $0.001$ |
+
+A positive exponent on 10 counts zeros in a big number. A negative exponent
+counts places after the decimal point in a small number.
+
+### Scientific notation
+
+A number in **scientific notation** looks like $a \cdot 10^n$, where $a$ is at
+least 1 and less than 10 (one nonzero digit before the decimal point) and $n$
+is an integer.
+
+- **Big numbers** have a **positive** $n$: $4{,}580{,}000 = 4.58 \cdot 10^6$
+- **Small numbers** have a **negative** $n$: $0.00072 = 7.2 \cdot 10^{-4}$
+
+The exponent $n$ tells how many places the decimal point moves.
+
+:::: cyu
+::: {.mc answer="2"}
+What is $5^0$?
+
+- $0$ [This is the most common exponent mistake. Any nonzero number to the 0 power is 1.]{.fb}
+- $1$
+- $5$ [That's $5^1$.]{.fb}
+
+::: explain
+The zero exponent rule says $a^0 = 1$. One way to see it: $\frac{5^3}{5^3}$
+is 1 (anything divided by itself), and the quotient rule gives
+$5^{3-3} = 5^0$.
+:::
+:::
+::::
+
+:::: cyu
+::: {.mc answer="3"}
+Which number is written correctly in scientific notation?
+
+- $45 \cdot 10^3$ [The front number has to be between 1 and 10. This should be $4.5 \cdot 10^4$.]{.fb}
+- $0.8 \cdot 10^{-2}$ [The front number has to be at least 1. This should be $8 \cdot 10^{-3}$.]{.fb}
+- $6.02 \cdot 10^{5}$
+
+::: explain
+$6.02$ has one nonzero digit before the decimal point, so $6.02 \cdot 10^5$ is
+correct scientific notation.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Evaluating exponents
+
+a. $3^4 = 3 \cdot 3 \cdot 3 \cdot 3 = 81$
+b. $(-2)^3 = (-2)(-2)(-2) = -8$. An odd number of negatives gives a negative.
+c. $(-2)^4 = 16$. An even number of negatives gives a positive.
+d. $10^{-3} = \frac{1}{10^3} = \frac{1}{1000} = 0.001$
+
+### Example 2: Using the rules
+
+a. $5^2 \cdot 5^3 = 5^{2+3} = 5^5 = 3125$
+b. $\frac{4^6}{4^4} = 4^{6-4} = 4^2 = 16$
+c. $3^{-2} = \frac{1}{3^2} = \frac{1}{9}$
+
+### Example 3: Writing numbers in scientific notation
+
+a. $93{,}000{,}000$. Move the decimal point left until one digit is in front:
+   $9.3$. It moved 7 places, and the number is big, so $9.3 \cdot 10^7$.
+b. $0.000815$. Move the decimal point right until one nonzero digit is in
+   front: $8.15$. It moved 4 places, and the number is small, so
+   $8.15 \cdot 10^{-4}$.
+
+### Example 4: Writing numbers in standard form
+
+a. $3.1 \cdot 10^5$: move the decimal point 5 places right: $310{,}000$.
+b. $6.02 \cdot 10^{-3}$: move the decimal point 3 places left: $0.00602$.
+
+### Example 5: Debt per person
+
+In 1930, the U.S. population was about 122,775,046 and the national debt was
+about \$16 billion. How much debt was that per person?
+
+"Dollars per person" means dollars divided by people:
+
+$$\frac{\$16{,}000{,}000{,}000}{122{,}775{,}046 \text{ people}} \approx \$130.32 \text{ per person}$$
+
+In scientific notation, the same problem is easier to type and to think
+about:
+
+$$\frac{1.6 \cdot 10^{10}}{1.23 \cdot 10^{8}} \approx 1.3 \cdot 10^{2} = 130$$
+
+Look up today's debt and population, and compare. We'll do this together in
+class.
+
+::: watch
+- **An exponent is not multiplication.** $2^3 = 2 \cdot 2 \cdot 2 = 8$, not
+  $2 \cdot 3 = 6$.
+- **Anything (except 0) to the zero power is 1**, not 0.
+- **A negative exponent does not make the number negative.**
+  $2^{-3} = \frac{1}{8}$, which is positive and small.
+- **The product and quotient rules only work with the same base.**
+  $2^3 \cdot 5^2$ can't be combined into one power.
+- **Big numbers get positive exponents, small numbers get negative ones.** If
+  you get $93{,}000{,}000 = 9.3 \cdot 10^{-7}$, the sign is backward.
+- **The front number must be between 1 and 10.** $45 \cdot 10^3$ is not
+  scientific notation.
+:::
+
+::: calc
+- Look for a power key, often labeled **^**, **xʸ**, or **x²** for squares.
+  To find $3^4$, type `3 ^ 4`.
+- For scientific notation, look for a key labeled **×10ⁿ** or **EE**. On the
+  TI-30XS, type `9.3`, press **×10ⁿ**, then type `7`. This avoids typing all
+  the zeros.
+- Put negative bases in parentheses: `(-2)^4` gives 16, but `-2^4` gives
+  $-16$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+What is $2^{-3}$?
+
+- $-8$ [A negative exponent doesn't make the number negative.]{.fb}
+- $\frac{1}{8}$
+- $-6$ [An exponent isn't multiplication.]{.fb}
+
+::: explain
+$2^{-3} = \frac{1}{2^3} = \frac{1}{8}$.
+:::
+:::
+
+::: {.mc answer="1"}
+Which is $0.0045$ in scientific notation?
+
+- $4.5 \cdot 10^{-3}$
+- $4.5 \cdot 10^{3}$ [That's 4,500. Small numbers get negative exponents.]{.fb}
+- $45 \cdot 10^{-4}$ [Equal in value, but the front number has to be between 1 and 10.]{.fb}
+
+::: explain
+Move the decimal point 3 places right to get $4.5$. The number is small, so
+the exponent is $-3$.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+The distance from Earth to the sun is about 93,000,000 miles. Light travels
+about 186,000 miles per second.
+
+a. Write 93,000,000 in scientific notation: $9.3 \cdot 10^{n}$, where
+   $n =$ [ ]{.num answer="7"}
+b. Write 186,000 in scientific notation: $1.86 \cdot 10^{n}$, where
+   $n =$ [ ]{.num answer="5"}
+c. How many seconds does sunlight take to reach Earth? Divide the distance by
+   the speed. [ ]{.num answer="500" hint="Divide the front numbers (9.3 ÷ 1.86) and subtract the exponents (7 - 5)."} seconds
+d. About how many minutes is that? Round to the nearest tenth.
+   [ ]{.num answer="8.3" tol="0.05" hint="There are 60 seconds in a minute."} minutes
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $93{,}000{,}000 = 9.3 \cdot 10^7$ (the decimal point moves 7 places).
+b. $186{,}000 = 1.86 \cdot 10^5$
+c. $\frac{9.3 \cdot 10^7}{1.86 \cdot 10^5} = \frac{9.3}{1.86} \cdot 10^{7-5} = 5 \cdot 10^2 = 500$ seconds
+d. $500 \div 60 \approx 8.3$ minutes. The sunlight you see left the sun about
+   8 minutes ago.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+1. $2^5 =$ [ ]{.num answer="32"}
+2. $(-3)^4 =$ [ ]{.num answer="81"}
+3. $(-3)^3 =$ [ ]{.num answer="-27"}
+4. $7^0 =$ [ ]{.num answer="1"}
+5. $4^2 \cdot 4^1 =$ [ ]{.num answer="64" hint="Add the exponents: 4^3."}
+6. $\frac{5^6}{5^4} =$ [ ]{.num answer="25" hint="Subtract the exponents: 5^2."}
+7. $3^{-2} =$ (as a fraction) [ ]{.num answer="1/9"}
+8. $10^{-4} =$ (as a decimal) [ ]{.num answer="0.0001"}
+9. $52{,}300{,}000 = 5.23 \cdot 10^n$, where $n =$ [ ]{.num answer="7"}
+10. $0.00061 = 6.1 \cdot 10^n$, where $n =$ [ ]{.num answer="-4" hint="Small numbers have negative exponents."}
+11. Write $2.5 \cdot 10^4$ in standard form. [ ]{.num answer="25000"}
+12. Write $9.1 \cdot 10^{-3}$ in standard form. [ ]{.num answer="0.0091"}
+13. $(4 \cdot 10^6)(2 \cdot 10^3) = 8 \cdot 10^n$, where $n =$ [ ]{.num answer="9" hint="Multiply the front numbers and add the exponents."}
+
+## Key Points
+
+::: keypoints
+- $a^n$ means multiply $a$ by itself $n$ times.
+- $a^0 = 1$, $a^1 = a$, $a^m \cdot a^n = a^{m+n}$, $\frac{a^m}{a^n} = a^{m-n}$,
+  $a^{-m} = \frac{1}{a^m}$.
+- Scientific notation is $a \cdot 10^n$ with $1 \le a < 10$.
+- Big numbers have positive exponents. Small numbers have negative exponents.
+:::

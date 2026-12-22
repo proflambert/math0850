@@ -1,0 +1,272 @@
+---
+title: "2.8 - The Pythagorean Theorem and Distance"
+body-classes: chapter-page
+---
+
+How long a ladder do you need to reach a window? How big is a "65-inch" TV,
+really? How far apart are two spots on a map? A right triangle answers all
+three. The Pythagorean Theorem is over 2,500 years old and still one of the
+most useful formulas in math.
+
+## Reading {.core time="6 min"}
+
+### Right triangles
+
+A **right triangle** has one 90° angle, marked with a small square.
+
+- The two sides that form the right angle are the **legs**, $a$ and $b$.
+- The side across from the right angle is the **hypotenuse**, $c$. It's
+  always the **longest** side.
+
+```{=html}
+<svg viewBox="0 0 320 190" role="img" aria-label="A right triangle with legs a and b and hypotenuse c across from the right angle" style="max-width:320px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.s{fill:#eaf2fb;stroke:#2b3a55;stroke-width:1.5}.l{font:italic 600 17px system-ui,sans-serif;fill:#2b3a55;text-anchor:middle}.h{font:italic 700 17px system-ui,sans-serif;fill:#cf222e;text-anchor:middle}</style>
+  <polygon class="s" points="40,160 260,160 40,30"/>
+  <polyline points="40,144 56,144 56,160" fill="none" stroke="#2b3a55" stroke-width="1.5"/>
+  <text class="l" x="24" y="100">a</text><text class="l" x="150" y="180">b</text><text class="h" x="165" y="88">c</text>
+</svg>
+```
+
+### The Pythagorean Theorem
+
+In any right triangle:
+
+$$
+a^2 + b^2 = c^2
+$$
+
+The two legs squared add up to the hypotenuse squared.
+
+- **Finding the hypotenuse:** $c = \sqrt{a^2 + b^2}$. Add the squares.
+- **Finding a leg:** $a = \sqrt{c^2 - b^2}$. Subtract the squares
+  (big minus small).
+
+**Is it a right triangle?** To check, see if $a^2 + b^2 = c^2$, using the
+longest side as $c$. For sides 3, 4, and 5: $3^2 + 4^2 = 9 + 16 = 25 = 5^2$,
+so yes. For sides 4, 5, and 6: $16 + 25 = 41$, but $6^2 = 36$, so no.
+
+Most answers aren't whole numbers, so you'll round. A **square root**
+$\sqrt{n}$ undoes squaring: $\sqrt{49} = 7$ because $7^2 = 49$.
+
+::: calc
+Use the $\sqrt{\;}$ key (on the TI-30XS it's `2nd` then `x²`). Put the whole
+sum under the root: `√(3.2² + 1.6²)` and press enter. If your calculator puts
+the `√` after the number instead, find the sum first, then press `√`. On a
+phone, turn it sideways for the scientific keys.
+:::
+
+:::: cyu
+::: {.mc answer="3"}
+A right triangle has sides 8, 15, and 17. Which side is the hypotenuse?
+
+- 8 [The hypotenuse is the longest side.]{.fb}
+- 15 [The hypotenuse is the longest side.]{.fb}
+- 17
+
+::: explain
+The hypotenuse is always the longest side. Check: $8^2 + 15^2 = 64 + 225 =
+289 = 17^2$ ✓.
+:::
+:::
+::::
+
+### The distance formula
+
+To find the distance between two points on a graph, draw a right triangle.
+The horizontal leg is the change in $x$, the vertical leg is the change in
+$y$, and the distance is the hypotenuse.
+
+::: {.graph points="2,7;5,1" segments="2,7,5,1" tri="2,7,5,1" labels="true"}
+:::
+
+That gives the **distance formula**:
+
+$$
+d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+It's just $c = \sqrt{a^2 + b^2}$ in disguise.
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: How big is the TV?
+
+TVs are measured along the **diagonal**. A TV screen is 57 inches wide and 32
+inches tall. What size is it?
+
+$$
+c = \sqrt{57^2 + 32^2} = \sqrt{3249 + 1024} = \sqrt{4273} \approx 65.4 \text{ inches}
+$$
+
+It's sold as a 65-inch TV.
+
+### Example 2: Finding a leg
+
+A 12-foot ladder leans against a wall. Its base is 4 feet from the wall. How
+high up the wall does it reach?
+
+The ladder is the **hypotenuse** (it's across from the right angle where the
+wall meets the ground). The 4 feet is a leg.
+
+$$
+a = \sqrt{12^2 - 4^2} = \sqrt{144 - 16} = \sqrt{128} \approx 11.3 \text{ feet}
+$$
+
+```{=html}
+<svg viewBox="0 0 300 200" role="img" aria-label="A 12-foot ladder leaning against a wall, base 4 feet from the wall, reaching an unknown height" style="max-width:300px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.w{fill:#d0d7de}.s{fill:#eaf2fb;stroke:#2b3a55;stroke-width:1.5}.l{font:600 15px system-ui,sans-serif;fill:#2b3a55;text-anchor:middle}</style>
+  <rect class="w" x="200" y="10" width="14" height="172"/><line x1="20" y1="182" x2="280" y2="182" stroke="#2b3a55" stroke-width="2"/>
+  <polygon class="s" points="200,182 140,182 200,20"/>
+  <polyline points="200,168 186,168 186,182" fill="none" stroke="#2b3a55" stroke-width="1.5"/>
+  <text class="l" x="170" y="198">4 ft</text><text class="l" x="148" y="100">12 ft</text><text class="l" x="236" y="104">?</text>
+</svg>
+```
+
+### Example 3: A boat trip
+
+A boat sails 3.2 miles north, then 1.6 miles east. How far is it from where
+it started?
+
+North and east make a right angle, so:
+
+$$
+c = \sqrt{3.2^2 + 1.6^2} = \sqrt{10.24 + 2.56} = \sqrt{12.8} \approx 3.6 \text{ miles}
+$$
+
+### Example 4: Distance between two points
+
+Find the distance between $(2, 7)$ and $(5, 1)$ (the graph above).
+
+$$
+d = \sqrt{(5 - 2)^2 + (1 - 7)^2} = \sqrt{3^2 + (-6)^2} = \sqrt{9 + 36} = \sqrt{45} \approx 6.71
+$$
+
+### Example 5: Negative coordinates
+
+Find the distance between $(-3, 4)$ and $(6, -1)$.
+
+$$
+d = \sqrt{(6 - (-3))^2 + (-1 - 4)^2} = \sqrt{9^2 + (-5)^2} = \sqrt{81 + 25} = \sqrt{106} \approx 10.30
+$$
+
+### Example 6: A map
+
+On a park map, each grid unit is 20 feet. The picnic table is at $(14, 21)$
+and the restroom is at $(19, 33)$. How far apart are they?
+
+$$
+d = \sqrt{(19 - 14)^2 + (33 - 21)^2} = \sqrt{25 + 144} = \sqrt{169} = 13 \text{ units}
+$$
+
+Convert: $13 \text{ units} \cdot \frac{20 \text{ ft}}{1 \text{ unit}} = 260$
+feet.
+
+::: watch
+- **The hypotenuse is $c$.** It's across from the right angle and is the
+  longest side. Don't put it in for $a$ or $b$.
+- **To find a leg, subtract.** $\sqrt{12^2 - 4^2}$, not $\sqrt{12^2 + 4^2}$.
+  A leg must come out shorter than the hypotenuse.
+- **$\sqrt{a^2 + b^2}$ is not $a + b$.** $\sqrt{3^2 + 4^2} = 5$, not 7.
+- **Square negatives with parentheses.** $(-6)^2 = 36$. Squared differences
+  are never negative.
+- **Take the square root at the end.** $\sqrt{45}$, not 45, is the distance.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+The legs of a right triangle are 9 and 12. How long is the hypotenuse?
+
+- $21$ [You can't just add the legs. Square them first.]{.fb}
+- $15$
+- $7.9$ [That's $\sqrt{12^2 - 9^2}$. For the hypotenuse, add the squares.]{.fb}
+
+::: explain
+$c = \sqrt{9^2 + 12^2} = \sqrt{81 + 144} = \sqrt{225} = 15$.
+:::
+:::
+
+::: {.mc answer="1"}
+A 10-foot ramp covers 8 feet of ground. How high does it rise?
+
+- $6$ feet
+- $12.8$ feet [The ramp is the hypotenuse, so subtract to find a leg.]{.fb}
+- $2$ feet [Square the numbers before subtracting.]{.fb}
+
+::: explain
+$a = \sqrt{10^2 - 8^2} = \sqrt{100 - 64} = \sqrt{36} = 6$ feet.
+:::
+:::
+
+::: {.mc answer="3"}
+What is the distance between $(1, -2)$ and $(4, 2)$?
+
+- $3$ [That's just the change in $x$.]{.fb}
+- $7$ [That's $3 + 4$. Use the formula: square, add, then take the root.]{.fb}
+- $5$
+
+::: explain
+$d = \sqrt{(4 - 1)^2 + (2 - (-2))^2} = \sqrt{9 + 16} = \sqrt{25} = 5$.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+Find the distance between $(-2, -3)$ and $(-5, -10)$.
+
+a. $(x_2 - x_1)^2 = (-5 - (-2))^2 =$ [ ]{.num answer="9"}
+b. $(y_2 - y_1)^2 = (-10 - (-3))^2 =$ [ ]{.num answer="49"}
+c. Add them: [ ]{.num answer="58"}
+d. Take the square root and round to 2 decimals: $d \approx$
+   [ ]{.num answer="7.62" tol="0.01"}
+
+::: gated
+::: {.bulb title="Full solution"}
+$$
+\begin{aligned}
+d &= \sqrt{(-5 - (-2))^2 + (-10 - (-3))^2} \\
+&= \sqrt{(-3)^2 + (-7)^2} \\
+&= \sqrt{9 + 49} = \sqrt{58} \approx 7.62
+\end{aligned}
+$$
+
+::: {.graph points="-2,-3;-5,-10" segments="-2,-3,-5,-10" tri="-5,-10,-2,-3" labels="true"}
+:::
+:::
+:::
+
+## Extra Practice {.extra time="8 min"}
+
+Round to the nearest tenth.
+
+1. A 20-foot guy wire runs from the top of a pole to a stake 8 feet from the
+   base. How tall is the pole? [ ]{.num answer="18.3" tol="0.05"} feet
+2. A 15-foot ladder stands 5 feet from a wall. How high does it reach?
+   [ ]{.num answer="14.1" tol="0.05"} feet
+3. A rectangular field is 60 yards by 80 yards. How long is the walk
+   corner to corner? [ ]{.num answer="100" tol="0.05"} yards
+4. A phone screen is 2.8 inches wide and 6.1 inches tall. Its diagonal is
+   [ ]{.num answer="6.7" tol="0.05"} inches
+5. Is a triangle with sides 5, 12, and 13 a right triangle?
+   [ ]{.choice options="Yes;No" answer="Yes"}
+6. Is a triangle with sides 6, 8, and 11 a right triangle?
+   [ ]{.choice options="Yes;No" answer="No"}
+
+Find the distance between the points. Round to 2 decimals.
+
+7. $(0, 0)$ and $(6, 8)$: [ ]{.num answer="10" tol="0.005"}
+8. $(-4, 1)$ and $(2, -3)$: [ ]{.num answer="7.21" tol="0.01"}
+9. $(3, -5)$ and $(-1, 6)$: [ ]{.num answer="11.70" tol="0.01"}
+10. On a map where each unit is 50 meters, how far is it from $(2, 3)$ to
+    $(8, 11)$? [ ]{.num answer="500" tol="0.5"} meters
+
+## Key Points
+
+::: keypoints
+- In a right triangle, $a^2 + b^2 = c^2$, where $c$ is the hypotenuse (the
+  longest side, across from the right angle).
+- Hypotenuse: $c = \sqrt{a^2 + b^2}$. Leg: $a = \sqrt{c^2 - b^2}$.
+- Distance: $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. It's the Pythagorean
+  Theorem on a graph.
+- Square, add (or subtract), then take the square root last.
+:::

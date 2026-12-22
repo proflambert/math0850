@@ -1,0 +1,280 @@
+---
+title: "1.1 - Integers: The Four Operations"
+body-classes: chapter-page
+---
+
+Every topic in this class, from percents to quadratic functions, runs on the
+four basic operations. Most mistakes students make later in the semester are
+really sign mistakes, so this chapter is about getting positive and negative
+numbers right every time. Our main example is money in a checking account.
+
+## Reading {.core time="6 min"}
+
+### The four operations
+
+**Addition** combines two or more numbers to find their total, or **sum**.
+The $+$ sign means addition.
+
+**Subtraction** finds the **difference** between two numbers by taking the
+value of one away from the other. The $-$ sign means subtraction.
+
+**Multiplication** is repeated addition of the same number. For example,
+$4 + 4 + 4 = 3 \cdot 4 = 12$. We write multiplication with a dot $\cdot$ or
+with parentheses and no other sign between them, like $(3)(4)$. We avoid the
+$\times$ sign because it looks too much like the letter $x$.
+
+**Division** splits a number into equal parts. The signs $\div$ and $/$ and a
+fraction bar $\frac{a}{b}$ all mean division.
+
+**Like terms** count the same kind of thing in the same units. Only like
+terms can be added or subtracted: 3 dollars + 5 dollars = 8 dollars, but
+3 dollars + 5 hours can't be combined.
+
+### Negative numbers
+
+Think of money. A positive number is money you have, and a negative number is
+money you owe.
+
+| Rule | Example |
+|---|---|
+| Adding a negative is the same as subtracting | $15 + (-4) = 15 - 4 = 11$ |
+| Subtracting a negative is the same as adding | $6 - (-4) = 6 + 4 = 10$ |
+| Multiplying or dividing two numbers with the **same** sign gives a **positive** | $(-4)(-2) = 8$ and $\frac{-12}{-3} = 4$ |
+| Multiplying or dividing two numbers with **different** signs gives a **negative** | $(-5)(3) = -15$ and $\frac{20}{-4} = -5$ |
+| Several additions and subtractions: work **left to right** | $15 - 6 - 4 = 9 - 4 = 5$ |
+| Parentheses: do the **innermost** math first | $30 - (10 - 4) = 30 - 6 = 24$ |
+
+::: {.deeper title="Why does negative times negative make a positive?"}
+Look at the pattern as the first number goes down by 1 each time:
+
+| Product | Answer |
+|---|---|
+| $3 \cdot (-2)$ | $-6$ |
+| $2 \cdot (-2)$ | $-4$ |
+| $1 \cdot (-2)$ | $-2$ |
+| $0 \cdot (-2)$ | $0$ |
+| $(-1) \cdot (-2)$ | $?$ |
+
+Each time, the answer goes **up by 2**. To keep the pattern going,
+$(-1)(-2)$ must be $2$, and $(-2)(-2)$ must be $4$.
+
+In money terms, $3 \cdot (-2)$ is three debts of \$2. Then $(-1)(-2)$ is like
+*removing* a debt of \$2, and getting rid of a debt makes you \$2 better off.
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+What is $6 - (-2)$?
+
+- $4$ [Check the sign. Subtracting a negative means adding.]{.fb}
+- $8$
+- $-8$ [Start at positive 6. Subtracting a negative moves you up, not down.]{.fb}
+
+::: explain
+Subtracting a negative is the same as adding: $6 - (-2) = 6 + 2 = 8$.
+:::
+:::
+::::
+
+:::: cyu
+::: {.mc answer="3"}
+Which expression equals $-15$?
+
+- $(-5)(-3)$ [Same signs give a positive: this is $15$.]{.fb}
+- $\frac{-45}{-3}$ [Same signs give a positive: this is $15$.]{.fb}
+- $(-5)(3)$
+- $-5 - (-3)$ [This one is $-5 + 3 = -2$.]{.fb}
+
+::: explain
+Different signs give a negative product: $(-5)(3) = -15$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="5 min"}
+
+### Example 1: Adding and subtracting with negatives
+
+a. $15 + (-4) = 15 - 4 = 11$
+b. $-8 + 3 = -5$. You owe \$8 and pay back \$3, so you still owe \$5.
+c. $-6 - 5 = -11$. You owe \$6 and spend \$5 more, so now you owe \$11.
+d. $6 - (-4) = 6 + 4 = 10$. Taking away a debt of \$4 is like getting \$4.
+e. $-3 + (-5) = -3 - 5 = -8$. Owing \$3 and then owing \$5 more means you owe \$8.
+
+### Example 2: Order matters
+
+a. $15 - 6 - 4$. Work left to right: $15 - 6 = 9$, then $9 - 4 = 5$.
+b. $30 - (10 - 4)$. Parentheses first: $10 - 4 = 6$, then $30 - 6 = 24$.
+
+### Example 3: Multiplying and dividing with negatives
+
+a. $(-4)(-2) = 8$ (same signs, so positive)
+b. $(-5)(3) = -15$ (different signs, so negative)
+c. $\frac{-12}{-3} = 4$ (same signs, so positive)
+d. $20 \div (-4) = -5$ (different signs, so negative)
+e. $\frac{0}{7} = 0$, but $\frac{7}{0}$ is **undefined**.
+
+::: {.bulb title="Think first: why is 0 ÷ 7 fine, but 7 ÷ 0 undefined?"}
+Division asks how much goes in each group. Splitting \$0 among 7 people gives
+everyone \$0. But splitting \$7 into 0 groups is impossible: there are no
+groups to put the money in. That's why dividing by zero is undefined.
+:::
+
+### Example 4: Tracking a checking account
+
+Deposits add money. Purchases and withdrawals subtract money. A refund takes
+away a charge, so it is subtracting a negative, which is the same as adding.
+
+On Monday, Johnny had \$273.54 in his checking account when he used his debit
+card at Walmart for \$78.49. On Tuesday, he deposited his paycheck of
+\$347.88, then withdrew \$50.00 cash from an ATM. How much is in the account
+now?
+
+$$273.54 - 78.49 + 347.88 - 50.00$$
+
+Work left to right:
+
+- $273.54 - 78.49 = 195.05$
+- $195.05 + 347.88 = 542.93$
+- $542.93 - 50.00 = 492.93$
+
+Johnny has **\$492.93**.
+
+On Friday, Johnny returned a shirt and Walmart refunded \$14.88 to his
+account: $492.93 - (-14.88) = 492.93 + 14.88 = 507.81$. He now has
+**\$507.81**.
+
+### Example 5: Repeated addition becomes multiplication
+
+Kate buys a \$6.25 latte every work day (Monday through Friday). How much
+does she spend in one week?
+
+Repeated addition: $6.25 + 6.25 + 6.25 + 6.25 + 6.25$. That's five 6.25's,
+so multiply: $5 \cdot 6.25 = 31.25$. She spends **\$31.25 per week**.
+
+In a year (52 weeks): $52 \cdot 31.25 = 1{,}625$, so **\$1,625 per year**.
+
+In 10 years: $10 \cdot 1{,}625 = 16{,}250$, so **\$16,250**. That's the price
+of a used car!
+
+::: watch
+- **"Two negatives make a positive" is only for multiplying and dividing.**
+  $(-3)(-5) = 15$, but $-3 + (-5) = -8$, not $8$.
+- $-6 - 5$ is $-11$. It is not $-1$ or $11$. If you owe \$6 and spend \$5
+  more, you owe more.
+- **Work left to right.** $15 - 6 - 4 = 5$. Doing $6 - 4$ first gives $13$,
+  which is wrong.
+- **You can't divide by zero.** $\frac{0}{5} = 0$, but $\frac{5}{0}$ is
+  undefined.
+- **Only add like terms.** Don't add dollars to hours, or feet to inches,
+  without converting first.
+:::
+
+::: calc
+- Most calculators have **two different minus keys**. The negative key,
+  labeled **(−)** on the TI-30XS, makes a number negative. The subtraction
+  key **−** subtracts. Mixing them up usually gives an error.
+- On a phone calculator, type the number, then press **+/−** to make it
+  negative.
+- Put negative numbers in parentheses: type `6 - (-4)`, not `6 - -4`.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+A student writes $-3 + (-5) = 8$. What went wrong?
+
+- "Two negatives make a positive" only works for multiplying and dividing. The answer is $-8$.
+- Nothing. Two negatives always make a positive. [Owing \$3 and then owing \$5 more can't leave you with \$8.]{.fb}
+- The student should have subtracted to get $2$. [Adding a negative is subtracting, but you start at $-3$, not $3$.]{.fb}
+
+::: explain
+Owing \$3 and then owing \$5 more means you owe \$8 total, so
+$-3 + (-5) = -8$.
+:::
+:::
+
+::: {.mc answer="2"}
+What is $20 - 8 - 5$?
+
+- $17$ [You subtracted $8 - 5$ first. Work left to right.]{.fb}
+- $7$
+- $33$ [Both signs are subtraction.]{.fb}
+
+::: explain
+Left to right: $20 - 8 = 12$, then $12 - 5 = 7$.
+:::
+:::
+
+::: {.mc answer="3"}
+Your checking account shows a balance of $-\$42.18$. What does that mean?
+
+- The bank owes you \$42.18. [A negative balance is money you owe, not money you're owed.]{.fb}
+- You have \$42.18 available to spend. [You have less than nothing available.]{.fb}
+- You spent \$42.18 more than you had, so you owe the bank.
+
+::: explain
+A negative balance means the account is overdrawn. You need to deposit at
+least \$42.18 just to get back to zero.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+Sharon starts with \$142.50 in her checking account. She withdraws \$100 cash
+from an ATM, then uses her debit card at the grocery store for \$78.41.
+
+a. How much is in the account after the ATM withdrawal?
+   \$ [ ]{.num answer="42.50" tol="0.005"}
+
+b. What is her balance after the grocery store?
+   \$ [ ]{.num answer="-35.91" tol="0.005" hint="Start with your answer to part a and subtract 78.41. Is the result above or below zero?"}
+
+c. Her balance is [ ]{.choice options="positive;negative;zero" answer="negative"},
+   which means [ ]{.choice options="she has money left over;she is overdrawn and owes the bank;the bank owes her money" answer="she is overdrawn and owes the bank"}.
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $142.50 - 100 = 42.50$
+b. $42.50 - 78.41 = -35.91$
+c. The balance is **negative**: Sharon is **overdrawn by \$35.91**. She spent
+   more than she had, so she owes the bank \$35.91. Most banks also charge an
+   overdraft fee.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Do as many as you need until they feel easy.
+
+1. $-7 + 12 =$ [ ]{.num answer="5"}
+2. $-9 - 6 =$ [ ]{.num answer="-15"}
+3. $4 - 11 =$ [ ]{.num answer="-7"}
+4. $-3 - (-8) =$ [ ]{.num answer="5" hint="Subtracting a negative is adding: -3 + 8."}
+5. $(-6)(-7) =$ [ ]{.num answer="42"}
+6. $\frac{-48}{6} =$ [ ]{.num answer="-8"}
+7. $18 - (7 - 12) =$ [ ]{.num answer="23" hint="Do the parentheses first: 7 - 12 = -5. Then 18 - (-5)."}
+8. $(-2)(-3)(-4) =$ [ ]{.num answer="-24" hint="Multiply two at a time: (-2)(-3) = 6, then 6(-4)."}
+9. At 7 a.m. it was $-8$°F in Ephraim. By noon the temperature rose 15
+   degrees. What was the noon temperature? [ ]{.num answer="7"} °F
+10. Ephraim's elevation is 5,542 feet above sea level. Death Valley's lowest
+    point is 282 feet *below* sea level ($-282$ feet). How many feet higher
+    is Ephraim? [ ]{.num answer="5824" hint="Higher minus lower: 5542 - (-282)."} feet
+11. A streaming service costs \$15.49 per month. How much is that for one
+    year? \$ [ ]{.num answer="185.88" tol="0.005"}
+12. A checking account has \$58.20. The owner buys gas for \$45.67 and lunch
+    for \$16.89, then gets a \$9.99 refund. What is the new balance?
+    \$ [ ]{.num answer="5.63" tol="0.005" hint="58.20 - 45.67 - 16.89 + 9.99, working left to right."}
+
+## Key Points
+
+::: keypoints
+- Adding a negative is subtracting: $a + (-b) = a - b$.
+- Subtracting a negative is adding: $a - (-b) = a + b$.
+- Multiplying or dividing: same signs give a positive, different signs give
+  a negative.
+- Several additions and subtractions: work left to right. Parentheses come
+  first.
+- Dividing by zero is undefined.
+- In money problems, a negative balance means you owe money.
+:::

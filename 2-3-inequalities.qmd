@@ -1,0 +1,336 @@
+---
+title: "2.3 - Inequalities"
+body-classes: chapter-page mastery
+---
+
+Real limits are rarely exact. You can spend **at most** \$70 on a phone bill.
+You need **at least** 70% to pass. A child must be **under** 48 inches tall
+to ride for free. These are inequalities, and their answers are whole ranges of
+numbers instead of a single value. **Solving inequalities is a mastery
+topic.**
+
+## Reading {.core time="6 min"}
+
+### Inequality symbols
+
+| Symbol | Means | Example |
+|---|---|---|
+| $<$ | is less than | $x < 4$ |
+| $\le$ | is less than or equal to (at most) | $x \le 4$ |
+| $>$ | is greater than | $x > 4$ |
+| $\ge$ | is greater than or equal to (at least) | $x \ge 4$ |
+
+The **solution** of an inequality is the set of **all** values that make it
+true. For $x \le 4$, that's 4 and every number below it.
+
+### Three ways to write a solution
+
+1. **Inequality notation** states the variable and the inequality:
+   $x \le 4$, or $-3 \le x < 6$.
+2. **Interval notation** lists the lower end, then the upper end. A **bracket**
+   $[\;]$ means the endpoint **is** included. A **parenthesis** $(\;)$ means it
+   is **not**. Infinity always gets a parenthesis.
+3. **A number line** shades the solution. A **filled dot** means the endpoint
+   is included. An **open dot** means it isn't.
+
+| Inequality | Interval | Number line |
+|---|---|---|
+| $x \le 4$ | $(-\infty, 4]$ | filled dot at 4, shaded left |
+| $x > 2$ | $(2, \infty)$ | open dot at 2, shaded right |
+| $-3 \le x < 6$ | $[-3, 6)$ | filled dot at $-3$, open dot at 6, shaded between |
+
+$x \le 4$:
+
+::: {.numberline lo="-inf" hi="4" hi-closed="true"}
+:::
+
+$x > 2$:
+
+::: {.numberline lo="2" hi="inf"}
+:::
+
+$-3 \le x < 6$:
+
+::: {.numberline lo="-3" hi="6" lo-closed="true"}
+:::
+
+### Solving an inequality
+
+Solve it just like an equation, with **one important exception**:
+
+> **If you multiply or divide both sides by a negative number, flip the
+> inequality symbol.**
+
+Why? $2 < 5$ is true. Multiply both sides by $-1$: $-2$ and $-5$. Now $-2$ is
+the **bigger** one, so the symbol has to flip: $-2 > -5$.
+
+::: {.deeper title="Why does the symbol flip?"}
+**Explanation 1: a mirror at 0.** Multiplying by $-1$ moves every number to
+the **opposite side of 0**, like a mirror. On the right side, $1 < 2$ because
+1 is farther left. After multiplying by $-1$, the points land on $-1$ and
+$-2$, and now the order is reversed: $-1$ is to the **right** of $-2$, so
+$-1 > -2$.
+
+```{=html}
+<svg viewBox="0 0 520 150" role="img" aria-label="Number line: 1 and 2 are to the right of 0 with 1 less than 2. Multiplying by negative 1 moves them to negative 1 and negative 2 on the left, where negative 1 is greater than negative 2." style="max-width:520px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.t{font:12px system-ui,sans-serif;fill:#57606a;text-anchor:middle}.b{font:600 13px system-ui,sans-serif;fill:#0969da;text-anchor:middle}.r{font:600 13px system-ui,sans-serif;fill:#cf222e;text-anchor:middle}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker></defs>
+  <line x1="20" y1="97" x2="500" y2="97" stroke="#2b3a55" stroke-width="1.5"/><line x1="40" y1="92" x2="40" y2="102" stroke="#2b3a55"/><text class="t" x="40" y="120">−3</text><line x1="113" y1="92" x2="113" y2="102" stroke="#2b3a55"/><text class="t" x="113" y="120">−2</text><line x1="187" y1="92" x2="187" y2="102" stroke="#2b3a55"/><text class="t" x="187" y="120">−1</text><line x1="260" y1="92" x2="260" y2="102" stroke="#2b3a55"/><text class="t" x="260" y="120">0</text><line x1="333" y1="92" x2="333" y2="102" stroke="#2b3a55"/><text class="t" x="333" y="120">1</text><line x1="407" y1="92" x2="407" y2="102" stroke="#2b3a55"/><text class="t" x="407" y="120">2</text><line x1="480" y1="92" x2="480" y2="102" stroke="#2b3a55"/><text class="t" x="480" y="120">3</text>
+  <path d="M333,88 Q260,40 187,88" fill="none" stroke="#8c959f" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M407,88 Q260,8 113,88" fill="none" stroke="#8c959f" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <circle cx="333" cy="97" r="6" fill="#0969da"/><circle cx="407" cy="97" r="6" fill="#0969da"/>
+  <circle cx="187" cy="97" r="6" fill="#cf222e"/><circle cx="113" cy="97" r="6" fill="#cf222e"/>
+  <text class="b" x="370" y="142">1 &lt; 2</text><text class="r" x="150" y="142">−1 &gt; −2</text>
+</svg>
+```
+
+The numbers swapped places, so the symbol has to swap too. Dividing by a
+negative works the same way.
+
+**Explanation 2: never divide by a negative at all.** Solve $-x < 4$ by moving
+terms instead:
+
+$$
+\begin{aligned}
+-x &< 4 \\
+0 &< 4 + x && \text{add } x \text{ to both sides} \\
+-4 &< x && \text{subtract 4 from both sides}
+\end{aligned}
+$$
+
+Read $-4 < x$ from right to left: "$x$ is greater than $-4$," or $x > -4$.
+That's exactly what you get by dividing $-x < 4$ by $-1$ and flipping the
+symbol. The flip rule is just a shortcut.
+:::
+
+:::: cyu
+::: {.mc answer="2"}
+Which interval matches $x \ge -1$?
+
+- $(-1, \infty)$ [A parenthesis leaves $-1$ out, but $\ge$ includes it.]{.fb}
+- $[-1, \infty)$
+- $[-1, \infty]$ [Infinity always gets a parenthesis. It isn't a number you can include.]{.fb}
+- $(-\infty, -1]$ [That's $x \le -1$.]{.fb}
+
+::: explain
+$\ge$ includes $-1$, so use a bracket. The solution goes up forever, so it
+ends with $\infty)$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Solving without flipping
+
+$$
+\begin{aligned}
+2x + 5 &< 13 \\
+2x &< 8 && \text{subtract 5} \\
+x &< 4 && \text{divide by 2 (positive, so no flip)}
+\end{aligned}
+$$
+
+Interval: $(-\infty, 4)$.
+
+::: {.numberline lo="-inf" hi="4"}
+:::
+
+### Example 2: Dividing by a negative
+
+$$
+\begin{aligned}
+-4x + 3 &\ge 15 \\
+-4x &\ge 12 && \text{subtract 3} \\
+x &\le -3 && \text{divide by } -4 \text{ and FLIP}
+\end{aligned}
+$$
+
+Interval: $(-\infty, -3]$.
+
+::: {.numberline lo="-inf" hi="-3" hi-closed="true"}
+:::
+
+Check with a number in the solution, like $x = -5$:
+$-4(-5) + 3 = 23$, and $23 \ge 15$ ✓. A number outside it, like $x = 0$,
+gives $3 \ge 15$, which is false. Good.
+
+### Example 3: A compound inequality
+
+A compound inequality has three parts. Do the same thing to **all three**.
+
+$$
+\begin{aligned}
+-1 &< 2x + 3 \le 9 \\
+-4 &< 2x \le 6 && \text{subtract 3 from all three parts} \\
+-2 &< x \le 3 && \text{divide all three parts by 2}
+\end{aligned}
+$$
+
+Interval: $(-2, 3]$.
+
+::: {.numberline lo="-2" hi="3" hi-closed="true"}
+:::
+
+### Example 4: A budget
+
+A phone plan costs \$40 per month plus \$0.15 per minute over the limit. You
+can spend at most \$70. How many extra minutes can you use?
+
+$$
+\begin{aligned}
+40 + 0.15x &\le 70 \\
+0.15x &\le 30 \\
+x &\le 200
+\end{aligned}
+$$
+
+You can use **at most 200** extra minutes.
+
+::: watch
+- **Flip the symbol only when you multiply or divide by a negative.**
+  Subtracting a negative number, or getting a negative answer, does **not**
+  flip it. $x + 3 < -2$ becomes $x < -5$, with no flip.
+- **Match the symbol to the bracket.** $\le$ and $\ge$ use $[\;]$ and filled
+  dots. $<$ and $>$ use $(\;)$ and open dots.
+- **Infinity always gets a parenthesis.** $[4, \infty)$, never $[4, \infty]$.
+- **Write the smaller number first in interval notation.** $(-2, 3]$, not
+  $(3, -2]$.
+- **In a compound inequality, change all three parts.** Subtracting 3 from
+  only the middle breaks it.
+:::
+
+## Self-Check {.core time="4 min"}
+
+::: {.mc answer="3"}
+Solve $-5x < 20$.
+
+- $x < -4$ [You divided by a negative, so the symbol has to flip.]{.fb}
+- $x > 4$ [$20 \div (-5)$ is negative.]{.fb}
+- $x > -4$
+
+::: explain
+Divide both sides by $-5$ and flip: $x > -4$.
+:::
+:::
+
+::: {.mc answer="1"}
+Solve $x - 6 \ge -10$.
+
+- $x \ge -4$
+- $x \le -4$ [You added 6, which never flips the symbol.]{.fb}
+- $x \ge -16$ [To undo $-6$, add 6.]{.fb}
+
+::: explain
+Add 6 to both sides: $x \ge -4$. Adding and subtracting never flip the
+symbol, even when the numbers are negative.
+:::
+:::
+
+::: {.mc answer="2"}
+Which inequality matches the interval $(1, 7]$?
+
+- $1 \le x < 7$ [The parenthesis and bracket are swapped.]{.fb}
+- $1 < x \le 7$
+- $1 < x < 7$ [The bracket means 7 is included.]{.fb}
+
+::: explain
+The parenthesis at 1 means "not included" ($<$). The bracket at 7 means
+"included" ($\le$).
+:::
+:::
+
+::: {.mc answer="2"}
+Solve $-4 \le 3x + 2 < 11$.
+
+- $-6 \le x < 9$ [Subtract 2 from all three parts, then divide all three by 3.]{.fb}
+- $-2 \le x < 3$
+- $-\frac{2}{3} \le x < \frac{13}{3}$ [Subtract 2 from all three parts; don't add it.]{.fb}
+- $-2 \le x < 11$ [Every part gets the same steps, including the right side.]{.fb}
+
+::: explain
+Subtract 2 from all three parts: $-6 \le 3x < 9$. Divide all three parts by
+3: $-2 \le x < 3$. In interval notation, that's $[-2, 3)$.
+:::
+:::
+
+## Try It {.core time="5 min"}
+
+Solve $5 - 2x \ge 11$.
+
+a. Subtract 5 from both sides: $-2x \ge \square$, where the box is
+   [ ]{.num answer="6"}
+b. Divide both sides by $-2$. The symbol becomes
+   [ ]{.choice options="≥ (stays the same);≤ (flips)" answer="≤ (flips)"}
+c. So $x \le \square$, where the box is [ ]{.num answer="-3"}
+d. In interval notation, the solution is
+   [ ]{.choice options="(-∞, -3];(-∞, -3);[-3, ∞);(-3, ∞)" answer="(-∞, -3]"}
+e. On a number line, the dot at $-3$ is
+   [ ]{.choice options="filled, shaded left;filled, shaded right;open, shaded left;open, shaded right" answer="filled, shaded left"}
+
+::: gated
+::: {.bulb title="Full solution"}
+$$
+\begin{aligned}
+5 - 2x &\ge 11 \\
+-2x &\ge 6 \\
+x &\le -3 && \text{dividing by } -2 \text{ flips the symbol}
+\end{aligned}
+$$
+
+Interval: $(-\infty, -3]$. The bracket and filled dot show that $-3$ is
+included.
+
+::: {.numberline lo="-inf" hi="-3" hi-closed="true"}
+:::
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+For each one, type the boundary number and choose the symbol.
+
+1. $x + 7 < 3$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="<"} [ ]{.num answer="-4"}
+2. $3x \ge 18$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="≥"} [ ]{.num answer="6"}
+3. $-2x > 10$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="<"} [ ]{.num answer="-5"}
+4. $4x - 1 \le 11$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="≤"} [ ]{.num answer="3"}
+5. $8 - x > 2$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="<"} [ ]{.num answer="6" hint="Subtract 8: -x > -6. Then divide by -1 and flip."}
+6. $\frac{x}{-3} \ge 2$: $\;x$ [ ]{.choice options="<;≤;>;≥" answer="≤"} [ ]{.num answer="-6"}
+
+**Interval notation.** Choose the interval.
+
+7. $x > -2$: [ ]{.choice options="(-2, ∞);[-2, ∞);(-∞, -2);(-∞, -2]" answer="(-2, ∞)"}
+8. $x \le 5$: [ ]{.choice options="(5, ∞);[5, ∞);(-∞, 5);(-∞, 5]" answer="(-∞, 5]"}
+9. $-4 \le x < 1$: [ ]{.choice options="(-4, 1);[-4, 1);(-4, 1];[-4, 1]" answer="[-4, 1)"}
+10. Solve $3 \le 2x + 1 < 9$ and choose the interval: [ ]{.choice options="[1, 4);(1, 4];[2, 8);[1, 4]" answer="[1, 4)"}
+11. You need an average of at least 70 to pass. Your score so far is $s$.
+    Which inequality says you're passing? [ ]{.choice options="s > 70;s ≥ 70;s < 70;s ≤ 70" answer="s ≥ 70"}
+12. You have \$150 to spend on a party. The room costs \$60, and pizzas
+    are \$12 each. Let $p$ be the number of pizzas. Which inequality fits?
+    [ ]{.choice options="12p + 60 ≤ 150;12p + 60 ≥ 150;60p + 12 ≤ 150;12p ≤ 150" answer="12p + 60 ≤ 150"}
+13. What is the maximum number of pizzas you can buy?
+    [ ]{.num answer="7" hint="12p + 60 ≤ 150 gives p ≤ 7.5. You can't buy half a pizza, and 8 would go over budget."}
+
+::: {.bulb title="Solution to 12 and 13"}
+$$
+\begin{aligned}
+12p + 60 &\le 150 \\
+12p &\le 90 && \text{subtract 60} \\
+p &\le 7.5 && \text{divide by 12}
+\end{aligned}
+$$
+
+You can't buy half a pizza, so the most you can buy is **7 pizzas**
+($12 \cdot 7 + 60 = \$144$). Eight would cost \$156, over budget.
+:::
+
+## Key Points
+
+::: keypoints
+- Solve inequalities like equations, but **flip the symbol when you multiply
+  or divide by a negative**.
+- $\le$, $\ge$: bracket $[\;]$ and filled dot. $<$, $>$: parenthesis $(\;)$
+  and open dot.
+- Infinity always gets a parenthesis. Write the smaller endpoint first.
+- In a compound inequality, do the same step to all three parts.
+:::

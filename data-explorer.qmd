@@ -1,0 +1,440 @@
+---
+title: "Data Explorer"
+format: live-html
+engine: knitr
+resources:
+  - R/explorer.R
+  - data/penguins.csv
+  - data/explorer-meta.json
+---
+
+{{< include ./_extensions/r-wasm/live/_knitr.qmd >}}
+
+Pick a data set and a variable, and R draws the plot. Add a second variable
+to compare groups or look at a relationship. Change the labels and colors,
+then download the plot as an image.
+
+```{ojs}
+//| echo: false
+//| output: false
+meta = FileAttachment("data/explorer-meta.json").json()
+
+// ---- memory: presets from the link, then the student's own choices -------
+// A link can carry ?data=…&v1=…&v2=…&plot=… or a full state in ?s=… (from "Copy link").
+mem = {
+  const p = new URLSearchParams(window.location.search);
+  let s = {};
+  try { s = JSON.parse(p.get("s") || "{}"); } catch (e) { s = {}; }
+  for (const k of ["data", "v1", "v2", "plot"]) if (p.get(k) !== null) s[k] = p.get(k);
+  return s;
+}
+// Remember what the student picks, so a control keeps its value when another one changes.
+remember = (input, key) => {
+  input.addEventListener("input", () => { mem[key] = input.value; });
+  return input;
+}
+recall = (key, ok, fallback) => (key in mem && ok(mem[key])) ? mem[key] : fallback
+hidden = (value) => Object.assign(htl.html`<span style="display:none"></span>`, {value})
+
+palettes = new Map([
+  ["Book colors",                  ["#2b5d8a", "#e09f3e", "#5b8c5a", "#8250df", "#d1495b", "#6c757d"]],
+  ["Okabe–Ito (colorblind-safe)",  ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00"]],
+  ["Viridis",                      ["#3b528b", "#21918c", "#5ec962", "#440154", "#fde725", "#90d743"]],
+  ["Grays",                        ["#3d3d3d", "#9a9a9a", "#cfcfcf", "#666666", "#b5b5b5", "#1f1f1f"]]
+])
+swatches = ["#2b5d8a", "#0072B2", "#E69F00", "#009E73", "#CC79A7", "#d1495b", "#5b8c5a", "#6c757d"]
+```
+
+```{ojs}
+//| echo: false
+// ---- data set tabs --------------------------------------------------------
+viewof dataKey = {
+  const keys = Object.keys(meta);
+  let current = recall("data", k => keys.includes(k), keys[0]);
+  const wrap = htl.html`<div class="ex-tabs" role="tablist"></div>`;
+  const draw = () => {
+    wrap.replaceChildren(...keys.map(k => {
+      const b = htl.html`<button type="button" role="tab" class="ex-tab ${k === current ? "active" : ""}">${meta[k].tab}</button>`;
+      b.onclick = () => { current = k; mem.data = k; wrap.value = k; draw(); wrap.dispatchEvent(new Event("input", {bubbles: true})); };
+      return b;
+    }));
+  };
+  wrap.value = current; draw();
+  return wrap;
+}
+M = meta[dataKey]
+byName = Object.fromEntries(M.vars.map(v => [v.name, v]))
+varText = n => `${n} — ${byName[n].label}`   // e.g. "weight — Birth weight (lb)"
+htl.html`<p class="ex-about">${M.about} <a href="${M.page}">About this data set</a> · n = ${M.n.toLocaleString()}</p>`
+```
+
+```{ojs}
+//| echo: false
+// data preview (the component lives in assets/book.js)
+{
+  const box = htl.html`<div class="data-preview" data-src=${"data/" + M.file} data-rows="10" data-hide=""></div>`;
+  const go = () => window.M1040DataPreview ? window.M1040DataPreview(box) : setTimeout(go, 50);
+  go();
+  return box;
+}
+```
+
+::: {.ex-row}
+```{ojs}
+//| echo: false
+viewof v1 = remember(Inputs.select(M.vars.map(v => v.name), {
+  label: "Variable",
+  format: n => varText(n),
+  value: recall("v1", n => n in byName, M.vars[0].name)
+}), "v1")
+```
+
+```{ojs}
+//| echo: false
+viewof v2 = remember(Inputs.select(["", ...M.vars.map(v => v.name).filter(n => n !== v1)], {
+  label: "Compare with / group by",
+  format: n => n === "" ? "(none)" : varText(n),
+  value: recall("v2", n => n === "" || (n in byName && n !== v1), "")
+}), "v2")
+```
+:::
+
+```{ojs}
+//| echo: false
+card = (v) => htl.html`<div class="ex-card">
+  <div class="ex-card-name"><code>${v.name}</code> — ${v.label}</div>
+  <div>${v.desc}</div>
+  <div class="ex-card-type">${v.type === "numeric" ? "Numeric" : "Categorical"} · ${v.kind}${v.level !== "NA" ? " · " + v.level : ""}${v.missing ? ` · ${v.missing} missing` : ""}</div>
+</div>`
+htl.html`<div class="ex-cards">${card(byName[v1])}${v2 ? card(byName[v2]) : ""}</div>`
+```
+
+## Plot
+
+```{ojs}
+//| echo: false
+t1 = byName[v1].type
+t2 = v2 ? byName[v2].type : ""
+plotChoices = (
+  !v2 ? (t1 === "numeric" ? [["Histogram", "hist"], ["Boxplot", "box"]] : [["Bar plot", "bar"]])
+  : t1 === "numeric" && t2 === "numeric" ? [["Scatterplot", "scatter"]]
+  : t1 === "categorical" && t2 === "categorical"
+    ? [["Stacked bar plot", "bar_stacked"], ["Side-by-side bar plot", "bar_side"], ["100% stacked bar plot", "bar_fill"]]
+    : [["Side-by-side boxplots", "box_group"], ["Histograms by group", "hist_group"]]
+)
+viewof plot = remember(Inputs.radio(new Map(plotChoices), {
+  label: "Plot type",
+  value: recall("plot", p => plotChoices.some(c => c[1] === p), plotChoices[0][1])
+}), "plot")
+```
+
+```{ojs}
+//| echo: false
+// ---- plot-specific options ----
+isHist = plot === "hist" || plot === "hist_group"
+numVar = byName[t1 === "numeric" ? v1 : v2]
+niceWidth = isHist ? d3.tickStep(numVar.min, numVar.max, 10) : 1
+roundTo = (x, step) => +(Math.floor(x / step) * step).toPrecision(10)
+
+viewof binsMode = isHist ? remember(Inputs.radio(["Number of bins", "Bin width"], {label: "Bins", value: recall("binsMode", x => true, "Number of bins")}), "binsMode") : hidden("Number of bins")
+```
+
+```{ojs}
+//| echo: false
+viewof bins = isHist && binsMode === "Number of bins"
+  ? remember(Inputs.range([2, 50], {label: "Number of bins", step: 1, value: recall("bins", x => x >= 2 && x <= 50, 10)}), "bins")
+  : hidden(10)
+viewof binWidth = isHist && binsMode === "Bin width"
+  ? Inputs.text({label: "Bin width", value: String(niceWidth), width: 100})
+  : hidden("")
+viewof binStart = isHist && binsMode === "Bin width"
+  ? Inputs.text({label: "First bin starts at", value: String(roundTo(numVar.min, niceWidth)), width: 100})
+  : hidden("")
+viewof normal = isHist ? remember(Inputs.toggle({label: "Normal curve", value: recall("normal", x => true, false)}), "normal") : hidden(false)
+viewof barScale = plot === "bar" ? remember(Inputs.radio(["Counts", "Proportions"], {label: "Bar heights", value: recall("barScale", x => true, "Counts")}), "barScale") : hidden("Counts")
+viewof regLine = plot === "scatter" ? remember(Inputs.toggle({label: "Regression line", value: recall("regLine", x => true, false)}), "regLine") : hidden(false)
+viewof showEq = plot === "scatter" ? remember(Inputs.toggle({label: "Show r and ŷ = mx + b in the title", value: recall("showEq", x => true, false)}), "showEq") : hidden(false)
+```
+
+```{ojs}
+//| echo: false
+catVars = M.vars.filter(v => v.type === "categorical")
+viewof colorBy = plot === "scatter"
+  ? remember(Inputs.select(["", ...catVars.map(v => v.name)], {
+      label: htl.html`Color points by <span class="sec-badge badge-deeper">Deeper understanding · optional</span>`,
+      format: n => n === "" ? "(no groups)" : varText(n),
+      value: recall("colorBy", n => n === "" || catVars.some(v => v.name === n), "")
+    }), "colorBy")
+  : hidden("")
+viewof swap = plot === "scatter"
+  ? Inputs.button("Swap x and y", {reduce: () => {
+      mem.v1 = v2; mem.v2 = v1;
+      const s1 = viewof v1;
+      s1.value = v2; s1.dispatchEvent(new Event("input", {bubbles: true}));
+    }})
+  : hidden(0)
+```
+
+<details class="ex-details">
+<summary>Filters (optional): use only some of the rows</summary>
+
+```{ojs}
+//| echo: false
+filterPicker = (k) => remember(Inputs.select(["", ...M.vars.map(v => v.name)], {
+  label: `Filter ${k}`,
+  format: n => n === "" ? "(no filter)" : varText(n),
+  value: recall(`f${k}var`, n => n === "" || n in byName, "")
+}), `f${k}var`)
+filterControl = (k, name) => {
+  if (!name) return hidden({type: "", keep: "", min: "", max: ""});
+  const v = byName[name];
+  if (v.type === "categorical") {
+    const box = Inputs.checkbox(v.levels, {label: "Keep", value: recall(`f${k}keep:${name}`, x => Array.isArray(x), v.levels)});
+    remember(box, `f${k}keep:${name}`);
+    const out = htl.html`<div>${box}</div>`;
+    const sync = () => { out.value = {type: "categorical", keep: box.value.join("|"), min: "", max: ""}; };
+    box.addEventListener("input", () => { sync(); });
+    sync();
+    return out;
+  }
+  const lo = Inputs.text({label: "Keep from", placeholder: `smallest: ${v.min}`, width: 120, value: recall(`f${k}min:${name}`, x => true, "")});
+  const hi = Inputs.text({label: "to", placeholder: `largest: ${v.max}`, width: 120, value: recall(`f${k}max:${name}`, x => true, "")});
+  remember(lo, `f${k}min:${name}`); remember(hi, `f${k}max:${name}`);
+  const out = htl.html`<div class="ex-range">${lo}${hi}<div class="ex-hint">Leave a box empty for no limit. Rows missing this variable are dropped.</div></div>`;
+  const sync = () => { out.value = {type: "numeric", keep: "", min: lo.value.trim(), max: hi.value.trim()}; };
+  lo.addEventListener("input", sync); hi.addEventListener("input", sync);
+  sync();
+  return out;
+}
+viewof f1var = filterPicker(1)
+```
+
+```{ojs}
+//| echo: false
+viewof f1 = filterControl(1, f1var)
+```
+
+```{ojs}
+//| echo: false
+viewof f2var = filterPicker(2)
+```
+
+```{ojs}
+//| echo: false
+viewof f2 = filterControl(2, f2var)
+```
+
+</details>
+
+::: {#ex-loading .ex-loading}
+⏳ Starting R in your browser. The first plot takes about 15 seconds; after that, plots update quickly.
+:::
+
+::: {#ex-plot}
+```{webr}
+#| echo: false
+#| autorun: true
+#| fig-width: 8
+#| fig-height: 5.5
+#| input:
+#|   - ex
+if (!exists("ex_plot")) source("R/explorer.R")
+ex_plot(ex)
+```
+:::
+
+```{ojs}
+//| echo: false
+// histogram extras live under the plot so the plot stays in view while you change bins
+viewof meanLine = isHist ? remember(Inputs.toggle({label: "Mean line", value: recall("meanLine", x => true, false)}), "meanLine") : hidden(false)
+viewof sdLines = isHist ? remember(Inputs.checkbox(["±1 SD", "±2 SD", "±3 SD"], {label: "SD lines", value: recall("sdLines", x => Array.isArray(x), [])}), "sdLines") : hidden([])
+```
+
+```{ojs}
+//| echo: false
+slug = s => (s || "plot").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "plot"
+downloadButton = Inputs.button("⬇ Download PNG", {reduce: () => {
+  const cv = [...document.querySelectorAll("#ex-plot canvas")].pop();
+  if (!cv) { alert("The plot isn't ready yet."); return; }
+  const out = document.createElement("canvas");
+  out.width = cv.width; out.height = cv.height;
+  const g = out.getContext("2d");
+  g.fillStyle = "#ffffff"; g.fillRect(0, 0, out.width, out.height);
+  g.drawImage(cv, 0, 0);
+  out.toBlob(b => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(b); a.download = slug(ex.title) + ".png";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }, "image/png");
+}})
+linkButton = Inputs.button("🔗 Copy link to this plot", {reduce: () => {
+  const state = {data: dataKey, v1, v2, plot, binsMode, bins, normal, meanLine, sdLines, barScale, regLine, showEq, colorBy,
+                 color, paletteName, ...(usesGroups ? {[`gc:${groupVar}:${paletteName}`]: groupCols} : {}),
+                 f1var, f2var, [`labels:${labelKey}`]: labels};
+  if (f1var) Object.assign(state, f1.type === "categorical" ? {[`f1keep:${f1var}`]: f1.keep.split("|").filter(x => x)} : {[`f1min:${f1var}`]: f1.min, [`f1max:${f1var}`]: f1.max});
+  if (f2var) Object.assign(state, f2.type === "categorical" ? {[`f2keep:${f2var}`]: f2.keep.split("|").filter(x => x)} : {[`f2min:${f2var}`]: f2.min, [`f2max:${f2var}`]: f2.max});
+  const url = location.origin + location.pathname + "?s=" + encodeURIComponent(JSON.stringify(state));
+  navigator.clipboard.writeText(url).then(
+    () => { linkMsg.textContent = "Link copied. Anyone who opens it sees this plot."; },
+    () => { prompt("Copy this link:", url); });
+}})
+linkMsg = htl.html`<span class="ex-hint"></span>`
+htl.html`<div class="ex-buttons">${downloadButton}${linkButton}${linkMsg}</div>`
+```
+
+<details class="ex-details" open>
+<summary>Labels and colors</summary>
+
+```{ojs}
+//| echo: false
+cap = s => s.charAt(0).toUpperCase() + s.slice(1)
+L1 = byName[v1]; L2 = v2 ? byName[v2] : null
+numL = t1 === "numeric" ? L1 : L2
+grpL = t1 === "numeric" ? L2 : L1
+defaults = {
+  const by = (a, b) => `${cap(a.short)} by ${b.short}`;
+  switch (plot) {
+    case "hist":        return {title: cap(L1.short), xlab: L1.label, ylab: "Frequency"};
+    case "box":         return {title: cap(L1.short), xlab: L1.label, ylab: ""};
+    case "bar":         return {title: cap(L1.short), xlab: L1.label, ylab: barScale === "Proportions" ? "Proportion" : "Count"};
+    case "scatter":     return {title: `${cap(L2.short)} vs. ${L1.short}`, xlab: L1.label, ylab: L2.label};
+    case "box_group":   return {title: by(numL, grpL), xlab: numL.label, ylab: grpL.label};
+    case "hist_group":  return {title: by(numL, grpL), xlab: numL.label, ylab: "Frequency"};
+    case "bar_stacked":
+    case "bar_side":    return {title: by(L2, L1), xlab: L1.label, ylab: "Count"};
+    case "bar_fill":    return {title: by(L2, L1), xlab: L1.label, ylab: "Proportion"};
+    default:            return {title: "", xlab: "", ylab: ""};
+  }
+}
+legendDefault = plot === "scatter" ? (colorBy ? byName[colorBy].label : "") : (L2 ? L2.label : "")
+labelKey = [dataKey, v1, v2, plot, barScale, colorBy].join("|")
+viewof labels = {
+  const saved = mem[`labels:${labelKey}`] || {};
+  const f = Inputs.form({
+    title:  Inputs.text({label: "Title", value: saved.title ?? defaults.title, width: 420}),
+    xlab:   Inputs.text({label: "x-axis label", value: saved.xlab ?? defaults.xlab, width: 420}),
+    ylab:   Inputs.text({label: "y-axis label", value: saved.ylab ?? defaults.ylab, width: 420}),
+    legend: Inputs.text({label: "Legend title", value: saved.legend ?? legendDefault, width: 420,
+                         disabled: !(plot.startsWith("bar_") || (plot === "scatter" && colorBy))})
+  });
+  f.addEventListener("input", () => { mem[`labels:${labelKey}`] = f.value; });
+  return f;
+}
+```
+
+```{ojs}
+//| echo: false
+// which categorical variable gets one color per category ("" = one color for the whole plot)
+groupVar = plot === "bar" ? v1
+  : (plot === "box_group" || plot === "hist_group") ? (t1 === "categorical" ? v1 : v2)
+  : plot.startsWith("bar_") ? v2
+  : (plot === "scatter" && colorBy) ? colorBy : ""
+usesGroups = groupVar !== ""
+groupLevels = usesGroups ? byName[groupVar].levels : []
+viewof color = {
+  let cur = recall("color", x => true, swatches[0]);
+  const picker = htl.html`<input type="color" value=${cur} title="Pick any color">`;
+  const wrap = htl.html`<div class="ex-swatches"><label>Color</label></div>`;
+  const draw = () => {
+    wrap.replaceChildren(htl.html`<label>Color</label>`, ...swatches.map(c => {
+      const b = htl.html`<button type="button" class="ex-swatch ${c.toLowerCase() === cur.toLowerCase() ? "on" : ""}" style="background:${c}" title=${c} aria-label=${"Color " + c}></button>`;
+      b.onclick = () => set(c);
+      return b;
+    }), htl.html`<span class="ex-custom">or ${picker}</span>`);
+  };
+  const set = (c) => { cur = c; mem.color = c; wrap.value = c; picker.value = c; draw(); wrap.dispatchEvent(new Event("input", {bubbles: true})); };
+  picker.addEventListener("input", () => set(picker.value));
+  wrap.value = cur; draw();
+  return usesGroups ? hidden(cur) : wrap;
+}
+viewof paletteName = usesGroups
+  ? remember(Inputs.select([...palettes.keys()], {label: "Group colors", value: recall("paletteName", x => palettes.has(x), "Book colors")}), "paletteName")
+  : hidden(recall("paletteName", x => palettes.has(x), "Book colors"))
+// one color picker per category; starts from the chosen color theme
+viewof groupCols = {
+  if (!usesGroups) return hidden([]);
+  const key = `gc:${groupVar}:${paletteName}`;
+  const base = palettes.get(paletteName);
+  const cols = groupLevels.map((l, i) => ((mem[key] && mem[key][i]) || base[i % base.length]).toLowerCase());
+  const wrap = htl.html`<div class="ex-groupcols"><span class="ex-gc-help">Click a color to change it:</span></div>`;
+  groupLevels.forEach((l, i) => {
+    const inp = htl.html`<input type="color" value=${cols[i]} aria-label=${"Color for " + l}>`;
+    inp.addEventListener("input", () => { cols[i] = inp.value; mem[key] = [...cols]; wrap.value = [...cols]; });
+    wrap.append(htl.html`<label class="ex-gc">${inp}<span>${l}</span></label>`);
+  });
+  wrap.value = [...cols];
+  return wrap;
+}
+```
+
+</details>
+
+```{ojs}
+//| echo: false
+//| output: false
+// ---- everything R needs, as one flat object (lists joined with "|") ----
+ex = ({
+  data: dataKey, obj: M.object, file: M.file,
+  v1, v2, t1, t2,
+  lev1: (byName[v1].levels || []).join("|"),
+  lev2: v2 ? (byName[v2].levels || []).join("|") : "",
+  plot,
+  prop: barScale === "Proportions",
+  title: labels.title, xlab: labels.xlab, ylab: labels.ylab, legend: labels.legend,
+  col: color,
+  pal: usesGroups ? groupCols.join("|") : palettes.get(paletteName).join("|"),
+  pal_levels: usesGroups ? groupLevels.join("|") : "",
+  bins_mode: binsMode === "Bin width" ? "width" : "bins",
+  bins, width: binWidth, start: binStart,
+  normal, mean: meanLine,
+  sd1: sdLines.includes("±1 SD"), sd2: sdLines.includes("±2 SD"), sd3: sdLines.includes("±3 SD"),
+  line: regLine, eq: showEq,
+  cgroup: colorBy, lev_cg: colorBy ? byName[colorBy].levels.join("|") : "",
+  f1var, f1type: f1.type, f1keep: f1.keep, f1min: f1.min, f1max: f1.max,
+  f2var, f2type: f2.type, f2keep: f2.keep, f2min: f2.min, f2max: f2.max
+})
+exCode = ({...ex, showCode})
+// hide the "Starting R" note once the first plot appears
+{
+  const note = document.getElementById("ex-loading"), box = document.getElementById("ex-plot");
+  if (note && box) {
+    const check = () => { if (box.querySelector("canvas, img")) note.style.display = "none"; };
+    new MutationObserver(check).observe(box, {childList: true, subtree: true}); check();
+  }
+}
+exDebug = { window.__ex = ex; return true; }
+```
+
+## Summary statistics
+
+::: {#ex-stats}
+```{webr}
+#| echo: false
+#| autorun: true
+#| input:
+#|   - ex
+if (!exists("ex_stats")) source("R/explorer.R")
+ex_stats(ex)
+```
+:::
+
+## The R code {.deeper}
+
+This is the R code that draws the plot above. You don't need to know R for
+this course, but this is what a statistician would type. Paste it into R or
+RStudio (with the data file in the same folder) to make the same plot.
+
+```{ojs}
+//| echo: false
+viewof showCode = Inputs.toggle({label: "Show the R code", value: false})
+```
+
+```{webr}
+#| echo: false
+#| autorun: true
+#| input:
+#|   - exCode
+if (!exists("ex_code")) source("R/explorer.R")
+if (isTRUE(exCode$showCode)) ex_code(exCode)
+```

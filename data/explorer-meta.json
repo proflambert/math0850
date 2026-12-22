@@ -1,0 +1,119 @@
+{
+ "penguins": {
+  "tab": "Palmer Penguins",
+  "object": "penguins",
+  "file": "penguins.csv",
+  "n": 344,
+  "about": "344 penguins observed on three islands in the Palmer Archipelago, Antarctica, 2007 to 2009 (a convenience sample).",
+  "page": "data-penguins.html",
+  "vars": [
+   {
+    "name": "body_mass_g",
+    "label": "Body mass (g)",
+    "short": "body mass",
+    "desc": "Body mass, in grams",
+    "type": "numeric",
+    "kind": "Continuous",
+    "level": "NA",
+    "min": 2700,
+    "max": 6300,
+    "missing": 2
+   },
+   {
+    "name": "flipper_length_mm",
+    "label": "Flipper length (mm)",
+    "short": "flipper length",
+    "desc": "Flipper length, in millimeters",
+    "type": "numeric",
+    "kind": "Continuous",
+    "level": "NA",
+    "min": 172,
+    "max": 231,
+    "missing": 2
+   },
+   {
+    "name": "bill_length_mm",
+    "label": "Bill length (mm)",
+    "short": "bill length",
+    "desc": "Bill length, in millimeters",
+    "type": "numeric",
+    "kind": "Continuous",
+    "level": "NA",
+    "min": 32.1,
+    "max": 59.6,
+    "missing": 2
+   },
+   {
+    "name": "bill_depth_mm",
+    "label": "Bill depth (mm)",
+    "short": "bill depth",
+    "desc": "Bill depth, in millimeters",
+    "type": "numeric",
+    "kind": "Continuous",
+    "level": "NA",
+    "min": 13.1,
+    "max": 21.5,
+    "missing": 2
+   },
+   {
+    "name": "species",
+    "label": "Species",
+    "short": "species",
+    "desc": "Adelie, Chinstrap, or Gentoo",
+    "type": "categorical",
+    "kind": "Nominal",
+    "level": "NA",
+    "levels": [
+     "Adelie",
+     "Chinstrap",
+     "Gentoo"
+    ],
+    "missing": 0
+   },
+   {
+    "name": "island",
+    "label": "Island",
+    "short": "island",
+    "desc": "Biscoe, Dream, or Torgersen",
+    "type": "categorical",
+    "kind": "Nominal",
+    "level": "NA",
+    "levels": [
+     "Biscoe",
+     "Dream",
+     "Torgersen"
+    ],
+    "missing": 0
+   },
+   {
+    "name": "sex",
+    "label": "Sex",
+    "short": "sex",
+    "desc": "female or male",
+    "type": "categorical",
+    "kind": "Nominal",
+    "level": "NA",
+    "levels": [
+     "female",
+     "male"
+    ],
+    "missing": 11
+   },
+   {
+    "name": "year",
+    "label": "Year",
+    "short": "year",
+    "desc": "Year the penguin was observed: 2007, 2008, or 2009. Treated as categorical here, though it could also be treated as numeric.",
+    "type": "categorical",
+    "kind": "Ordinal",
+    "level": "NA",
+    "levels": [
+     "2007",
+     "2008",
+     "2009"
+    ],
+    "missing": 0
+   }
+  ]
+ }
+}

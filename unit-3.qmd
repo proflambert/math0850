@@ -1,0 +1,14 @@
+---
+title: "Unit 3 - Statistics (featuring Penguins)"
+---
+
+Unit 3 follows one data set all the way through: measurements of 344 penguins from Antarctica. We use it to learn how studies work, how to summarize and graph data, how probability works, and how to describe and predict relationships between variables.
+
+## Mastery topics
+
+Most of the Unit 3 test comes from these three topics. Chapters marked
+**★ Mastery topic** deserve extra practice.
+
+- Measures of center (mean and median) ([3.5](3-5-center.qmd))
+- The normal distribution and the empirical rule ([3.6](3-6-spread-normal.qmd))
+- Interpreting and predicting with regression ([3.7](3-7-regression.qmd))

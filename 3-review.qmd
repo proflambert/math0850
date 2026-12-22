@@ -1,0 +1,229 @@
+---
+title: "Unit 3 Review"
+---
+
+A mix of questions from every chapter in Unit 3, deliberately in no
+particular order. Part of the skill is recognizing **which idea** a question
+is about. Each question shows its chapter after you answer.
+
+Most of the Unit 3 test comes from the three **mastery topics**, so most of
+these questions do too:
+
+- Measures of center: mean and median ([3.5](3-5-center.qmd))
+- The normal distribution and the empirical rule ([3.6](3-6-spread-normal.qmd))
+- Interpreting and predicting with regression ([3.7](3-7-regression.qmd))
+
+The test also has a few questions from the other chapters: variables and
+studies (3.1), probability (3.2), bar and pie charts (3.3), and histograms
+and scatterplots (3.4).
+
+## Mixed Practice
+
+::: {.mc answer="2"}
+Find the median of 14, 9, 22, 17, 11, 30.
+
+- 17 [With an even number of values, average the two middle ones.]{.fb}
+- 15.5
+- 17.17 [That's the mean.]{.fb}
+
+::: explain
+*Chapter 3.5.* Sorted: 9, 11, **14, 17**, 22, 30. Median $= \frac{14 +
+17}{2} = 15.5$.
+:::
+:::
+
+::: {.mc answer="3"}
+Heights of adult men are approximately normal with $\mu = 70$ inches and
+$\sigma = 3$ inches. What percent of men are between 64 and 76 inches tall?
+
+- 68% [64 and 76 are 2 standard deviations from 70, not 1.]{.fb}
+- 99.7% [That would be 61 to 79, within 3 SD.]{.fb}
+- 95%
+
+::: explain
+*Chapter 3.6.* $70 \pm 2(3)$ is 64 to 76: within 2 SD, about 95%.
+:::
+:::
+
+::: {.mc answer="1"}
+For the regression line $\hat{y} = 2.8x + 15$, what is $\hat{y}$ when
+$x = 10$?
+
+- 43
+- 28 [Add the 15: $2.8(10) + 15$.]{.fb}
+- 178 [Multiply only 2.8 by 10, then add 15.]{.fb}
+
+::: explain
+*Chapter 3.7.* $\hat{y} = 2.8(10) + 15 = 28 + 15 = 43$.
+:::
+:::
+
+::: {.mc answer="2"}
+A survey records each person's number of pets. What type of variable is it?
+
+- Numeric, continuous [You count pets. You don't measure them.]{.fb}
+- Numeric, discrete
+- Categorical, ordinal [The values are numbers, and subtracting them makes sense.]{.fb}
+
+::: explain
+*Chapter 3.1.* A count is numeric and discrete.
+:::
+:::
+
+::: {.mc answer="4"}
+Five houses on a street sold for \$240k, \$255k, \$260k, \$270k, and \$1.4
+million. Which is the best measure of a typical price?
+
+- The mean, \$485k [The one mansion pulls the mean far above the other four.]{.fb}
+- The mode [No price repeats.]{.fb}
+- The mean of the four cheapest homes [You can't drop data you don't like.]{.fb}
+- The median, \$260k
+
+::: explain
+*Chapter 3.5.* The \$1.4 million home is an outlier. The median isn't pulled
+by it, so it describes a typical price better.
+:::
+:::
+
+::: {.mc answer="3"}
+Which describes $r = -0.88$?
+
+- A weak negative correlation [0.88 is close to 1 in size, so it's strong.]{.fb}
+- A strong positive correlation [The negative sign means negative.]{.fb}
+- A strong negative correlation
+
+::: explain
+*Chapter 3.7.* $-0.88$ is between $-0.7$ and $-1$: strong and negative.
+:::
+:::
+
+::: {.mc answer="1"}
+In a pie chart, a category makes up 30% of the data. What is its central
+angle?
+
+- 108°
+- 30° [Multiply the proportion by 360°.]{.fb}
+- 120° [That's one third of the circle. 30% is a little less.]{.fb}
+
+::: explain
+*Chapter 3.3.* $0.30 \times 360^\circ = 108^\circ$.
+:::
+:::
+
+::: {.mc answer="2"}
+Test scores are normal with $\mu = 75$ and $\sigma = 10$. What percent of
+scores are above 85?
+
+- 34% [34% is between 75 and 85.]{.fb}
+- 16%
+- 2.5% [That's above 95, two SD up.]{.fb}
+
+::: explain
+*Chapter 3.6.* 85 is 1 SD above the mean. Above it: $13.5\% + 2.35\% +
+0.15\% = 16\%$.
+:::
+:::
+
+::: {.mc answer="3"}
+For hours of exercise per week ($x$) and resting heart rate ($y$),
+$\hat{y} = -1.6x + 78$. Which is the correct interpretation of the slope?
+
+- For every increase of 1 hour of exercise, there is an associated increase of 1.6 beats per minute, on average. [The slope is negative, so it's a decrease.]{.fb}
+- For every increase of 1 beat per minute, there is an associated decrease of 1.6 hours of exercise, on average. [The slope is y-units per 1 x-unit. Exercise is $x$.]{.fb}
+- For every increase of 1 hour of exercise, there is an associated decrease of 1.6 beats per minute, on average.
+
+::: explain
+*Chapter 3.7.* $m = -1.6$, so one more hour of exercise goes with 1.6 fewer
+beats per minute, on average.
+:::
+:::
+
+::: {.mc answer="2"}
+A fair 6-sided die is rolled. What is the probability of rolling a 1 or a 2?
+
+- $\frac{1}{6}$ [There are two outcomes that count: 1 and 2.]{.fb}
+- $\frac{1}{3}$
+- $\frac{1}{2}$ [That would be three outcomes.]{.fb}
+
+::: explain
+*Chapter 3.2.* $p = \frac{2}{6} = \frac{1}{3} \approx 0.333$.
+:::
+:::
+
+::: {.mc answer="1"}
+Find the mean of 6, 10, 3, 9, 7.
+
+- 7
+- 35 [That's the sum. Divide by 5.]{.fb}
+- 9 [Add all five values, then divide by 5.]{.fb}
+
+::: explain
+*Chapter 3.5.* $\frac{6 + 10 + 3 + 9 + 7}{5} = \frac{35}{5} = 7$.
+:::
+:::
+
+::: {.mc answer="3"}
+A histogram has a long tail stretching to the right. Its shape is:
+
+- Symmetric [The two sides don't match.]{.fb}
+- Skewed left [The tail is on the right.]{.fb}
+- Skewed right
+
+::: explain
+*Chapter 3.4.* The direction of the skew is the direction of the long tail.
+:::
+:::
+
+::: {.mc answer="1"}
+Women's heights are normal with $\mu = 64$ and $\sigma = 2.5$ inches. Is a
+height of 71 inches unusual?
+
+- Yes, it's more than 2 SD above the mean.
+- No, it's within 1 SD. [$64 + 2.5 = 66.5$. 71 is well above that.]{.fb}
+- No, it's within 2 SD. [$64 + 2(2.5) = 69$. 71 is above that.]{.fb}
+
+::: explain
+*Chapter 3.6.* $64 + 2(2.5) = 69$. 71 inches is more than 2 SD above the
+mean, so it's unusual.
+:::
+:::
+
+::: {.mc answer="2"}
+A regression line was built from data on cars 1 to 12 years old. Using it to
+predict the price of a 35-year-old car is:
+
+- Fine, if $r$ is strong [Strong $r$ doesn't help outside the data's range.]{.fb}
+- Extrapolation, and the prediction may be nonsense
+- The best use of a regression line [Predictions are only trustworthy inside the range of the data.]{.fb}
+
+::: explain
+*Chapter 3.7.* 35 years is far outside 1 to 12 years. That's extrapolation.
+:::
+:::
+
+::: {.mc answer="3"}
+A study finds that students who eat breakfast have higher GPAs. What can we
+conclude?
+
+- Eating breakfast causes higher GPAs. [This is an observational study, so it can't show cause and effect.]{.fb}
+- Higher GPAs cause students to eat breakfast. [Correlation doesn't show cause in either direction.]{.fb}
+- There's a correlation, but confounding variables could explain it.
+
+::: explain
+*Chapter 3.1.* Correlation is not causation. A confounding variable, like
+having a structured home routine, could affect both.
+:::
+:::
+
+::: {.mc answer="1"}
+IQ scores are normal with $\mu = 100$ and $\sigma = 15$. What percent of IQ
+scores are between 85 and 130?
+
+- 81.5%
+- 68% [That's 85 to 115. 130 is 2 SD above.]{.fb}
+- 95% [That's 70 to 130. 85 is only 1 SD below.]{.fb}
+
+::: explain
+*Chapter 3.6.* $34\% + 34\% + 13.5\% = 81.5\%$.
+:::
+:::

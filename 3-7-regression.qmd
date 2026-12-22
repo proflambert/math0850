@@ -1,0 +1,325 @@
+---
+title: "3.7 - Correlation and Regression"
+body-classes: chapter-page mastery
+---
+
+```{r}
+#| include: false
+source("R/plots.R")
+```
+
+In Chapter 3.4 we saw that penguins with longer flippers tend to weigh more.
+How strong is that relationship? And if a scientist measures a new penguin's
+flipper, can we predict its weight? The **correlation coefficient** answers
+the first question, and the **regression line** answers the second. It's our old friend from Unit 2,
+
+$$
+y = mx + b
+$$
+
+fit to real data. **Interpreting and predicting
+with regression is a mastery topic.**
+
+## Reading {.core time="8 min"}
+
+### Correlation
+
+Two numeric variables are **correlated** if changes in one tend to go along
+with predictable changes in the other. On a scatterplot, the points can
+follow a line (**linear**), a curve (**non-linear**), or no pattern at all
+(**no correlation**, a random cloud).
+
+### The correlation coefficient, $r$
+
+The **correlation coefficient** $r$ measures the **strength** and
+**direction** of a **linear** relationship. It's always between $-1$ and $1$.
+
+- The **sign** gives the direction. Positive $r$: as $x$ goes up, $y$ tends
+  to go up. Negative $r$: as $x$ goes up, $y$ tends to go down.
+- The **size** gives the strength. The closer $r$ is to $-1$ or $1$, the
+  tighter the points hug a line. Near 0 means a weak linear relationship, and exactly 0 means none.
+
+```{=html}
+<svg viewBox="0 0 700 150" role="img" aria-label="Correlation strength scale: -1 to -0.7 strong negative, -0.7 to -0.3 moderate negative, -0.3 to 0 weak negative, 0 to 0.3 weak positive, 0.3 to 0.7 moderate positive, 0.7 to 1 strong positive." style="max-width:700px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.lab{font:600 15px system-ui,sans-serif;fill:#2b3a55;text-anchor:middle}.num{font:14px system-ui,sans-serif;fill:#2b3a55;text-anchor:middle}.grp{font:13px system-ui,sans-serif;fill:#1f6feb;text-anchor:middle}</style>
+  <rect x="40" y="38" width="102" height="18" fill="#2b5d8a" opacity="0.9"/><rect x="142" y="38" width="104" height="18" fill="#2b5d8a" opacity="0.55"/><rect x="246" y="38" width="104" height="18" fill="#2b5d8a" opacity="0.2"/>
+  <rect x="350" y="38" width="104" height="18" fill="#d1495b" opacity="0.2"/><rect x="454" y="38" width="104" height="18" fill="#d1495b" opacity="0.55"/><rect x="558" y="38" width="102" height="18" fill="#d1495b" opacity="0.9"/>
+  <text class="lab" x="91" y="28">Strong</text><text class="lab" x="194" y="28">Moderate</text><text class="lab" x="298" y="28">Weak</text>
+  <text class="lab" x="402" y="28">Weak</text><text class="lab" x="506" y="28">Moderate</text><text class="lab" x="609" y="28">Strong</text>
+  <g stroke="#2b3a55" stroke-width="2"><line x1="40" y1="32" x2="40" y2="62"/><line x1="142" y1="32" x2="142" y2="62"/><line x1="246" y1="32" x2="246" y2="62"/><line x1="350" y1="28" x2="350" y2="66"/><line x1="454" y1="32" x2="454" y2="62"/><line x1="558" y1="32" x2="558" y2="62"/><line x1="660" y1="32" x2="660" y2="62"/></g>
+  <text class="num" x="40" y="82">−1</text><text class="num" x="142" y="82">−0.7</text><text class="num" x="246" y="82">−0.3</text><text class="num" x="350" y="82">0</text><text class="num" x="454" y="82">0.3</text><text class="num" x="558" y="82">0.7</text><text class="num" x="660" y="82">1</text>
+  <path d="M42 96 v8 h306 v-8" fill="none" stroke="#1f6feb" stroke-width="1.5"/><path d="M352 96 v8 h306 v-8" fill="none" stroke="#1f6feb" stroke-width="1.5"/>
+  <text class="grp" x="195" y="124">Negative correlation</text><text class="grp" x="505" y="124">Positive correlation</text><text class="grp" x="350" y="146">0: no correlation</text>
+</svg>
+```
+
+::: {.say #sls-r}
+"For this data, there is a [strength and direction]{.tmpl} correlation
+between [variable 1]{.tmpl} and [variable 2]{.tmpl}."
+
+*Example:* $r = -0.45$ for daily screen time and sleep: "For this data,
+there is a moderate negative correlation between daily screen time and hours
+of sleep."
+:::
+
+### The regression line
+
+**Linear regression** fits the line that best runs through the middle of the
+points:
+
+$$
+\hat{y} = mx + b
+$$
+
+The hat on $\hat{y}$ ("y-hat") means the $y$-values from the line are
+**predictions**, not exact values. Regression makes sense when the
+scatterplot looks roughly linear and $r$ shows at least a moderate
+correlation.
+
+A regression line does two jobs.
+
+**1. Explain the relationship.** The slope $m$ is a unit rate:
+$\frac{m \text{ y-units}}{1 \text{ x-unit}}$.
+
+::: {.say #sls-slope}
+- If $m$ is **positive:** "For this data, for every increase of [1 x-unit]{.tmpl},
+  there is an associated **increase** of [m y-units]{.tmpl}, on average."
+- If $m$ is **negative:** "For this data, for every increase of [1 x-unit]{.tmpl},
+  there is an associated **decrease** of [|m| y-units]{.tmpl}, on average."
+
+(With "decrease," drop the negative sign from $m$.)
+:::
+
+**2. Predict.** Put a new $x$-value into the equation to get the predicted
+$\hat{y}$. Predictions are more accurate when $r$ is close to $-1$ or $1$.
+Only predict for $x$-values **inside the range of the data**. Going outside
+the range is called **extrapolation**, and the predictions can be nonsense.
+
+:::: cyu
+::: {.mc answer="3"}
+Which value of $r$ shows the **strongest** linear relationship?
+
+- $r = 0.62$ [Strength depends on how close $r$ is to 1 or $-1$.]{.fb}
+- $r = 0.10$ [That's close to 0: almost no linear relationship.]{.fb}
+- $r = -0.91$
+
+::: explain
+$-0.91$ is the closest to $-1$ or $1$. The negative sign only gives the
+direction, not the strength.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Flipper length and body mass
+
+```{r}
+#| echo: false
+#| fig-width: 6
+#| fig-height: 4
+#| fig-alt: "Scatterplot of body mass against flipper length for 342 penguins with a red regression line rising from lower left to upper right."
+scatter_plot(penguins$flipper_length_mm, penguins$body_mass_g, xlab = "Flipper length (mm)",
+             ylab = "Body mass (g)", main = "Body mass vs. flipper length", line = TRUE)
+```
+
+For the 342 penguins, $r = 0.871$ and the regression line is
+
+$$
+\hat{y} = 49.69x - 5780.83
+$$
+
+where $x$ is flipper length (mm) and $\hat{y}$ is predicted body mass (g).
+
+- **Trend:** linear and positive.
+- **Correlation:** "For this data, there is a strong positive correlation
+  between flipper length and body mass."
+- **Slope:** "For this data, for every increase of 1 mm of flipper length,
+  there is an associated increase of 49.69 grams of body mass, on average."
+- **Predict** the mass of a penguin with a 200 mm flipper:
+
+$$
+\hat{y} = 49.69(200) - 5780.83 = 9938 - 5780.83 = 4157.17 \text{ g}
+$$
+
+### Example 2: Screen time and sleep
+
+A survey of college students recorded each student's daily screen time ($x$,
+in hours, from 0 to 8) and hours of sleep per night ($y$). The data have
+$r = -0.45$ and
+
+$$
+\hat{y} = -0.4x + 9.5
+$$
+
+- **Correlation:** "For this data, there is a moderate negative correlation
+  between daily screen time and hours of sleep."
+- **Slope:** $m$ is negative, so use "decrease" and drop the sign: "For this
+  data, for every increase of 1 hour of screen time, there is an associated
+  decrease of 0.4 hours of sleep, on average." (That's 24 minutes.)
+- **Predict** for 3 hours of screen time: $\hat{y} = -0.4(3) + 9.5 = 8.3$
+  hours of sleep.
+- **Predict** for 6 hours: $\hat{y} = -0.4(6) + 9.5 = 7.1$ hours of sleep.
+
+Because $r$ is only moderate, real students will vary quite a bit from these
+predictions.
+
+### Example 3: Extrapolation
+
+For children ages 2 to 10, height (inches) and age (years) have $r = 0.82$
+and $\hat{y} = 2.4x + 31.5$.
+
+- Age 10: $\hat{y} = 2.4(10) + 31.5 = 55.5$ inches (about 4 ft 7 in).
+  Reasonable.
+- Age 30: $\hat{y} = 2.4(30) + 31.5 = 103.5$ inches, over 8 and a half feet
+  tall! Age 30 is far outside the data's range of 2 to 10, and people stop
+  growing. That's **extrapolation**.
+
+::: calc
+**Finding $r$ and the line yourself (for homework):** go to
+[desmos.com/calculator](https://www.desmos.com/calculator). Click **+** and
+add a **table**. Type the $x$-values in the first column and the $y$-values
+in the second. Click the zoom button to see the points. In a new line, type
+`y1 ~ m x1 + b`. Desmos shows $m$, $b$, and $r$.
+:::
+
+::: watch
+- **The sign is direction, not strength.** $r = -0.9$ is stronger than
+  $r = 0.6$.
+- **Correlation is not causation** (Chapter 3.1). A strong $r$ doesn't mean
+  $x$ causes $y$.
+- **Say "decrease" and drop the sign** when the slope is negative: "a
+  decrease of 0.4," not "a decrease of $-0.4$."
+- **Include "on average"** and the units of both variables when you
+  interpret the slope.
+- **Don't extrapolate.** Only predict for $x$-values inside the data's range.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+How would you describe $r = -0.22$?
+
+- A moderate negative correlation [Moderate starts at $-0.3$.]{.fb}
+- A weak negative correlation
+- A weak positive correlation [The negative sign means a negative correlation.]{.fb}
+
+::: explain
+$-0.22$ is between $0$ and $-0.3$: a weak negative correlation.
+:::
+:::
+
+::: {.mc answer="1"}
+The regression line for hours studied ($x$) and test score ($y$) is
+$\hat{y} = 4.5x + 62$. What is the predicted score for 6 hours of studying?
+
+- 89
+- 66.5 [Multiply 4.5 by 6 before adding 62.]{.fb}
+- 72.5 [Put 6 in for $x$: $4.5(6) = 27$.]{.fb}
+
+::: explain
+$\hat{y} = 4.5(6) + 62 = 27 + 62 = 89$.
+:::
+:::
+
+::: {.mc answer="3"}
+For the line $\hat{y} = 4.5x + 62$ above, which is the correct
+interpretation of the slope?
+
+- For every increase of 4.5 hours studied, the score increases by 1 point. [The slope is y-units per 1 x-unit.]{.fb}
+- Every student who studies one more hour scores exactly 4.5 points higher. [Regression describes an average, not every student.]{.fb}
+- For every increase of 1 hour studied, there is an associated increase of 4.5 points, on average.
+
+::: explain
+The slope is $\frac{4.5 \text{ points}}{1 \text{ hour}}$: one more hour goes
+with 4.5 more points, on average.
+:::
+:::
+
+## Try It {.core time="6 min"}
+
+For the 123 Gentoo penguins with measurements, bill length $x$ (mm) and body
+mass $y$ (g) have $r = 0.669$ and
+
+$$
+\hat{y} = 109.46x - 123.83
+$$
+
+The bill lengths in the data range from about 41 to 60 mm.
+
+a. The correlation is
+   [ ]{.choice options="strong positive;moderate positive;weak positive;moderate negative" answer="moderate positive"}
+b. Predicted body mass for a 48 mm bill, rounded to 2 decimals:
+   [ ]{.num answer="5130.25" tol="0.01"} g
+c. Predicted body mass for a 55 mm bill:
+   [ ]{.num answer="5896.47" tol="0.01"} g
+d. For every 1 mm increase in bill length, body mass increases by
+   [ ]{.num answer="109.46" tol="0.001"} g, on average.
+e. Should you use this line to predict the mass of a Gentoo with an 80 mm
+   bill? [ ]{.choice options="Yes;No, that's extrapolation" answer="No, that's extrapolation"}
+
+::: written
+Use the [Say It Like a Statistician template](#sls-slope) to interpret the
+slope of $\hat{y} = 109.46x - 123.83$.
+
+::: model
+"For this data, for every increase of 1 mm of bill length, there is an
+associated increase of 109.46 grams of body mass, on average."
+:::
+:::
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $0.669$ is between 0.3 and 0.7: a **moderate positive**
+   correlation.
+b. $\hat{y} = 109.46(48) - 123.83 = 5254.08 - 123.83 = 5130.25$ g.
+c. $\hat{y} = 109.46(55) - 123.83 = 6020.30 - 123.83 = 5896.47$ g.
+d. The slope: 109.46 g per 1 mm.
+e. 80 mm is far outside the range of 41 to 60 mm, so predicting there is
+   extrapolation.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Describe each correlation.
+
+1. $r = 0.93$: [ ]{.choice options="strong positive;moderate positive;weak positive;no correlation" answer="strong positive"}
+2. $r = -0.57$: [ ]{.choice options="strong negative;moderate negative;weak negative;no correlation" answer="moderate negative"}
+3. $r = 0.08$: [ ]{.choice options="strong positive;moderate positive;weak positive;no correlation" answer="weak positive"}
+4. $r = -0.71$: [ ]{.choice options="strong negative;moderate negative;weak negative;no correlation" answer="strong negative"}
+
+A used-car website finds that a car's price $y$ (thousands of dollars) and its
+age $x$ (years, from 1 to 12) have $r = -0.84$ and $\hat{y} = -1.85x + 28.4$.
+
+5. Predicted price of a 4-year-old car: [ ]{.num answer="21" tol="0.01"} thousand dollars
+6. Predicted price of a 10-year-old car: [ ]{.num answer="9.9" tol="0.01"} thousand dollars
+7. The slope means that for every 1 more year of age, price
+   [ ]{.choice options="increases by $1,850, on average;decreases by $1,850, on average;decreases by $28,400, on average" answer="decreases by $1,850, on average"}
+8. Predicting the price of a 40-year-old car would be
+   [ ]{.choice options="reasonable;extrapolation" answer="extrapolation"}
+9. Based on $r = -0.84$, predictions from this line will be
+   [ ]{.choice options="fairly accurate;very inaccurate" answer="fairly accurate"}
+
+::: written
+Interpret the slope of the used-car line, $\hat{y} = -1.85x + 28.4$, using
+the [Say It Like a Statistician template](#sls-slope).
+
+::: model
+"For this data, for every increase of 1 year of age, there is an associated
+decrease of 1.85 thousand dollars (\$1,850) of price, on average."
+:::
+:::
+
+## Key Points
+
+::: keypoints
+- $r$ is between $-1$ and $1$. The sign gives the direction. Closer to $\pm
+  1$ is stronger.
+- The regression line $\hat{y} = mx + b$ explains the relationship and makes
+  predictions.
+- Slope: "For every increase of 1 [x-unit], there is an associated
+  increase/decrease of $|m|$ [y-units], on average."
+- Predict by putting $x$ into the equation, but **only inside the data's
+  range**. Outside it is extrapolation.
+:::

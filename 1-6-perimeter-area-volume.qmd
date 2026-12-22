@@ -1,0 +1,227 @@
+---
+title: "1.6 - Perimeter, Area, and Volume"
+body-classes: chapter-page
+---
+
+How much fence do you need? How much sod, tile, or carpet? How much concrete
+or topsoil? Every home-improvement project starts with one of three
+measurements: perimeter, area, or volume. Picking the right one is half the
+problem.
+
+## Reading {.core time="6 min"}
+
+### Three kinds of measurement
+
+| Measurement | What it measures | Units | Example |
+|---|---|---|---|
+| **Perimeter** | The distance around the outside of a flat shape | units (ft) | fencing, baseboard, trim |
+| **Area** | The space inside a flat shape | square units (ft²) | carpet, tile, sod, paint |
+| **Volume** | The space inside a 3D object | cubic units (ft³) | concrete, soil, water |
+
+The perimeter of a circle has a special name: **circumference**.
+
+### Flat (2D) shapes
+
+```{=html}
+<svg viewBox="0 0 640 150" role="img" aria-label="A rectangle with length l and width w, a square with side s, a triangle with base b and height h, and a circle with radius r and diameter d" style="max-width:640px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.s{fill:#eaf2fb;stroke:#2b3a55;stroke-width:1.5}.l{font:italic 600 15px system-ui,sans-serif;fill:#2b3a55;text-anchor:middle}.d{stroke:#cf222e;stroke-width:1.5;stroke-dasharray:4 3}</style>
+  <rect class="s" x="10" y="35" width="130" height="75"/><text class="l" x="75" y="128">l</text><text class="l" x="152" y="78">w</text>
+  <rect class="s" x="180" y="35" width="75" height="75"/><text class="l" x="217" y="128">s</text><text class="l" x="267" y="78">s</text>
+  <polygon class="s" points="300,110 420,110 360,30"/><line class="d" x1="360" y1="30" x2="360" y2="110"/><text class="l" x="360" y="128">b</text><text class="l" x="370" y="78">h</text>
+  <circle class="s" cx="530" cy="72" r="45"/><circle cx="530" cy="72" r="2.5" fill="#2b3a55"/><line class="d" x1="530" y1="72" x2="575" y2="72"/><text class="l" x="553" y="66">r</text><text class="l" x="530" y="135">d = 2r</text>
+</svg>
+```
+
+| Shape | Area | Perimeter |
+|---|---|---|
+| Rectangle | $A = lw$ | $P = 2l + 2w$ |
+| Square | $A = s^2$ | $P = 4s$ |
+| Triangle | $A = \frac{1}{2}bh$ | $P = a + b + c$ (add the three sides) |
+| Circle | $A = \pi r^2$ | $C = \pi d$ (or $C = 2\pi r$) |
+
+The **radius** $r$ goes from the center of a circle to its edge. The
+**diameter** $d$ goes all the way across, so $d = 2r$ and $r = \frac{d}{2}$.
+
+### Solid (3D) shapes
+
+| Shape | Volume |
+|---|---|
+| Box (rectangular prism) | $V = lwh$ |
+| Cube | $V = s^3$ |
+| Cylinder (a can) | $V = \pi r^2 h$ |
+| Sphere (a ball) | $V = \frac{4}{3}\pi r^3$ |
+
+:::: cyu
+::: {.mc answer="2"}
+You're buying carpet for a bedroom. Which measurement do you need?
+
+- Perimeter [Perimeter is the distance around the edge, like baseboard trim.]{.fb}
+- Area
+- Volume [Carpet covers a flat floor, so it's 2D.]{.fb}
+
+::: explain
+Carpet covers the flat space inside the room, so you need the area, in square
+feet.
+:::
+:::
+::::
+
+:::: cyu
+::: {.mc answer="3"}
+A circle has a diameter of 10 inches. What is its radius?
+
+- 20 inches [That's double the diameter. The radius is half.]{.fb}
+- 10 inches [That's the diameter.]{.fb}
+- 5 inches
+
+::: explain
+The radius is half the diameter: $r = \frac{10}{2} = 5$ inches.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: Sod and fencing for a backyard
+
+Your rectangular backyard is 40 feet long and 25 feet wide.
+
+a. Sod covers the yard, so find the area:
+   $A = lw = 40 \cdot 25 = 1000$ ft².
+b. A fence goes around the yard, so find the perimeter:
+   $P = 2(40) + 2(25) = 80 + 50 = 130$ ft.
+
+### Example 2: A triangular gable
+
+A roof gable is a triangle with a base of 30 feet and a height of 10 feet.
+How many square feet of siding does it need?
+
+$$A = \frac{1}{2}bh = \frac{1}{2}(30)(10) = 150 \text{ ft}^2$$
+
+### Example 3: A circular patio
+
+A circular patio has a diameter of 25 feet.
+
+a. Pavers cover the patio. The formula needs the radius:
+   $r = \frac{25}{2} = 12.5$ ft. Then
+   $A = \pi r^2 = \pi (12.5)^2 \approx 490.87$ ft².
+b. The distance around the edge is the circumference:
+   $C = \pi d = \pi (25) \approx 78.54$ ft.
+
+### Example 4: Concrete for a patio
+
+A rectangular concrete patio is 18 feet long, 12 feet wide, and 4 inches
+thick. Concrete is measured in cubic feet.
+
+The thickness is in inches, but everything else is in feet. Convert first:
+4 inches $= \frac{4}{12} = \frac{1}{3}$ foot.
+
+$$V = lwh = 18 \cdot 12 \cdot \tfrac{1}{3} = 72 \text{ ft}^3$$
+
+### Example 5: A soda can
+
+A soda can is 12.25 cm tall with a diameter of 6.6 cm. What is its volume?
+
+The radius is $\frac{6.6}{2} = 3.3$ cm.
+
+$$V = \pi r^2 h = \pi (3.3)^2 (12.25) \approx 419.10 \text{ cm}^3$$
+
+::: watch
+- **Use the radius, not the diameter, in $\pi r^2$.** Using $d$ instead of
+  $r$ makes the area four times too big.
+- **Make all the units match before you multiply.** In Example 4, using
+  4 instead of $\frac{1}{3}$ for the thickness gives 864 ft³ of concrete,
+  12 times too much.
+- **Don't forget the $\frac{1}{2}$ in the triangle formula.**
+- **Label your units.** Perimeter is in ft, area in ft², volume in ft³.
+- **Choose the right measurement.** Fencing is perimeter, flooring is area,
+  and filling something up is volume.
+- **Square only the radius.** $\pi r^2$ means $\pi \cdot r \cdot r$, not
+  $(\pi r)^2$.
+:::
+
+::: calc
+- Use the **π** key instead of typing 3.14. Answers in this book use the π
+  key, so using 3.14 gives an answer that is a little off.
+- For $\pi (12.5)^2$, type `π * 12.5 ^ 2` or `π * 12.5 x²`.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="1"}
+A student finds the area of a circle with diameter 10 ft as
+$\pi (10)^2 \approx 314$ ft². What went wrong?
+
+- They used the diameter. With $r = 5$, the area is $\pi(5)^2 \approx 78.54$ ft².
+- Nothing. That's the area. [Check which measurement goes in the formula.]{.fb}
+- They should have used $2\pi r$. [That's the circumference, not the area.]{.fb}
+
+::: explain
+$A = \pi r^2$ needs the radius, which is half the diameter.
+:::
+:::
+
+::: {.mc answer="3"}
+You're filling a garden box with topsoil. Which units should your answer
+have?
+
+- ft [That's a length, like perimeter.]{.fb}
+- ft² [That's an area, like carpet.]{.fb}
+- ft³
+
+::: explain
+Filling a 3D space is volume, which is measured in cubic units.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+A rectangular bedroom is 14 feet long and 11 feet wide.
+
+a. How many square feet of carpet do you need? [ ]{.num answer="154"} ft²
+b. Carpet costs \$3.25 per square foot. How much will the carpet cost?
+   \$ [ ]{.num answer="500.50" tol="0.005" hint="Multiply the area by 3.25."}
+c. Baseboard trim goes around the whole room. How many feet of trim do you
+   need? (Ignore the door.) [ ]{.num answer="50" hint="Perimeter: 2(14) + 2(11)."} ft
+d. Which measurement did you use for the trim?
+   [ ]{.choice options="Perimeter;Area;Volume" answer="Perimeter"}
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $A = 14 \cdot 11 = 154$ ft²
+b. $154 \cdot 3.25 = 500.50$, so \$500.50
+c. $P = 2(14) + 2(11) = 28 + 22 = 50$ ft
+d. Trim goes around the edge, so it's **perimeter**.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Use the π key. Round to the nearest hundredth when needed.
+
+1. Area of a rectangle 9 ft by 6 ft: [ ]{.num answer="54"} ft²
+2. Perimeter of the same rectangle: [ ]{.num answer="30"} ft
+3. Area of a square with sides of 7 m: [ ]{.num answer="49"} m²
+4. Area of a triangle with base 8 in and height 5 in: [ ]{.num answer="20"} in²
+5. Area of a circle with radius 4 cm: [ ]{.num answer="50.27" tol="0.06"} cm²
+6. Circumference of the same circle: [ ]{.num answer="25.13" tol="0.03"} cm
+7. A 16-inch pizza has a 16-inch diameter. What is its area?
+   [ ]{.num answer="201.06" tol="0.2" hint="The radius is 8 inches."} in²
+8. Volume of a box 5 ft by 3 ft by 2 ft: [ ]{.num answer="30"} ft³
+9. Volume of a cube with sides of 4 in: [ ]{.num answer="64"} in³
+10. Volume of a cylinder with radius 2 in and height 10 in:
+    [ ]{.num answer="125.66" tol="0.15"} in³
+11. Volume of a ball with radius 3 in: [ ]{.num answer="113.10" tol="0.15" hint="V = (4/3)πr³. Cube the radius first."} in³
+12. A driveway is 30 ft long, 10 ft wide, and 6 inches thick. How many cubic
+    feet of concrete does it need?
+    [ ]{.num answer="150" hint="6 inches is 0.5 foot."} ft³
+
+## Key Points
+
+::: keypoints
+- Perimeter is around (units). Area is inside a flat shape (square units).
+  Volume is inside a 3D object (cubic units).
+- The radius is half the diameter. Circle formulas use $r$ for area.
+- Convert every measurement to the same unit **before** using a formula.
+- Use the π key and label the units on every answer.
+:::

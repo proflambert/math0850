@@ -1,0 +1,224 @@
+---
+title: "Unit 1 Review"
+---
+
+A mix of questions from every chapter in Unit 1, deliberately in no
+particular order. Part of the skill is recognizing **which idea** a question
+is about. Each question shows its chapter after you answer.
+
+Most of the Unit 1 test comes from the four **mastery topics**, so most of
+these questions do too:
+
+- Order of operations with negatives and exponents ([1.5](1-5-order-of-operations.qmd))
+- Fractions ([1.2](1-2-fractions.qmd))
+- Percents in real-world problems ([1.3](1-3-decimals-percents.qmd))
+- Unit conversions with dimensional analysis ([1.8](1-8-unit-conversions.qmd))
+
+The test also has a few questions from the other chapters: integers (1.1),
+exponents and scientific notation (1.4), perimeter, area, and volume (1.6),
+and unit rates (1.7).
+
+## Mixed Practice
+
+::: {.mc answer="1"}
+What is $4 + 12 \div 4 \cdot 2$?
+
+- $10$
+- $5.5$ [You multiplied $4 \cdot 2$ first. Multiply and divide left to right.]{.fb}
+- $8$ [You added first. Add last.]{.fb}
+
+::: explain
+*Chapter 1.5.* Left to right: $12 \div 4 = 3$, then $3 \cdot 2 = 6$, then
+$4 + 6 = 10$.
+:::
+:::
+
+::: {.mc answer="2"}
+Your meal costs \$42.50 and you leave a $20\%$ tip. What is the total?
+
+- \$8.50 [That's the tip. Add it to the bill.]{.fb}
+- \$51.00
+- \$43.35 [That's a 2% tip. $20\% = 0.20$.]{.fb}
+
+::: explain
+*Chapter 1.3.* Tip: $0.20 \cdot 42.50 = 8.50$. Total: $42.50 + 8.50 = \$51.00$.
+:::
+:::
+
+::: {.mc answer="1"}
+How many quarts are in 3 gallons?
+
+- $12$
+- $0.75$ [The conversion factor is upside down. Gallons should cancel.]{.fb}
+- $7$ [Conversions multiply or divide. They don't add.]{.fb}
+
+::: explain
+*Chapter 1.8.* $\frac{3 \text{ gal}}{1} \cdot \frac{4 \text{ qt}}{1 \text{ gal}} = 12$ qt.
+:::
+:::
+
+::: {.mc answer="3"}
+What is $\frac{3}{4} - \frac{1}{6}$?
+
+- $\frac{1}{12}$ [Check your conversion: $\frac{3}{4} = \frac{9}{12}$.]{.fb}
+- $\frac{11}{12}$ [You added. This is subtraction.]{.fb}
+- $\frac{7}{12}$
+
+::: explain
+*Chapter 1.2.* A common denominator is 12:
+$\frac{9}{12} - \frac{2}{12} = \frac{7}{12}$.
+:::
+:::
+
+::: {.mc answer="1"}
+What is $-12 - (-5)$?
+
+- $-7$
+- $-17$ [Subtracting a negative is adding: $-12 + 5$.]{.fb}
+- $7$ [You start at $-12$, and adding 5 doesn't get you above zero.]{.fb}
+
+::: explain
+*Chapter 1.1.* $-12 - (-5) = -12 + 5 = -7$.
+:::
+:::
+
+::: {.mc answer="2"}
+What is $(-4)^2 - 4^2$?
+
+- $-32$ [$(-4)^2$ is positive 16.]{.fb}
+- $0$
+- $32$ [$4^2$ is also 16.]{.fb}
+
+::: explain
+*Chapter 1.5.* $(-4)^2 = 16$ and $4^2 = 16$, so $16 - 16 = 0$.
+:::
+:::
+
+::: {.mc answer="1"}
+A nurse needs to give 300 mg of a liquid medicine that has 150 mg per 5 mL.
+How many mL?
+
+- 10 mL
+- 2.5 mL [Check that mg cancels: $\frac{300 \text{ mg}}{1} \cdot \frac{5 \text{ mL}}{150 \text{ mg}}$.]{.fb}
+- 9,000 mL [The conversion factor is upside down.]{.fb}
+
+::: explain
+*Chapter 1.8.* $\frac{300 \text{ mg}}{1} \cdot \frac{5 \text{ mL}}{150 \text{ mg}} = 10$ mL.
+:::
+:::
+
+::: {.mc answer="1"}
+What is $\frac{2}{3} \div \frac{1}{6}$?
+
+- $4$
+- $\frac{1}{9}$ [You multiplied without flipping.]{.fb}
+- $\frac{1}{4}$ [You flipped the first fraction. Flip the second.]{.fb}
+
+::: explain
+*Chapter 1.2.* $\frac{2}{3} \cdot \frac{6}{1} = \frac{12}{3} = 4$. (Check: four
+$\frac{1}{6}$'s fit in $\frac{2}{3}$.)
+:::
+:::
+
+::: {.mc answer="1"}
+45 of the 60 students in a class passed a test. What percent passed?
+
+- $75\%$
+- $133\%$ [You divided upside down. Amount over total: $\frac{45}{60}$.]{.fb}
+- $0.75\%$ [$0.75$ is the proportion. Multiply by 100 for the percent.]{.fb}
+
+::: explain
+*Chapter 1.3.* $\frac{45}{60} = 0.75 = 75\%$.
+:::
+:::
+
+::: {.mc answer="3"}
+Which is $0.00052$ in scientific notation?
+
+- $5.2 \cdot 10^{4}$ [That's 52,000. Small numbers get negative exponents.]{.fb}
+- $52 \cdot 10^{-5}$ [Equal in value, but the front number must be between 1 and 10.]{.fb}
+- $5.2 \cdot 10^{-4}$
+
+::: explain
+*Chapter 1.4.* Move the decimal point 4 places right to get 5.2. The number
+is small, so the exponent is $-4$.
+:::
+:::
+
+::: {.mc answer="2"}
+A concrete slab is 10 ft long, 8 ft wide, and 6 inches thick. How many cubic
+feet of concrete does it need?
+
+- 480 ft³ [6 inches is half a foot. Convert before multiplying.]{.fb}
+- 40 ft³
+- 80 ft³ [That's the area of the top. Volume needs the thickness too.]{.fb}
+
+::: explain
+*Chapter 1.6.* 6 in $= 0.5$ ft, so $V = 10 \cdot 8 \cdot 0.5 = 40$ ft³.
+:::
+:::
+
+::: {.mc answer="2"}
+Which is the better deal: 16 oz of salsa for \$3.20, or 24 oz for \$4.56?
+
+- The 16-oz jar [It costs \$0.20 per ounce. Check the other jar.]{.fb}
+- The 24-oz jar
+- They cost the same per ounce [Find each unit price to 2 decimal places.]{.fb}
+
+::: explain
+*Chapter 1.7.* $3.20 \div 16 = \$0.20$ per ounce and $4.56 \div 24 = \$0.19$
+per ounce. The 24-oz jar costs less per ounce.
+:::
+:::
+
+::: {.mc answer="1"}
+What is 60 miles per hour in feet per second?
+
+- $88$
+- $0.68$ [Some conversion factors are upside down. Check that miles and hours cancel.]{.fb}
+- $5280$ [You converted miles to feet but not hours to seconds.]{.fb}
+
+::: explain
+*Chapter 1.8.* $\frac{60 \text{ mi}}{1 \text{ hr}} \cdot \frac{5280 \text{ ft}}{1 \text{ mi}} \cdot \frac{1 \text{ hr}}{60 \text{ min}} \cdot \frac{1 \text{ min}}{60 \text{ s}} = \frac{60 \cdot 5280}{3600} = 88$ ft/s.
+:::
+:::
+
+::: {.mc answer="2"}
+A student types `10 - 2 / 2 * 2` to find $\frac{10 - 2}{2 \cdot 2}$. What
+does the calculator show, and what is the right answer?
+
+- It shows 2, which is right. [Without parentheses, the calculator divides only the 2.]{.fb}
+- It shows 8, but the right answer is 2.
+- It shows 16, but the right answer is 2. [Work the typed expression left to right: $2 \div 2 = 1$, then $1 \cdot 2 = 2$, then $10 - 2$.]{.fb}
+
+::: explain
+*Chapter 1.5.* The fraction bar groups the top and the bottom, so type
+`(10 - 2) / (2 * 2)`, which gives $\frac{8}{4} = 2$.
+:::
+:::
+
+::: {.mc answer="1"}
+A \$120 jacket is $25\%$ off, and sales tax is $6\%$. What is the total?
+
+- \$95.40
+- \$90.00 [That's the sale price. Add the tax.]{.fb}
+- \$127.20 [You added the tax but forgot the discount.]{.fb}
+
+::: explain
+*Chapter 1.3.* Sale price: $120 - 0.25 \cdot 120 = 90$. Tax:
+$0.06 \cdot 90 = 5.40$. Total: $90 + 5.40 = \$95.40$.
+:::
+:::
+
+::: {.mc answer="3"}
+Simplify $\frac{24}{36}$.
+
+- $\frac{12}{18}$ [Equal, but you can keep dividing.]{.fb}
+- $\frac{4}{6}$ [Equal, but 4 and 6 are both even.]{.fb}
+- $\frac{2}{3}$
+
+::: explain
+*Chapter 1.2.* Divide the top and bottom by 12, the largest common factor:
+$\frac{24}{36} = \frac{2}{3}$.
+:::
+:::

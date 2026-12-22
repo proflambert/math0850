@@ -1,0 +1,221 @@
+---
+title: "1.8 - Unit Conversions (Dimensional Analysis)"
+body-classes: chapter-page mastery
+---
+
+How many miles is a 5K race? Is 113 kilometers per hour fast? How many
+milliliters of medicine should a nurse give? **Dimensional analysis** answers
+all of these with one method: multiply by fractions that are equal to 1 until
+the units you don't want cancel out. You don't need a separate formula for
+each problem.
+
+## Reading {.core time="6 min"}
+
+A **conversion factor** is an equation that relates two units, like
+$12 \text{ in} = 1 \text{ ft}$. Because the two sides are equal, the fraction
+$\frac{12 \text{ in}}{1 \text{ ft}}$ is equal to 1, and so is its flip,
+$\frac{1 \text{ ft}}{12 \text{ in}}$. Multiplying by 1 changes the units but
+not the amount.
+
+| Length | Volume | Time | Mass / Weight |
+|---|---|---|---|
+| 12 in = 1 ft | 3 teaspoons = 1 tablespoon | 60 seconds = 1 minute | 1 kg = 1000 g |
+| 3 ft = 1 yd | 8 fl oz = 1 cup | 60 minutes = 1 hour | 16 oz = 1 lb |
+| 5280 ft = 1 mi | 2 cups = 1 pint | 24 hours = 1 day | 2.2 lb = 1 kg |
+| 1 mi = 1.61 km | 2 pints = 1 quart | 7 days = 1 week | 28.3 g = 1 oz |
+| 2.54 cm = 1 in | 4 quarts = 1 gallon | 52 weeks = 1 year | |
+| 1 m = 3.28 ft | 3.785 L = 1 gallon | 365 days = 1 year | |
+| 1 km = 1000 m | 1 L = 1000 mL | | |
+| | 1 cc = 1 cm³ = 1 mL | | |
+
+### The method
+
+1. Write the starting amount as a fraction over 1.
+2. Multiply by one or more conversion factors, written as fractions. Set up
+   each one so the unit you **don't** want is on the opposite side (top vs.
+   bottom) and cancels.
+3. Multiply across the tops, multiply across the bottoms, and divide.
+
+$$\frac{12 \text{ in}}{1} \cdot \frac{2.54 \text{ cm}}{1 \text{ in}} = \frac{12 \cdot 2.54 \text{ cm}}{1} = 30.48 \text{ cm}$$
+
+Inches are on top in the first fraction and on the bottom in the second, so
+they cancel. Centimeters are left, which is what we want.
+
+:::: cyu
+::: {.mc answer="2"}
+You want to convert 100 cm to inches. Which conversion factor should you
+multiply by?
+
+- $\frac{2.54 \text{ cm}}{1 \text{ in}}$ [Then cm would be on top twice, and nothing cancels.]{.fb}
+- $\frac{1 \text{ in}}{2.54 \text{ cm}}$
+- $\frac{100 \text{ cm}}{1 \text{ in}}$ [That isn't a true conversion factor: 100 cm is not 1 inch.]{.fb}
+
+::: explain
+Centimeters start on top, so put cm on the bottom of the conversion factor:
+$\frac{100 \text{ cm}}{1} \cdot \frac{1 \text{ in}}{2.54 \text{ cm}} = \frac{100}{2.54} \approx 39.37$ in.
+:::
+:::
+::::
+
+## Worked Examples {.core time="6 min"}
+
+### Example 1: One conversion factor
+
+A 5K race is 5 kilometers. How many miles is that?
+
+$$\frac{5 \text{ km}}{1} \cdot \frac{1 \text{ mi}}{1.61 \text{ km}} = \frac{5}{1.61} \text{ mi} \approx 3.11 \text{ mi}$$
+
+### Example 2: A chain of conversion factors
+
+How many seconds are in one day?
+
+$$\frac{1 \text{ day}}{1} \cdot \frac{24 \text{ hr}}{1 \text{ day}} \cdot \frac{60 \text{ min}}{1 \text{ hr}} \cdot \frac{60 \text{ s}}{1 \text{ min}} = 1 \cdot 24 \cdot 60 \cdot 60 \text{ s} = 86{,}400 \text{ s}$$
+
+Each unit cancels the one before it until only seconds are left.
+
+### Example 3: How many ounces in a 2-liter bottle?
+
+Liters to gallons to quarts to pints to cups to ounces:
+
+$$\frac{2 \text{ L}}{1} \cdot \frac{1 \text{ gal}}{3.785 \text{ L}} \cdot \frac{4 \text{ qt}}{1 \text{ gal}} \cdot \frac{2 \text{ pt}}{1 \text{ qt}} \cdot \frac{2 \text{ cups}}{1 \text{ pt}} \cdot \frac{8 \text{ oz}}{1 \text{ cup}} \approx 67.64 \text{ oz}$$
+
+Type it as `2 / 3.785 * 4 * 2 * 2 * 8`: numbers on top are multiplied and
+numbers on the bottom are divided. The label on the bottle says 67.6 oz.
+
+### Example 4: Converting a rate
+
+A cyclist rides 22 feet per second. How fast is that in miles per hour?
+Convert the top (feet to miles) and the bottom (seconds to hours):
+
+$$\frac{22 \text{ ft}}{1 \text{ s}} \cdot \frac{1 \text{ mi}}{5280 \text{ ft}} \cdot \frac{60 \text{ s}}{1 \text{ min}} \cdot \frac{60 \text{ min}}{1 \text{ hr}} = \frac{22 \cdot 60 \cdot 60 \text{ mi}}{5280 \text{ hr}} = 15 \text{ mph}$$
+
+### Example 5: Drug dosages
+
+The medication label becomes the conversion factor.
+
+a. A nurse needs to give 0.75 mg of a drug. Each tablet is 0.5 mg.
+   $$\frac{0.75 \text{ mg}}{1} \cdot \frac{1 \text{ tablet}}{0.5 \text{ mg}} = 1.5 \text{ tablets}$$
+b. A nurse needs to give 120 mg of acetaminophen. The liquid has 80 mg per
+   5 mL.
+   $$\frac{120 \text{ mg}}{1} \cdot \frac{5 \text{ mL}}{80 \text{ mg}} = 7.5 \text{ mL}$$
+c. A patient weighs 178 pounds and the dose is 0.2 units per kilogram.
+   $$\frac{178 \text{ lb}}{1} \cdot \frac{1 \text{ kg}}{2.2 \text{ lb}} \cdot \frac{0.2 \text{ units}}{1 \text{ kg}} \approx 16.18 \text{ units}$$
+
+### Example 6: Money in another country
+
+Exchange rates change every day, so look up today's rate. Suppose
+1 U.S. dollar = 18.5 Mexican pesos. Is a 400-peso blanket a good deal?
+
+$$\frac{400 \text{ pesos}}{1} \cdot \frac{1 \text{ dollar}}{18.5 \text{ pesos}} \approx \$21.62$$
+
+::: watch
+- **Write the units every time.** The units tell you whether the setup is
+  right. If the unit you don't want doesn't cancel, flip that conversion
+  factor.
+- **Flipping a factor changes the answer completely.** 5 km $\cdot$ 1.61 =
+  8.05 is *not* the number of miles. A 5K is shorter than 5 miles, not longer.
+- **Numbers on top multiply, numbers on the bottom divide.** In
+  $\frac{22 \cdot 60 \cdot 60}{5280}$, the 5280 divides.
+- **For a rate, convert the top and the bottom separately.** Miles per hour
+  to feet per second needs a length factor *and* a time factor.
+- **Round only at the end.** Rounding in the middle of a chain adds error.
+- **Ask whether the answer makes sense.** Converting to a smaller unit
+  (feet to inches) gives a bigger number.
+:::
+
+::: calc
+Type the whole chain at once. Multiply by every number on top and divide by
+every number on the bottom: `22 * 60 * 60 / 5280`. You don't need to type the
+1's.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="3"}
+A student converts 6 feet to inches with
+$\frac{6 \text{ ft}}{1} \cdot \frac{1 \text{ ft}}{12 \text{ in}} = 0.5$.
+What went wrong?
+
+- Nothing. 6 feet is 0.5 inch. [6 feet is about the height of a person. Is that half an inch?]{.fb}
+- They should have added 12. [Conversions use multiplication and division.]{.fb}
+- The conversion factor is upside down. Feet should be on the bottom: $6 \cdot 12 = 72$ inches.
+
+::: explain
+With feet on the bottom of the conversion factor, feet cancel:
+$\frac{6 \text{ ft}}{1} \cdot \frac{12 \text{ in}}{1 \text{ ft}} = 72$ in.
+:::
+:::
+
+::: {.mc answer="1"}
+Using only the conversion factors in the table above, how many do you need
+to change miles per hour into feet per second?
+
+- Three: miles to feet, hours to minutes, minutes to seconds
+- One: miles to feet [That fixes the top, but the bottom is still in hours.]{.fb}
+- None. Just divide by 60. [That only changes hours to minutes. Miles and minutes are still left.]{.fb}
+
+::: explain
+Convert the top (mi to ft) and the bottom (hr to min to s), using the table:
+three conversion factors in all.
+:::
+:::
+
+## Try It {.core time="4 min"}
+
+A marathon is 26.2 miles. How many kilometers is that?
+
+a. Start with $\frac{26.2 \text{ mi}}{1}$. Which conversion factor makes the
+   miles cancel?
+   [ ]{.choice options="1 mi / 1.61 km;1.61 km / 1 mi" answer="1.61 km / 1 mi"}
+b. A marathon is [ ]{.num answer="42.18" tol="0.005" hint="26.2 · 1.61"} km. Round to the nearest hundredth.
+
+A car is going 65 miles per hour. How fast is that in feet per second?
+
+c. $\frac{65 \text{ mi}}{1 \text{ hr}} \cdot \frac{5280 \text{ ft}}{1 \text{ mi}} \cdot \frac{1 \text{ hr}}{60 \text{ min}} \cdot \frac{1 \text{ min}}{60 \text{ s}} =$
+   [ ]{.num answer="95.33" tol="0.005" hint="65 · 5280 ÷ 60 ÷ 60"} feet per second. Round to the nearest hundredth.
+
+::: gated
+::: {.bulb title="Full solution"}
+a. Miles are on top, so the factor needs miles on the bottom:
+   $\frac{1.61 \text{ km}}{1 \text{ mi}}$.
+b. $\frac{26.2 \text{ mi}}{1} \cdot \frac{1.61 \text{ km}}{1 \text{ mi}} = 42.182 \approx 42.18$ km
+c. $\frac{65 \cdot 5280 \text{ ft}}{60 \cdot 60 \text{ s}} = \frac{343{,}200}{3600} \approx 95.33$ feet per second.
+   That's almost the length of a basketball court every second.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Round to the nearest hundredth when needed.
+
+1. 5 ft $=$ [ ]{.num answer="60"} in
+2. 3.5 yd $=$ [ ]{.num answer="10.5"} ft
+3. 150 lb $=$ [ ]{.num answer="68.18" tol="0.005"} kg
+4. 2.5 gallons $=$ [ ]{.num answer="9.46" tol="0.005"} L
+5. 750 mL $=$ [ ]{.num answer="0.75"} L
+6. 3 weeks $=$ [ ]{.num answer="504" hint="weeks → days → hours"} hours
+7. The elevation of Ephraim is 5,542 feet. How many miles is that?
+   [ ]{.num answer="1.05" tol="0.005"} mi
+8. 45 miles per hour $=$ [ ]{.num answer="66"} feet per second
+9. The speed limit on English motorways is 113 km per hour. What is that in
+   miles per hour? [ ]{.num answer="70.19" tol="0.005"} mph
+10. You drink 2 cups of milk a day. How many gallons is that in a year?
+    [ ]{.num answer="45.63" tol="0.006" hint="cups/day → cups/year (365 days), then cups → pints → quarts → gallons."} gallons
+11. A patient needs 250 mg of a drug. Each tablet is 125 mg. How many
+    tablets? [ ]{.num answer="2"}
+12. A nurse gives 200 mg of a liquid that has 100 mg per 5 mL. How many mL?
+    [ ]{.num answer="10"} mL
+13. A 165-pound patient needs 1.5 mg per kilogram. How many mg?
+    [ ]{.num answer="112.5" hint="Convert pounds to kilograms first."} mg
+
+## Key Points
+
+::: keypoints
+- Start with the amount over 1. Multiply by conversion factors written as
+  fractions.
+- Set up each factor so the unit you don't want cancels (one on top, one on
+  the bottom).
+- Multiply the tops, divide by the bottoms, and round at the end.
+- For rates, convert the top and the bottom.
+- Write units on every step, and check that the answer makes sense.
+:::
