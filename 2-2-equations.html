@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.2 - Solving Equations – Math 0850 - Math Literacy</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./2-3-inequalities.html" rel="next">
+<link href="./2-1-expressions.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating chapter-page mastery quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unit-2.html">Unit 2 - Equations and Linear Models</a></li><li class="breadcrumb-item"><a href="./2-2-equations.html"><span class="chapter-title">2.2 - Solving Equations</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Math 0850 - Math Literacy</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unit 1 - Number Sense and Measurement</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: Unit 1 - Number Sense and Measurement">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1-integers.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.1 - Integers: The Four Operations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2-fractions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.2 - Fractions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3-decimals-percents.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.3 - Decimals and Percents</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4-exponents-sci-notation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.4 - Exponents and Scientific Notation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-5-order-of-operations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.5 - Order of Operations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-6-perimeter-area-volume.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.6 - Perimeter, Area, and Volume</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-7-unit-rates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.7 - Unit Rates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-8-unit-conversions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.8 - Unit Conversions (Dimensional Analysis)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 1 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Unit 2 - Equations and Linear Models</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Unit 2 - Equations and Linear Models">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1-expressions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.1 - Algebraic Expressions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2-equations.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">2.2 - Solving Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3-inequalities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.3 - Inequalities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-4-graphing-lines.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.4 - Graphing Points and Lines</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-5-slope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.5 - Slope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-6-slope-intercept.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.6 - Slope-Intercept Form</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-7-linear-applications.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.7 - Linear Models and Break-Even</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-8-pythagorean-distance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.8 - The Pythagorean Theorem and Distance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 2 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Unit 3 - Statistics (featuring Penguins)</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: Unit 3 - Statistics (featuring Penguins)">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1-intro-stats.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.1 - Introduction to Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2-probability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.2 - Probability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3-bar-pie.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.3 - Bar Charts and Pie Charts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4-histograms-scatterplots.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.4 - Histograms and Scatterplots</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-5-center.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.5 - Measures of Center</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-6-spread-normal.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.6 - Standard Deviation and the Normal Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-7-regression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.7 - Correlation and Regression</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 3 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Unit 4 - Functions</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: Unit 4 - Functions">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1-functions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.1 - Functions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2-quadratic-graphs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.2 - Graphing Quadratic Functions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3-factoring-qf.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.3 - Factoring and the Quadratic Formula</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-4-quadratic-applications.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.4 - Quadratic Applications</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-5-exponential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.5 - Exponential Growth and Decay</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-6-logarithms.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.6 - Logarithms</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 4 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Reference</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./formulas.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formulas and Conversion Factors</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data-penguins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Palmer Penguins</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data-explorer.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data Explorer</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading">Reading</a>
+  <ul class="collapse">
+  <li><a href="#vocabulary" id="toc-vocabulary" class="nav-link" data-scroll-target="#vocabulary">Vocabulary</a></li>
+  <li><a href="#the-big-idea-keep-it-balanced" id="toc-the-big-idea-keep-it-balanced" class="nav-link" data-scroll-target="#the-big-idea-keep-it-balanced">The big idea: keep it balanced</a></li>
+  <li><a href="#the-steps" id="toc-the-steps" class="nav-link" data-scroll-target="#the-steps">The steps</a></li>
+  </ul></li>
+  <li><a href="#worked-examples" id="toc-worked-examples" class="nav-link" data-scroll-target="#worked-examples">Worked Examples</a>
+  <ul class="collapse">
+  <li><a href="#example-1-two-steps" id="toc-example-1-two-steps" class="nav-link" data-scroll-target="#example-1-two-steps">Example 1: Two steps</a></li>
+  <li><a href="#example-2-variables-on-both-sides" id="toc-example-2-variables-on-both-sides" class="nav-link" data-scroll-target="#example-2-variables-on-both-sides">Example 2: Variables on both sides</a></li>
+  <li><a href="#example-3-distributing-first" id="toc-example-3-distributing-first" class="nav-link" data-scroll-target="#example-3-distributing-first">Example 3: Distributing first</a></li>
+  <li><a href="#example-4-a-negative-coefficient" id="toc-example-4-a-negative-coefficient" class="nav-link" data-scroll-target="#example-4-a-negative-coefficient">Example 4: A negative coefficient</a></li>
+  <li><a href="#example-5-fractions" id="toc-example-5-fractions" class="nav-link" data-scroll-target="#example-5-fractions">Example 5: Fractions</a></li>
+  <li><a href="#example-6-a-real-world-equation" id="toc-example-6-a-real-world-equation" class="nav-link" data-scroll-target="#example-6-a-real-world-equation">Example 6: A real-world equation</a></li>
+  </ul></li>
+  <li><a href="#self-check" id="toc-self-check" class="nav-link" data-scroll-target="#self-check">Self-Check</a></li>
+  <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it">Try It</a></li>
+  <li><a href="#extra-practice" id="toc-extra-practice" class="nav-link" data-scroll-target="#extra-practice">Extra Practice</a></li>
+  <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key Points</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unit-2.html">Unit 2 - Equations and Linear Models</a></li><li class="breadcrumb-item"><a href="./2-2-equations.html"><span class="chapter-title">2.2 - Solving Equations</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">2.2 - Solving Equations</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>How many hours did the mechanic work? How many months until you’ve paid off the phone? How many cookies does a business need to sell? Each question turns into an equation, and solving it gives the answer. <strong>Solving equations is a mastery topic</strong>, and you’ll use it in almost every chapter from here on.</p>
+<section id="reading" class="level2 core" data-time="5 min">
+<h2 class="core anchored" data-time="5 min" data-anchor-id="reading">Reading</h2>
+<section id="vocabulary" class="level3">
+<h3 class="anchored" data-anchor-id="vocabulary">Vocabulary</h3>
+<ul>
+<li>An <strong>equation</strong> says two expressions are equal, using an <span class="math inline">\(=\)</span> sign: <span class="math inline">\(3x - 7 = 14\)</span>.</li>
+<li>A <strong>solution</strong> is a value of the variable that makes the equation true. <span class="math inline">\(x = 7\)</span> is a solution of <span class="math inline">\(3x - 7 = 14\)</span> because <span class="math inline">\(3(7) - 7 = 14\)</span>.</li>
+<li><strong>Solving</strong> an equation means finding its solution.</li>
+</ul>
+</section>
+<section id="the-big-idea-keep-it-balanced" class="level3">
+<h3 class="anchored" data-anchor-id="the-big-idea-keep-it-balanced">The big idea: keep it balanced</h3>
+<p>An equation is like a balanced scale. Whatever you do to one side, you must do to the other side. To get the variable alone, <strong>undo</strong> what’s being done to it with the opposite operation:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>If the variable is…</th>
+<th>undo it by…</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>added to</td>
+<td>subtracting</td>
+<td><span class="math inline">\(x + 12 = 75 \;\to\; x = 75 - 12 = 63\)</span></td>
+</tr>
+<tr class="even">
+<td>subtracted from</td>
+<td>adding</td>
+<td><span class="math inline">\(x - 4 = 9 \;\to\; x = 9 + 4 = 13\)</span></td>
+</tr>
+<tr class="odd">
+<td>multiplied by</td>
+<td>dividing</td>
+<td><span class="math inline">\(4x = 20 \;\to\; x = \frac{20}{4} = 5\)</span></td>
+</tr>
+<tr class="even">
+<td>divided by</td>
+<td>multiplying</td>
+<td><span class="math inline">\(\frac{x}{3} = 7 \;\to\; x = 7 \cdot 3 = 21\)</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-steps" class="level3">
+<h3 class="anchored" data-anchor-id="the-steps">The steps</h3>
+<ol type="1">
+<li><strong>Simplify each side.</strong> Distribute and combine like terms.</li>
+<li><strong>Get the variable terms on one side</strong> by adding or subtracting.</li>
+<li><strong>Get the constants on the other side</strong> by adding or subtracting.</li>
+<li><strong>Divide</strong> both sides by the coefficient of the variable.</li>
+<li><strong>Check</strong> by putting your answer back into the original equation.</li>
+</ol>
+<div class="m-cyu">
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Check Your Understanding
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<div class="mc" data-answer="1">
+<p>Is <span class="math inline">\(x = 3\)</span> a solution of <span class="math inline">\(2x + 5 = 11\)</span>?</p>
+<ul>
+<li>Yes, because <span class="math inline">\(2(3) + 5 = 11\)</span>.</li>
+<li>No, because <span class="math inline">\(2 + 3 + 5 = 10\)</span>. <span class="fb"><span class="math inline">\(2x\)</span> means <span class="math inline">\(2 \cdot x\)</span>, not <span class="math inline">\(2 + x\)</span>.</span></li>
+<li>You can’t tell without solving. <span class="fb">You can always check a value by substituting it.</span></li>
+</ul>
+<div class="explain">
+<p>Substitute: <span class="math inline">\(2(3) + 5 = 6 + 5 = 11\)</span>. The two sides match, so <span class="math inline">\(x = 3\)</span> is a solution.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="worked-examples" class="level2 core" data-time="7 min">
+<h2 class="core anchored" data-time="7 min" data-anchor-id="worked-examples">Worked Examples</h2>
+<section id="example-1-two-steps" class="level3">
+<h3 class="anchored" data-anchor-id="example-1-two-steps">Example 1: Two steps</h3>
+<p><span class="math display">\[
+\begin{aligned}
+3x - 7 &amp;= 14 \\
+3x &amp;= 21 &amp;&amp; \text{add 7 to both sides} \\
+x &amp;= 7 &amp;&amp; \text{divide both sides by 3}
+\end{aligned}
+\]</span></p>
+<p>Check: <span class="math inline">\(3(7) - 7 = 21 - 7 = 14\)</span> ✓</p>
+</section>
+<section id="example-2-variables-on-both-sides" class="level3">
+<h3 class="anchored" data-anchor-id="example-2-variables-on-both-sides">Example 2: Variables on both sides</h3>
+<p><span class="math display">\[
+\begin{aligned}
+5x + 4 &amp;= 2x - 11 \\
+3x + 4 &amp;= -11 &amp;&amp; \text{subtract } 2x \text{ from both sides} \\
+3x &amp;= -15 &amp;&amp; \text{subtract 4 from both sides} \\
+x &amp;= -5 &amp;&amp; \text{divide both sides by 3}
+\end{aligned}
+\]</span></p>
+<p>Check: <span class="math inline">\(5(-5) + 4 = -21\)</span> and <span class="math inline">\(2(-5) - 11 = -21\)</span> ✓</p>
+</section>
+<section id="example-3-distributing-first" class="level3">
+<h3 class="anchored" data-anchor-id="example-3-distributing-first">Example 3: Distributing first</h3>
+<p><span class="math display">\[
+\begin{aligned}
+2(x - 3) + 4 &amp;= 12 \\
+2x - 6 + 4 &amp;= 12 &amp;&amp; \text{distribute} \\
+2x - 2 &amp;= 12 &amp;&amp; \text{combine like terms} \\
+2x &amp;= 14 &amp;&amp; \text{add 2} \\
+x &amp;= 7 &amp;&amp; \text{divide by 2}
+\end{aligned}
+\]</span></p>
+</section>
+<section id="example-4-a-negative-coefficient" class="level3">
+<h3 class="anchored" data-anchor-id="example-4-a-negative-coefficient">Example 4: A negative coefficient</h3>
+<p><span class="math display">\[
+\begin{aligned}
+10 - x &amp;= 4 \\
+-x &amp;= -6 &amp;&amp; \text{subtract 10} \\
+x &amp;= 6 &amp;&amp; \text{divide by } -1
+\end{aligned}
+\]</span></p>
+<p><span class="math inline">\(-x\)</span> means <span class="math inline">\(-1 \cdot x\)</span>, so the last step divides both sides by <span class="math inline">\(-1\)</span>.</p>
+</section>
+<section id="example-5-fractions" class="level3">
+<h3 class="anchored" data-anchor-id="example-5-fractions">Example 5: Fractions</h3>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{x}{4} + 2 &amp;= 5 \\
+\frac{x}{4} &amp;= 3 &amp;&amp; \text{subtract 2} \\
+x &amp;= 12 &amp;&amp; \text{multiply both sides by 4}
+\end{aligned}
+\]</span></p>
+<p>Check: <span class="math inline">\(\frac{12}{4} + 2 = 3 + 2 = 5\)</span> ✓</p>
+<p>When the variable is multiplied by a fraction, multiply both sides by its <strong>reciprocal</strong> (the flipped fraction):</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{2}{3}x &amp;= 10 \\
+\frac{3}{2} \cdot \frac{2}{3}x &amp;= \frac{3}{2} \cdot 10 &amp;&amp; \text{multiply both sides by } \tfrac{3}{2} \\
+x &amp;= 15
+\end{aligned}
+\]</span></p>
+<p>Check: <span class="math inline">\(\frac{2}{3}(15) = 10\)</span> ✓</p>
+</section>
+<section id="example-6-a-real-world-equation" class="level3">
+<h3 class="anchored" data-anchor-id="example-6-a-real-world-equation">Example 6: A real-world equation</h3>
+<p>A gym charges a $30 sign-up fee plus $19.99 per month. So far you’ve paid $249.89. How many months have you been a member?</p>
+<p>Let <span class="math inline">\(x\)</span> be the number of months. The total paid is the fee plus the monthly cost:</p>
+<p><span class="math display">\[
+\begin{aligned}
+30 + 19.99x &amp;= 249.89 \\
+19.99x &amp;= 219.89 &amp;&amp; \text{subtract 30} \\
+x &amp;= 11 &amp;&amp; \text{divide by 19.99}
+\end{aligned}
+\]</span></p>
+<p>You’ve been a member for <strong>11 months</strong>.</p>
+<div class="m-watch">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Common Mistakes
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Do the same thing to both sides.</strong> Subtracting 7 from only one side breaks the balance.</li>
+<li><strong>Undo with the opposite operation.</strong> In <span class="math inline">\(x + 5 = 12\)</span>, subtract 5. Adding 5 gives <span class="math inline">\(x = 17\)</span>, which is wrong.</li>
+<li><strong>Distribute to every term.</strong> <span class="math inline">\(2(x - 3)\)</span> is <span class="math inline">\(2x - 6\)</span>, not <span class="math inline">\(2x - 3\)</span>.</li>
+<li><strong>Watch the sign of the term you move.</strong> In <span class="math inline">\(5x + 4 = 2x - 11\)</span>, you subtract <span class="math inline">\(2x\)</span> from both sides. The left side becomes <span class="math inline">\(3x + 4\)</span>, not <span class="math inline">\(7x + 4\)</span>.</li>
+<li><strong><span class="math inline">\(-x = 6\)</span> means <span class="math inline">\(x = -6\)</span>.</strong> Don’t stop with a negative sign in front of the variable.</li>
+<li><strong>Check your answer.</strong> It takes 30 seconds and catches most mistakes.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="m-calc">
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Caution</span>Calculator Tips
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Use your calculator for the arithmetic, like <span class="math inline">\(219.89 \div 19.99\)</span>, but do the algebra steps by hand. To check, type the original equation’s left side with your answer in parentheses, like <code>5*(-5) + 4</code>, and then the right side.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="self-check" class="level2 core" data-time="3 min">
+<h2 class="core anchored" data-time="3 min" data-anchor-id="self-check">Self-Check</h2>
+<div class="mc" data-answer="2">
+<p>Solve <span class="math inline">\(4x + 9 = 1\)</span>.</p>
+<ul>
+<li><span class="math inline">\(x = 2.5\)</span> <span class="fb">You added 9 instead of subtracting it.</span></li>
+<li><span class="math inline">\(x = -2\)</span></li>
+<li><span class="math inline">\(x = 2\)</span> <span class="fb"><span class="math inline">\(1 - 9 = -8\)</span>, so the answer is negative.</span></li>
+</ul>
+<div class="explain">
+<p>Subtract 9: <span class="math inline">\(4x = -8\)</span>. Divide by 4: <span class="math inline">\(x = -2\)</span>.</p>
+</div>
+</div>
+<div class="mc" data-answer="3">
+<p>A student solves <span class="math inline">\(6x - 4 = 2x + 20\)</span> and starts with <span class="math inline">\(8x - 4 = 20\)</span>. What went wrong?</p>
+<ul>
+<li>Nothing. That’s the right first step. <span class="fb">Check the sign of the <span class="math inline">\(2x\)</span> term.</span></li>
+<li>They should have added 4 first. <span class="fb">Adding 4 first is fine, but that’s not the mistake here.</span></li>
+<li>They added <span class="math inline">\(2x\)</span> to the left side. To move <span class="math inline">\(2x\)</span>, subtract it: <span class="math inline">\(4x - 4 = 20\)</span>.</li>
+</ul>
+<div class="explain">
+<p>Subtract <span class="math inline">\(2x\)</span> from both sides: <span class="math inline">\(4x - 4 = 20\)</span>. Then <span class="math inline">\(4x = 24\)</span>, so <span class="math inline">\(x = 6\)</span>.</p>
+</div>
+</div>
+<div class="mc" data-answer="1">
+<p>Solve <span class="math inline">\(3(x + 5) = 2x + 11\)</span>.</p>
+<ul>
+<li><span class="math inline">\(x = -4\)</span></li>
+<li><span class="math inline">\(x = 26\)</span> <span class="fb">Distribute first: <span class="math inline">\(3x + 15\)</span>. Then subtract 15, don’t add it.</span></li>
+<li><span class="math inline">\(x = 4\)</span> <span class="fb">Check the sign: <span class="math inline">\(11 - 15 = -4\)</span>.</span></li>
+</ul>
+<div class="explain">
+<p><span class="math inline">\(3x + 15 = 2x + 11\)</span>, so <span class="math inline">\(x + 15 = 11\)</span>, so <span class="math inline">\(x = -4\)</span>.</p>
+</div>
+</div>
+</section>
+<section id="try-it" class="level2 core" data-time="5 min">
+<h2 class="core anchored" data-time="5 min" data-anchor-id="try-it">Try It</h2>
+<p>Solve <span class="math inline">\(4(x + 2) - 3 = 2x + 15\)</span>.</p>
+<ol type="a">
+<li>Distribute and combine like terms on the left side: <span class="math inline">\(4x + \square = 2x + 15\)</span>, where the box is <span class="num" data-answer="5" data-hint="4(x + 2) = 4x + 8. Then 8 - 3."></span></li>
+<li>Subtract <span class="math inline">\(2x\)</span> from both sides: <span class="math inline">\(\square\, x + 5 = 15\)</span>, where the box is <span class="num" data-answer="2"></span></li>
+<li>Finish solving: <span class="math inline">\(x =\)</span> <span class="num" data-answer="5"></span></li>
+<li>Check: what does each side equal when you substitute your answer? <span class="num" data-answer="25"></span></li>
+</ol>
+<div class="gated">
+<div class="m-bulb">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Full solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math display">\[
+\begin{aligned}
+4(x + 2) - 3 &amp;= 2x + 15 \\
+4x + 8 - 3 &amp;= 2x + 15 \\
+4x + 5 &amp;= 2x + 15 \\
+2x + 5 &amp;= 15 \\
+2x &amp;= 10 \\
+x &amp;= 5
+\end{aligned}
+\]</span></p>
+<p>Check: left side <span class="math inline">\(4(5 + 2) - 3 = 28 - 3 = 25\)</span>. Right side <span class="math inline">\(2(5) + 15 = 25\)</span>. ✓</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="extra-practice" class="level2 extra" data-time="10 min">
+<h2 class="extra anchored" data-time="10 min" data-anchor-id="extra-practice">Extra Practice</h2>
+<ol type="1">
+<li><span class="math inline">\(x - 9 = -4\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="5"></span></li>
+<li><span class="math inline">\(-6x = 42\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="-7"></span></li>
+<li><span class="math inline">\(2x + 9 = 1\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="-4"></span></li>
+<li><span class="math inline">\(7 - 3x = 22\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="-5" data-hint="Subtract 7 first: -3x = 15."></span></li>
+<li><span class="math inline">\(6x - 4 = 2x + 20\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="6"></span></li>
+<li><span class="math inline">\(5 - (x - 2) = 10\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="-3" data-hint="5 - x + 2 = 10, so 7 - x = 10."></span></li>
+<li><span class="math inline">\(\frac{x}{5} - 3 = 1\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="20"></span></li>
+<li><span class="math inline">\(\frac{3}{4}x = 12\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="16"></span></li>
+<li><span class="math inline">\(0.25x + 12 = 20\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="32"></span></li>
+<li><span class="math inline">\(2x + 3(x - 4) = 18\)</span>: <span class="math inline">\(\;x =\)</span> <span class="num" data-answer="6"></span></li>
+<li>A ride costs $2.50 plus $1.75 per mile. Your ride cost $23.50. How many miles was it? <span class="num" data-answer="12"></span> miles</li>
+<li>A plumber charges a $65 house-call fee plus $50 per hour. The bill was $290. How many hours did the plumber work? <span class="num" data-answer="4.5"></span> hours</li>
+</ol>
+</section>
+<section id="key-points" class="level2">
+<h2 class="anchored" data-anchor-id="key-points">Key Points</h2>
+<div class="m-keypoints">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Remember
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Whatever you do to one side of an equation, do to the other side.</li>
+<li>Undo operations with their opposites: add/subtract, multiply/divide.</li>
+<li>Steps: simplify each side, gather the variable terms, gather the constants, divide by the coefficient.</li>
+<li>Always check your answer in the original equation.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+</section>
+
+</main> <!-- /main -->
+<script src="assets/book.js"></script>
+
+<script src="assets/graph.js"></script>
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./2-1-expressions.html" class="pagination-link" aria-label="2.1 - Algebraic Expressions">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">2.1 - Algebraic Expressions</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./2-3-inequalities.html" class="pagination-link" aria-label="2.3 - Inequalities">
+        <span class="nav-page-text"><span class="chapter-title">2.3 - Inequalities</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

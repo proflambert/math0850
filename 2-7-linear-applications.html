@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.7 - Linear Models and Break-Even – Math 0850 - Math Literacy</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./2-8-pythagorean-distance.html" rel="next">
+<link href="./2-6-slope-intercept.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating chapter-page mastery quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unit-2.html">Unit 2 - Equations and Linear Models</a></li><li class="breadcrumb-item"><a href="./2-7-linear-applications.html"><span class="chapter-title">2.7 - Linear Models and Break-Even</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Math 0850 - Math Literacy</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Unit 1 - Number Sense and Measurement</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: Unit 1 - Number Sense and Measurement">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1-integers.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.1 - Integers: The Four Operations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2-fractions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.2 - Fractions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3-decimals-percents.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.3 - Decimals and Percents</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4-exponents-sci-notation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.4 - Exponents and Scientific Notation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-5-order-of-operations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.5 - Order of Operations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-6-perimeter-area-volume.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.6 - Perimeter, Area, and Volume</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-7-unit-rates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.7 - Unit Rates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-8-unit-conversions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.8 - Unit Conversions (Dimensional Analysis)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 1 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Unit 2 - Equations and Linear Models</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Unit 2 - Equations and Linear Models">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1-expressions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.1 - Algebraic Expressions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.2 - Solving Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3-inequalities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.3 - Inequalities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-4-graphing-lines.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.4 - Graphing Points and Lines</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-5-slope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.5 - Slope</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-6-slope-intercept.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.6 - Slope-Intercept Form</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-7-linear-applications.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">2.7 - Linear Models and Break-Even</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-8-pythagorean-distance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.8 - The Pythagorean Theorem and Distance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 2 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Unit 3 - Statistics (featuring Penguins)</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: Unit 3 - Statistics (featuring Penguins)">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1-intro-stats.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.1 - Introduction to Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2-probability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.2 - Probability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3-bar-pie.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.3 - Bar Charts and Pie Charts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4-histograms-scatterplots.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.4 - Histograms and Scatterplots</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-5-center.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.5 - Measures of Center</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-6-spread-normal.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.6 - Standard Deviation and the Normal Distribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-7-regression.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.7 - Correlation and Regression</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 3 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./unit-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Unit 4 - Functions</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: Unit 4 - Functions">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1-functions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.1 - Functions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2-quadratic-graphs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.2 - Graphing Quadratic Functions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3-factoring-qf.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.3 - Factoring and the Quadratic Formula</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-4-quadratic-applications.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.4 - Quadratic Applications</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-5-exponential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.5 - Exponential Growth and Decay</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-6-logarithms.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.6 - Logarithms</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-review.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Unit 4 Review</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Reference</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./formulas.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formulas and Conversion Factors</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data-penguins.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Palmer Penguins</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./data-explorer.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data Explorer</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#reading" id="toc-reading" class="nav-link active" data-scroll-target="#reading">Reading</a>
+  <ul class="collapse">
+  <li><a href="#variables-in-a-real-situation" id="toc-variables-in-a-real-situation" class="nav-link" data-scroll-target="#variables-in-a-real-situation">Variables in a real situation</a></li>
+  <li><a href="#a-linear-model" id="toc-a-linear-model" class="nav-link" data-scroll-target="#a-linear-model">A linear model</a></li>
+  <li><a href="#the-profit-equation" id="toc-the-profit-equation" class="nav-link" data-scroll-target="#the-profit-equation">The profit equation</a></li>
+  <li><a href="#break-even" id="toc-break-even" class="nav-link" data-scroll-target="#break-even">Break-even</a></li>
+  <li><a href="#explore-it" id="toc-explore-it" class="nav-link" data-scroll-target="#explore-it">Explore it</a></li>
+  </ul></li>
+  <li><a href="#worked-examples" id="toc-worked-examples" class="nav-link" data-scroll-target="#worked-examples">Worked Examples</a>
+  <ul class="collapse">
+  <li><a href="#example-1-a-car-repair-bill" id="toc-example-1-a-car-repair-bill" class="nav-link" data-scroll-target="#example-1-a-car-repair-bill">Example 1: A car repair bill</a></li>
+  <li><a href="#example-2-mistys-necklaces" id="toc-example-2-mistys-necklaces" class="nav-link" data-scroll-target="#example-2-mistys-necklaces">Example 2: Misty’s necklaces</a></li>
+  <li><a href="#example-3-mistys-break-even-point" id="toc-example-3-mistys-break-even-point" class="nav-link" data-scroll-target="#example-3-mistys-break-even-point">Example 3: Misty’s break-even point</a></li>
+  </ul></li>
+  <li><a href="#self-check" id="toc-self-check" class="nav-link" data-scroll-target="#self-check">Self-Check</a></li>
+  <li><a href="#try-it" id="toc-try-it" class="nav-link" data-scroll-target="#try-it">Try It</a></li>
+  <li><a href="#extra-practice" id="toc-extra-practice" class="nav-link" data-scroll-target="#extra-practice">Extra Practice</a></li>
+  <li><a href="#key-points" id="toc-key-points" class="nav-link" data-scroll-target="#key-points">Key Points</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./unit-2.html">Unit 2 - Equations and Linear Models</a></li><li class="breadcrumb-item"><a href="./2-7-linear-applications.html"><span class="chapter-title">2.7 - Linear Models and Break-Even</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">2.7 - Linear Models and Break-Even</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Every small business comes down to three numbers: what it costs to get started, what each item costs to make, and what each item sells for. Put them into <span class="math inline">\(y = mx + b\)</span> and you can predict profit and find the <strong>break-even point</strong>, the moment the business stops losing money. This is the heart of the business project. <strong>Linear models and break-even are a mastery topic.</strong></p>
+<section id="reading" class="level2 core" data-time="6 min">
+<h2 class="core anchored" data-time="6 min" data-anchor-id="reading">Reading</h2>
+<section id="variables-in-a-real-situation" class="level3">
+<h3 class="anchored" data-anchor-id="variables-in-a-real-situation">Variables in a real situation</h3>
+<ul>
+<li>The <strong>independent variable</strong> (<span class="math inline">\(x\)</span>) is the input, the thing you choose or control: hours worked, items sold, months.</li>
+<li>The <strong>dependent variable</strong> (<span class="math inline">\(y\)</span>) is the output. It <strong>depends</strong> on <span class="math inline">\(x\)</span>: total pay, profit, total cost.</li>
+</ul>
+<p>Ask: “Which one depends on the other?” Pay depends on hours worked, so hours is independent and pay is dependent.</p>
+</section>
+<section id="a-linear-model" class="level3">
+<h3 class="anchored" data-anchor-id="a-linear-model">A linear model</h3>
+<p>When something starts at a fixed amount and then changes at a constant rate, it’s a <strong>linear model</strong>:</p>
+<p><span class="math display">\[
+y = mx + b
+\]</span></p>
+<ul>
+<li><span class="math inline">\(m\)</span> is the <strong>rate of change</strong>: how much <span class="math inline">\(y\)</span> changes for each 1 unit of <span class="math inline">\(x\)</span>. It’s a unit rate.</li>
+<li><span class="math inline">\(b\)</span> is the <strong>starting value</strong>: <span class="math inline">\(y\)</span> when <span class="math inline">\(x = 0\)</span>.</li>
+</ul>
+</section>
+<section id="the-profit-equation" class="level3">
+<h3 class="anchored" data-anchor-id="the-profit-equation">The profit equation</h3>
+<p>For a business, <span class="math inline">\(x\)</span> is the <strong>number of items sold</strong> and <span class="math inline">\(y\)</span> is the <strong>profit</strong>. You need three numbers:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Number</th>
+<th>What it is</th>
+<th>Example (a lemonade stand)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cost per item</strong></td>
+<td>What it costs to make one item</td>
+<td>$0.50 per cup</td>
+</tr>
+<tr class="even">
+<td><strong>Sales price</strong></td>
+<td>What you charge for one item</td>
+<td>$2.00 per cup</td>
+</tr>
+<tr class="odd">
+<td><strong>Startup costs</strong></td>
+<td>One-time costs to get going: equipment, a cart, a permit</td>
+<td>$40</td>
+</tr>
+</tbody>
+</table>
+<p>Then build <span class="math inline">\(y = mx + b\)</span>:</p>
+<ul>
+<li><span class="math inline">\(m\)</span> = <strong>net profit per item</strong> = sales price <span class="math inline">\(-\)</span> cost per item. For the lemonade stand, <span class="math inline">\(m = \$2.00 - \$0.50 = \frac{\$1.50}{1 \text{ cup}}\)</span>.</li>
+<li><span class="math inline">\(b\)</span> = <strong>startup costs, as a negative number</strong>. Before you sell anything, you’re in the hole. For the lemonade stand, <span class="math inline">\(b = -40\)</span>.</li>
+</ul>
+<p><span class="math display">\[
+y = 1.50x - 40
+\]</span></p>
+</section>
+<section id="break-even" class="level3">
+<h3 class="anchored" data-anchor-id="break-even">Break-even</h3>
+<p>The <strong>break-even point</strong> is where profit is 0: the business has earned back its startup costs. On the graph, it’s the <strong>x-intercept</strong> of the profit line. Set <span class="math inline">\(y = 0\)</span> and solve for <span class="math inline">\(x\)</span>.</p>
+<blockquote class="blockquote">
+<p>You can’t sell part of an item, so <strong>always round the break-even number up</strong>. Rounding down leaves you just short of breaking even.</p>
+</blockquote>
+<p>For the lemonade stand: <span class="math inline">\(0 = 1.50x - 40\)</span>, so <span class="math inline">\(40 = 1.50x\)</span> and <span class="math inline">\(x \approx 26.67\)</span>. Round up: sell <strong>27 cups</strong> to break even.</p>
+<div class="m-cyu">
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Check Your Understanding
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<div class="mc" data-answer="2">
+<p>A taco cart has startup costs of $900. Each taco costs $1.25 to make and sells for $3.00. What is the profit equation?</p>
+<ul>
+<li><span class="math inline">\(y = 3.00x - 900\)</span> <span class="fb">The slope is the net profit per taco: price minus cost.</span></li>
+<li><span class="math inline">\(y = 1.75x - 900\)</span></li>
+<li><span class="math inline">\(y = 4.25x - 900\)</span> <span class="fb">Subtract the cost from the price; don’t add it.</span></li>
+<li><span class="math inline">\(y = 1.75x + 900\)</span> <span class="fb">Startup costs are money spent, so <span class="math inline">\(b\)</span> is negative.</span></li>
+</ul>
+<div class="explain">
+<p>Net profit per taco: <span class="math inline">\(\$3.00 - \$1.25 = \$1.75\)</span>, so <span class="math inline">\(m = 1.75\)</span>. Startup costs as a negative: <span class="math inline">\(b = -900\)</span>. So <span class="math inline">\(y = 1.75x - 900\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="explore-it" class="level3">
+<h3 class="anchored" data-anchor-id="explore-it">Explore it</h3>
+<p>Move the sliders. What happens to the break-even point when the startup cost goes up? When the sales price goes up? What if the price is less than the cost?</p>
+<div class="profit-explorer" data-startup="2000" data-cost="1.50" data-price="5.00" data-item="necklaces">
+
+</div>
+</section>
+</section>
+<section id="worked-examples" class="level2 core" data-time="8 min">
+<h2 class="core anchored" data-time="8 min" data-anchor-id="worked-examples">Worked Examples</h2>
+<section id="example-1-a-car-repair-bill" class="level3">
+<h3 class="anchored" data-anchor-id="example-1-a-car-repair-bill">Example 1: A car repair bill</h3>
+<p>Linear models aren’t just for profit. A repair shop charges $356.88 for parts plus $55 per hour of labor.</p>
+<ul>
+<li><strong>Variables:</strong> <span class="math inline">\(x\)</span> = hours of labor (independent), <span class="math inline">\(y\)</span> = total bill (dependent).</li>
+<li><strong>Model:</strong> <span class="math inline">\(y = 55x + 356.88\)</span>. The slope, <span class="math inline">\(\frac{\$55}{1 \text{ hour}}\)</span>, is the labor rate. The y-intercept, <span class="math inline">\((0, 356.88)\)</span>, is the cost of parts before any labor.</li>
+<li><strong>Predict:</strong> a 6-hour repair costs <span class="math inline">\(y = 55(6) + 356.88 = \$686.88\)</span>.</li>
+<li><strong>Work backward:</strong> the bill is $851.88. How many hours?</li>
+</ul>
+<p><span class="math display">\[
+\begin{aligned}
+851.88 &amp;= 55x + 356.88 \\
+495 &amp;= 55x &amp;&amp; \text{subtract 356.88} \\
+9 &amp;= x &amp;&amp; \text{divide by 55}
+\end{aligned}
+\]</span></p>
+<p>It took <strong>9 hours</strong>.</p>
+</section>
+<section id="example-2-mistys-necklaces" class="level3">
+<h3 class="anchored" data-anchor-id="example-2-mistys-necklaces">Example 2: Misty’s necklaces</h3>
+<p>Misty makes necklaces. She spends $2,000 on tools and a display booth. Each necklace costs $1.50 in materials, and she sells them for $5.00 each.</p>
+<ul>
+<li><strong>Net profit per necklace:</strong> <span class="math inline">\(m = \$5.00 - \$1.50 = \frac{\$3.50}{1
+\text{ necklace}}\)</span>.</li>
+<li><strong>Startup costs as a negative:</strong> <span class="math inline">\(b = -2000\)</span>.</li>
+</ul>
+<p><span class="math display">\[
+y = 3.50x - 2000
+\]</span></p>
+<ul>
+<li><strong>y-intercept</strong> <span class="math inline">\((0, -2000)\)</span>: before she sells any, she’s down $2,000.</li>
+<li><strong>Profit on 1,000 necklaces:</strong> <span class="math inline">\(y = 3.50(1000) - 2000 = \$1{,}500\)</span>.</li>
+<li><strong>Profit on 300 necklaces:</strong> <span class="math inline">\(y = 3.50(300) - 2000 = -\$950\)</span>. A negative profit is a loss: she’s still $950 short.</li>
+</ul>
+</section>
+<section id="example-3-mistys-break-even-point" class="level3">
+<h3 class="anchored" data-anchor-id="example-3-mistys-break-even-point">Example 3: Misty’s break-even point</h3>
+<p><span class="math display">\[
+\begin{aligned}
+0 &amp;= 3.50x - 2000 &amp;&amp; \text{set } y = 0 \\
+2000 &amp;= 3.50x &amp;&amp; \text{add 2000} \\
+571.43 &amp;\approx x &amp;&amp; \text{divide by 3.50}
+\end{aligned}
+\]</span></p>
+<p>Round <strong>up</strong>: Misty must sell <strong>572 necklaces</strong> to break even. Check: at 571, <span class="math inline">\(y = 3.50(571) - 2000 = -\$1.50\)</span>, still a loss. At 572, <span class="math inline">\(y = \$2.00\)</span>.</p>
+<p>That’s the break-even point in the explorer above, which starts on Misty’s numbers.</p>
+<div class="m-calc">
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Caution</span>Calculator Tips
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>For break-even, type <code>2000 ÷ 3.5</code> and press enter (or <code>=</code>). The calculator shows <code>571.4285714</code>. Round up to 572.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="m-watch">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Common Mistakes
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>The slope is the net profit per item</strong>, price minus cost. Misty makes $3.50 on each necklace, not $5.00.</li>
+<li><strong><span class="math inline">\(b\)</span> is negative.</strong> Startup costs are money you’ve already spent, so <span class="math inline">\(b = -2000\)</span>, not <span class="math inline">\(+2000\)</span>.</li>
+<li><strong>Always round break-even up</strong>, even if the decimal is small, like 453.1.</li>
+<li><strong>A negative profit is a loss</strong>, not a mistake. It means the business hasn’t broken even yet.</li>
+<li><strong>Keep units on the slope.</strong> “$3.50 per necklace” tells the story. Just “3.50” doesn’t.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="self-check" class="level2 core" data-time="3 min">
+<h2 class="core anchored" data-time="3 min" data-anchor-id="self-check">Self-Check</h2>
+<div class="mc" data-answer="1">
+<p>A tutor earns pay based on the number of hours worked. Which is the independent variable?</p>
+<ul>
+<li>Hours worked</li>
+<li>Total pay <span class="fb">Pay depends on hours, so pay is the dependent variable.</span></li>
+</ul>
+<div class="explain">
+<p>You choose how many hours to work. Pay depends on that.</p>
+</div>
+</div>
+<div class="mc" data-answer="3">
+<p>A food truck’s profit is <span class="math inline">\(y = 4.25x - 9800\)</span>. What does 4.25 mean?</p>
+<ul>
+<li>The sales price of one item <span class="fb">It’s what’s left after the cost per item is taken out of the price.</span></li>
+<li>The startup costs <span class="fb">The startup costs are the 9800.</span></li>
+<li>The net profit on each item sold</li>
+</ul>
+<div class="explain">
+<p>The slope is the net profit per item: sales price minus cost per item.</p>
+</div>
+</div>
+<div class="mc" data-answer="2">
+<p>Break-even for a business works out to <span class="math inline">\(x = 812.2\)</span> items. How many items must it sell?</p>
+<ul>
+<li>812 <span class="fb">At 812 items, profit is still a little below zero.</span></li>
+<li>813</li>
+<li>812.2 <span class="fb">You can’t sell part of an item.</span></li>
+</ul>
+<div class="explain">
+<p>Always round break-even up: 813 items.</p>
+</div>
+</div>
+</section>
+<section id="try-it" class="level2 core" data-time="6 min">
+<h2 class="core anchored" data-time="6 min" data-anchor-id="try-it">Try It</h2>
+<p><strong>Cate’s cookies.</strong> Cate spends $784.10 on a mixer, pans, and a booth. Each cookie costs $0.27 to make, and she sells them for $2.00 each.</p>
+<ol type="a">
+<li>Net profit per cookie, <span class="math inline">\(m\)</span>: <span class="num" data-answer="1.73" data-tol="0.001"></span> dollars</li>
+<li>The y-intercept value, <span class="math inline">\(b\)</span>: <span class="num" data-answer="-784.10" data-tol="0.001"></span></li>
+<li>Profit equation: <span class="choice" data-options="y = 1.73x - 784.10;y = 2.00x - 784.10;y = 2.27x - 784.10;y = 1.73x + 784.10" data-answer="y = 1.73x - 784.10"></span></li>
+<li>Set <span class="math inline">\(y = 0\)</span> and solve. Round to 2 decimals: <span class="math inline">\(x =\)</span> <span class="num" data-answer="453.24" data-tol="0.01"></span></li>
+<li>Cookies Cate must sell to break even: <span class="num" data-answer="454"></span></li>
+<li>Profit if she sells 600 cookies: $<span class="num" data-answer="253.90" data-tol="0.01"></span></li>
+</ol>
+<div class="gated">
+<div class="m-bulb">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Full solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><span class="math inline">\(m = \$2.00 - \$0.27 = \$1.73\)</span> per cookie.</li>
+<li>Startup costs as a negative: <span class="math inline">\(b = -784.10\)</span>.</li>
+<li><span class="math inline">\(y = 1.73x - 784.10\)</span>.</li>
+<li><span class="math inline">\(0 = 1.73x - 784.10\)</span>, so <span class="math inline">\(784.10 = 1.73x\)</span> and <span class="math inline">\(x = 784.10 \div 1.73
+\approx 453.24\)</span>.</li>
+<li>Round up: <strong>454 cookies</strong>.</li>
+<li><span class="math inline">\(y = 1.73(600) - 784.10 = 1038 - 784.10 = \$253.90\)</span>.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="extra-practice" class="level2 extra" data-time="10 min">
+<h2 class="extra anchored" data-time="10 min" data-anchor-id="extra-practice">Extra Practice</h2>
+<p><strong>A plumber</strong> charges an $85 visit fee plus $65 per hour.</p>
+<ol type="1">
+<li>The cost of a 3-hour job: $<span class="num" data-answer="280"></span></li>
+<li>A bill of $377.50 means the job took <span class="num" data-answer="4.5" data-tol="0.01"></span> hours.</li>
+<li>In the model <span class="math inline">\(y = 65x + 85\)</span>, the 85 is the <span class="choice" data-options="cost per hour;visit fee (starting value);total bill;number of hours" data-answer="visit fee (starting value)"></span></li>
+</ol>
+<p><strong>Bob’s burrito bus.</strong> Startup costs are $24,091.58. Each burrito costs $2.72 to make and sells for $8.00.</p>
+<ol start="4" type="1">
+<li>Net profit per burrito, <span class="math inline">\(m\)</span>: $<span class="num" data-answer="5.28" data-tol="0.001"></span></li>
+<li>Profit equation: <span class="choice" data-options="y = 5.28x - 24091.58;y = 8.00x - 24091.58;y = 5.28x + 24091.58;y = 10.72x - 24091.58" data-answer="y = 5.28x - 24091.58"></span></li>
+<li>Burritos Bob must sell to break even: <span class="num" data-answer="4563" data-hint="24091.58 ÷ 5.28 = 4562.80..., then round up."></span></li>
+</ol>
+<p><strong>Samantha’s smoothies</strong> have the profit equation <span class="math inline">\(y = 3.27x - 19{,}500\)</span>.</p>
+<ol start="7" type="1">
+<li>Her startup costs are $<span class="num" data-answer="19500"></span></li>
+<li>Smoothies she must sell to break even: <span class="num" data-answer="5964"></span></li>
+<li>Profit if she sells 8,000 smoothies: $<span class="num" data-answer="6660" data-tol="0.01"></span></li>
+<li>If her smoothies sell for $5.50 each, the cost to make one smoothie is $<span class="num" data-answer="2.23" data-tol="0.001"></span></li>
+<li>If Samantha raises her sales price, her break-even point will <span class="choice" data-options="go up;go down;stay the same" data-answer="go down"></span></li>
+</ol>
+<p><strong>A profit goal.</strong> A business has the profit equation <span class="math inline">\(y = 8x - 600\)</span>.</p>
+<ol start="12" type="1">
+<li>How many items must it sell to make a $5,000 profit? <span class="num" data-answer="700" data-hint="Set y = 5000 and solve: 5000 = 8x - 600."></span></li>
+</ol>
+<div class="m-bulb">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution to 12
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>This time the profit is the goal, so set <span class="math inline">\(y = 5000\)</span> instead of 0:</p>
+<p><span class="math display">\[
+\begin{aligned}
+5000 &amp;= 8x - 600 \\
+5600 &amp;= 8x &amp;&amp; \text{add 600} \\
+700 &amp;= x &amp;&amp; \text{divide by 8}
+\end{aligned}
+\]</span></p>
+<p>It must sell <strong>700 items</strong> to make $5,000. (If the answer had a decimal, you would round up, just like break-even.)</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="key-points" class="level2">
+<h2 class="anchored" data-anchor-id="key-points">Key Points</h2>
+<div class="m-keypoints">
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Remember
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Independent variable (<span class="math inline">\(x\)</span>): the input you control. Dependent (<span class="math inline">\(y\)</span>): the output that depends on it.</li>
+<li>In a linear model, the slope is the rate (a unit rate) and the y-intercept is the starting value.</li>
+<li>Profit: <span class="math inline">\(y = mx + b\)</span>, where <span class="math inline">\(m\)</span> = sales price <span class="math inline">\(-\)</span> cost per item (net profit per item) and <span class="math inline">\(b\)</span> = startup costs as a negative number.</li>
+<li>Break-even: set <span class="math inline">\(y = 0\)</span> and solve. <strong>Always round up.</strong></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+</section>
+
+</main> <!-- /main -->
+<script src="assets/book.js"></script>
+
+<script src="assets/graph.js"></script>
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../..";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./2-6-slope-intercept.html" class="pagination-link" aria-label="2.6 - Slope-Intercept Form">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">2.6 - Slope-Intercept Form</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./2-8-pythagorean-distance.html" class="pagination-link" aria-label="2.8 - The Pythagorean Theorem and Distance">
+        <span class="nav-page-text"><span class="chapter-title">2.8 - The Pythagorean Theorem and Distance</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
