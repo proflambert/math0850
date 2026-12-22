@@ -1,5 +1,5 @@
 ---
-title: "4.6 - Logarithms"
+title: "4.4 - Logarithms"
 body-classes: chapter-page
 ---
 

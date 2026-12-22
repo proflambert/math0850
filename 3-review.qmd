@@ -6,15 +6,16 @@ A mix of questions from every chapter in Unit 3, deliberately in no
 particular order. Part of the skill is recognizing **which idea** a question
 is about. Each question shows its chapter after you answer.
 
-Most of the Unit 3 test comes from the three **mastery topics**, so most of
+Most of the Unit 3 test comes from the four **mastery topics**, so most of
 these questions do too:
 
+- Theoretical probability vs. sample proportion ([3.2](3-2-probability.qmd))
 - Measures of center: mean and median ([3.5](3-5-center.qmd))
 - The normal distribution and the empirical rule ([3.6](3-6-spread-normal.qmd))
 - Interpreting and predicting with regression ([3.7](3-7-regression.qmd))
 
 The test also has a few questions from the other chapters: variables and
-studies (3.1), probability (3.2), bar and pie charts (3.3), and histograms
+studies (3.1), bar and pie charts (3.3), and histograms
 and scatterplots (3.4).
 
 ## Mixed Practice
@@ -225,5 +226,20 @@ scores are between 85 and 130?
 
 ::: explain
 *Chapter 3.6.* $34\% + 34\% + 13.5\% = 81.5\%$.
+:::
+:::
+
+::: {.mc answer="2"}
+A spinner has 4 equal sections, one of them red. In 40 spins, it lands on
+red 13 times. Which statement is correct?
+
+- $p = \frac{13}{40} = 0.325$ and $\hat{p} = 0.25$ [Switched. $p$ comes from the equal sections, and $\hat{p}$ comes from the actual spins.]{.fb}
+- $p = 0.25$ and $\hat{p} = \frac{13}{40} = 0.325$
+- The spinner must be unfair, because $0.325 \neq 0.25$. [With only 40 spins, a difference this size is normal random variation.]{.fb}
+
+::: explain
+*Chapter 3.2.* Theoretical: $p = \frac{1}{4} = 0.25$. Sample proportion:
+$\hat{p} = \frac{13}{40} = 0.325$. With many more spins, $\hat{p}$ would get
+close to 0.25.
 :::
 :::

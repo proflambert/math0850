@@ -4,7 +4,6 @@
 .Rhistory
 
 **/*.quarto_ipynb
-
 STATUS.md
 *.Rproj
 .Rproj.user/

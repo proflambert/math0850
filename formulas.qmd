@@ -51,6 +51,9 @@ the bottom is 1, like $\frac{\$0.398}{1 \text{ tortilla}}$.
 | 1 km = 1000 m | 1 L = 1000 mL | | |
 | | 1 cc = 1 cm³ = 1 mL | | |
 
+**Area and volume units (1.8):** use the length factor twice for area and
+three times for volume. For example, 1 yd² = 9 ft² and 1 yd³ = 27 ft³.
+
 ## Unit 2: Equations and lines
 
 **Exponent rules (2.1)**
@@ -111,14 +114,14 @@ strong negative.
 
 | | Formula |
 |---|---|
-| Quadratic function (4.2) | $f(x) = ax^2 + bx + c$ |
-| Vertex (4.2) | $x = \frac{-b}{2a}$, then $y = f\!\left(\frac{-b}{2a}\right)$ |
-| Quadratic formula (4.3) | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ |
-| Projectile height in feet (4.4) | $h(t) = -16t^2 + v_0 t + h_0$ |
-| Exponential function (4.5) | $f(t) = a(b)^t$ |
-| Exponential growth (4.5) | $f(t) = a(1 + r)^t$ |
-| Exponential decay (4.5) | $f(t) = a(1 - r)^t$ |
-| Simple interest (4.5) | $A(t) = P + Prt$ |
-| Compound interest (4.5) | $A(t) = P(1 + r)^t$ |
-| Logarithm (4.6) | $\log_b a = x$ means $b^x = a$ |
-| Change of base (4.6) | $\log_b a = \frac{\log a}{\log b}$ |
+| Quadratic function (4.2A) | $f(x) = ax^2 + bx + c$ |
+| Vertex (4.2A) | $x = \frac{-b}{2a}$, then $y = f\!\left(\frac{-b}{2a}\right)$ |
+| Quadratic formula (4.2B) | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ |
+| Projectile height in feet (4.2C) | $h(t) = -16t^2 + v_0 t + h_0$ |
+| Exponential function (4.3) | $f(t) = a(b)^t$ |
+| Exponential growth (4.3) | $f(t) = a(1 + r)^t$ |
+| Exponential decay (4.3) | $f(t) = a(1 - r)^t$ |
+| Simple interest (4.3) | $A(t) = P + Prt$ |
+| Compound interest (4.3) | $A(t) = P(1 + r)^t$ |
+| Logarithm (4.4) | $\log_b a = x$ means $b^x = a$ |
+| Change of base (4.4) | $\log_b a = \frac{\log a}{\log b}$ |

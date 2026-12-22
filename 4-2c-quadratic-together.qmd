@@ -1,16 +1,28 @@
 ---
-title: "4.4 - Quadratic Applications"
+title: "4.2C - Quadratic Functions: Putting It All Together"
 body-classes: chapter-page mastery
 ---
 
-Now we put Chapters 4.1–4.3 to work. In a real quadratic problem, every
-key point of the parabola answers a real question. The **y-intercept** is
-the starting value, the **vertex** is the highest (or lowest) value and when
-it happens, and the **x-intercepts** are where the output is zero, like when
-a ball hits the ground or a business breaks even. **Quadratic applications
-are a mastery topic.**
+This chapter puts 4.2A and 4.2B together. Given any quadratic function, you
+can now find its whole story: which way it opens, its vertex, its
+y-intercept, its x-intercepts, and its graph. In a real problem, every one of
+those key points answers a real question. The **y-intercept** is the
+starting value, the **vertex** is the highest (or lowest) value and when it
+happens, and the **x-intercepts** are where the output is zero, like when a
+ball hits the ground. **Quadratic functions are a mastery topic.**
 
 ## Reading {.core time="5 min"}
+
+### The full picture
+
+To analyze any quadratic $f(x) = ax^2 + bx + c$:
+
+1. **Direction:** $a > 0$ opens up (the vertex is a minimum). $a < 0$ opens
+   down (the vertex is a maximum).
+2. **Vertex:** $x = \frac{-b}{2a}$, then evaluate $f$ at that $x$ (4.2A).
+3. **y-intercept:** $(0, c)$.
+4. **x-intercepts:** set $f(x) = 0$ and use the quadratic formula (4.2B).
+5. **Graph:** plot those points, use the symmetry, and draw a smooth U.
 
 ### What each point means
 
@@ -60,7 +72,25 @@ vertex** is the maximum height.
 
 ## Worked Examples {.core time="9 min"}
 
-### Example 1: The catapult
+### Example 1: The whole story of a parabola
+
+Analyze $f(x) = x^2 - 2x - 8$. Here $a = 1$, $b = -2$, $c = -8$.
+
+- **Direction:** $a = 1$ is positive, so it opens **up** and the vertex is a
+  **minimum**.
+- **Vertex:** $x = \frac{-(-2)}{2(1)} = 1$, and
+  $f(1) = 1 - 2 - 8 = -9$. The vertex is $(1, -9)$.
+- **y-intercept:** $(0, -8)$.
+- **x-intercepts:** $b^2 - 4ac = 4 - 4(1)(-8) = 36$, so
+  $x = \frac{2 \pm 6}{2}$: $x = 4$ or $x = -2$. The x-intercepts are
+  $(-2, 0)$ and $(4, 0)$.
+- **Graph:** the line of symmetry is $x = 1$. The mirror image of
+  $(0, -8)$ is $(2, -8)$.
+
+::: {.graph fn="x^2-2*x-8" dashed="1" xmin="-5" xmax="7" ymin="-10" ymax="6" ystep="1" ylabelstep="2" points="-2,0;4,0;0,-8;2,-8;1,-9" labels="true" labelpos="0,-8:left:14:0;2,-8:right:0:0;1,-9:right:4:12;-2,0:left:0:-4"}
+:::
+
+### Example 2: The catapult
 
 A boulder is launched from a 12-foot catapult. Its height in feet after $t$
 seconds is $h(t) = -16t^2 + 40t + 12$.
@@ -100,32 +130,14 @@ $$
 $t \approx 0.59$ s (on the way up) and $t \approx 1.91$ s (on the way
 down). Check the graph: it crosses 30 feet twice.
 
-### Example 2: Advertising and profit
-
-A company's monthly profit is $P(x) = -2x^2 + 16x - 8$, where $x$ is the
-advertising budget and $P$ is the profit, both in **thousands** of dollars.
-
-::: {.graph fn="-2*x^2+16*x-8" xmin="0" xmax="8" ymin="-10" ymax="30" xstep="1" ystep="5" ylabelstep="10" xlabel="x (ad budget, $1000s)" ylabel="P ($1000s)" points="0,-8;4,24" labels="true"}
-:::
-
-- **y-intercept:** $P(0) = -8$. With no advertising, the company **loses**
-  \$8,000 a month.
-- **Vertex:** $x = \frac{-16}{2(-2)} = 4$ and $P(4) = -32 + 64 - 8 = 24$.
-  "Spending \$4,000 on advertising gives the maximum profit of \$24,000 a
-  month."
-- **Break-even:** set $P(x) = 0$:
-  $x = \frac{-16 \pm \sqrt{256 - 64}}{-4} \approx \frac{-16 \pm 13.86}{-4}$,
-  so $x \approx 0.54$ or $x \approx 7.46$. The company breaks even when it
-  spends about \$540 or about \$7,460. Between those amounts, it makes a
-  profit.
-
 ::: watch
 - **Ignore negative times.** A negative answer for $t$ happened "before
   launch" and doesn't make sense.
 - **Get 0 on one side** before using the formula for a given height:
   $h(t) = 30$ becomes $-16t^2 + 40t - 18 = 0$.
-- **Watch the units.** If $x$ and $P$ are in thousands, $x = 4$ means
-  \$4,000.
+- **Use the whole process.** Direction, vertex, y-intercept, and
+  x-intercepts each answer a different question. Do all four before you
+  graph.
 - **The vertex has two parts.** The input says **when** (or how much), and
   the output says **how high** (or how much profit).
 - **Square first, then multiply by $-16$:** $-16(1.25)^2 = -16(1.5625) =
@@ -133,6 +145,20 @@ advertising budget and $P$ is the profit, both in **thousands** of dollars.
 :::
 
 ## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+What is the vertex of $f(x) = x^2 - 6x + 5$, and is it a minimum or a
+maximum?
+
+- $(3, -4)$, a maximum [$a = 1$ is positive, so the parabola opens up.]{.fb}
+- $(3, -4)$, a minimum
+- $(-3, 32)$, a minimum [$-b$ is $-(-6) = 6$, so $x = \frac{6}{2} = 3$.]{.fb}
+
+::: explain
+$x = \frac{6}{2(1)} = 3$ and $f(3) = 9 - 18 + 5 = -4$. Since $a > 0$, it
+opens up, so $(3, -4)$ is a minimum.
+:::
+:::
 
 ::: {.mc answer="3"}
 A ball's height is $h(t) = -16t^2 + 32t + 6$. When does it reach its maximum
@@ -172,7 +198,17 @@ Time can't be negative, so the ball lands after about 3.4 seconds.
 :::
 :::
 
-## Try It {.core time="7 min"}
+## Try It {.core time="9 min"}
+
+**Part 1.** Analyze $f(x) = -x^2 + 2x + 3$.
+
+a. The parabola opens [ ]{.choice options="up;down" answer="down"}
+b. Enter the vertex as a point: [ ]{.pt answer="1,4"}
+c. Enter the y-intercept as a point: [ ]{.pt answer="0,3"}
+d. The x-intercepts are at $x =$ [ ]{.num answer="-1"} (smaller) and
+   $x =$ [ ]{.num answer="3"} (larger)
+
+**Part 2.**
 
 At a basketball game, a T-shirt cannon launches a shirt from 5 feet up. Its
 height after $t$ seconds is $h(t) = -16t^2 + 64t + 5$.
@@ -188,6 +224,20 @@ e. Complete the sentence: after 2 seconds, the shirt reaches its
 
 ::: gated
 ::: {.bulb title="Full solution"}
+**Part 1:**
+
+a. $a = -1$ is negative, so it opens **down**.
+b. $x = \frac{-2}{2(-1)} = 1$ and $f(1) = -1 + 2 + 3 = 4$: the vertex is
+   $(1, 4)$, a maximum.
+c. $f(0) = 3$: the y-intercept is $(0, 3)$.
+d. $b^2 - 4ac = 4 - 4(-1)(3) = 16$, so
+   $x = \frac{-2 \pm 4}{-2}$: $x = -1$ or $x = 3$.
+
+::: {.graph fn="-x^2+2*x+3" dashed="1" points="-1,0;3,0;0,3;1,4" labels="true" labelpos="-1,0:left"}
+:::
+
+**Part 2:**
+
 ::: {.graph fn="-16*x^2+64*x+5" xmin="0" xmax="4.5" ymin="0" ymax="75" xstep="0.5" ystep="5" xlabelstep="1" ylabelstep="10" xlabel="t (seconds)" ylabel="h (feet)" points="0,5;2,69;4.077,0" labels="true"}
 :::
 
@@ -203,34 +253,42 @@ e. "After 2 seconds, the shirt reaches its maximum height of 69 feet."
 
 ## Extra Practice {.extra time="10 min"}
 
+For $f(x) = x^2 + 4x - 5$:
+
+1. The vertex: [ ]{.pt answer="-2,-9"}
+2. The y-intercept: [ ]{.pt answer="0,-5"}
+3. The x-intercepts are at $x =$ [ ]{.num answer="-5"} and $x =$ [ ]{.num answer="1"}
+
 A diver jumps from a 10-foot board. Her height above the water after $t$
 seconds is $h(t) = -16t^2 + 8t + 10$.
 
-1. Time of her maximum height: [ ]{.num answer="0.25" tol="0.001"} seconds
-2. Her maximum height: [ ]{.num answer="11" tol="0.001"} feet
-3. When she hits the water (2 decimals): [ ]{.num answer="1.08" tol="0.01"} seconds
+4. Time of her maximum height: [ ]{.num answer="0.25" tol="0.001"} seconds
+5. Her maximum height: [ ]{.num answer="11" tol="0.001"} feet
+6. When she hits the water (2 decimals): [ ]{.num answer="1.08" tol="0.01"} seconds
 
 A small business sells phone cases. Its weekly profit is
 $P(x) = -5x^2 + 200x - 1500$ dollars when it charges $x$ dollars per case.
 
-4. The price that gives the maximum profit: \$[ ]{.num answer="20" tol="0.001"}
-5. The maximum weekly profit: \$[ ]{.num answer="500" tol="0.001"}
-6. The business breaks even at two prices. The lower one is
+7. The price that gives the maximum profit: \$[ ]{.num answer="20" tol="0.001"}
+8. The maximum weekly profit: \$[ ]{.num answer="500" tol="0.001"}
+9. The business breaks even at two prices. The lower one is
    \$[ ]{.num answer="10" tol="0.01"} and the higher one is
    \$[ ]{.num answer="30" tol="0.01"}
-7. $P(0) = -1500$. What does that mean?
+10. $P(0) = -1500$. What does that mean?
    [ ]{.choice options="Giving the cases away free loses $1,500 a week;The business sells 1,500 cases;The maximum profit is $1,500" answer="Giving the cases away free loses $1,500 a week"}
 
 A rocket is launched from the ground: $h(t) = -16t^2 + 96t$.
 
-8. Maximum height: [ ]{.num answer="144"} feet
-9. When does it reach 80 feet on the way **up**? (2 decimals)
+11. Maximum height: [ ]{.num answer="144"} feet
+12. When does it reach 80 feet on the way **up**? (2 decimals)
    [ ]{.num answer="1" tol="0.01"} seconds
-10. When does it land? [ ]{.num answer="6" tol="0.01"} seconds
+13. When does it land? [ ]{.num answer="6" tol="0.01"} seconds
 
 ## Key Points
 
 ::: keypoints
+- **The whole story:** direction (sign of $a$), vertex, y-intercept, and
+  x-intercepts (quadratic formula), then graph.
 - **y-intercept:** the starting value. **Vertex:** the maximum (or minimum)
   and when it happens. **x-intercepts:** when the output is 0.
 - Projectile height in feet: $h(t) = -16t^2 + v_0 t + h_0$. It opens down,

@@ -1,13 +1,12 @@
 ---
-title: "4.2 - Graphing Quadratic Functions"
+title: "4.2A - Quadratic Functions: Graphs and Vertex"
 body-classes: chapter-page mastery
 ---
 
 Toss a ball, and its path is a curve: up, over the top, and back down. That
 curve is a **parabola**, the graph of a quadratic function. Parabolas also
 model stopping distances, suspension bridge cables, and the price that brings
-a business the most profit. **Graphing quadratic functions is a mastery
-topic.**
+a business the most profit. **Quadratic functions are a mastery topic.**
 
 ## Reading {.core time="7 min"}
 

@@ -9,7 +9,7 @@ all of these with one method: multiply by fractions that are equal to 1 until
 the units you don't want cancel out. You don't need a separate formula for
 each problem.
 
-## Reading {.core time="6 min"}
+## Reading {.core time="8 min"}
 
 A **conversion factor** is an equation that relates two units, like
 $12 \text{ in} = 1 \text{ ft}$. Because the two sides are equal, the fraction
@@ -57,7 +57,53 @@ $\frac{100 \text{ cm}}{1} \cdot \frac{1 \text{ in}}{2.54 \text{ cm}} = \frac{100
 :::
 ::::
 
-## Worked Examples {.core time="6 min"}
+### Area and volume units
+
+Square and cubic units have the unit in them more than once:
+
+- $\text{ft}^2$ means $\text{ft} \cdot \text{ft}$, so it takes **two**
+  length factors to cancel it.
+- $\text{ft}^3$ means $\text{ft} \cdot \text{ft} \cdot \text{ft}$, so it
+  takes **three**.
+
+Use the **same** length conversion factor two times for area and three times
+for volume:
+
+$$\frac{18 \text{ ft}^2}{1} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} = \frac{18}{3 \cdot 3} \text{ yd}^2 = \frac{18}{9} \text{ yd}^2 = 2 \text{ yd}^2$$
+
+Each $\frac{1 \text{ yd}}{3 \text{ ft}}$ cancels one ft. After two of them,
+no ft are left.
+
+```{=html}
+<svg viewBox="0 0 520 170" role="img" aria-label="A 1 yard by 1 yard square split into a 3 by 3 grid of 1-foot squares: 1 square yard equals 9 square feet." style="max-width:520px;width:100%;display:block;margin:0.5rem auto 1rem;">
+  <style>.q{fill:#eaf2fb;stroke:#2b3a55;stroke-width:1.5}.g{stroke:#2b3a55;stroke-width:1;stroke-dasharray:3 3}.t{font:15px system-ui,sans-serif;fill:#2b3a55}.b{font:600 16px system-ui,sans-serif;fill:#2b3a55}</style>
+  <rect class="q" x="30" y="15" width="135" height="135"/>
+  <line class="g" x1="75" y1="15" x2="75" y2="150"/><line class="g" x1="120" y1="15" x2="120" y2="150"/>
+  <line class="g" x1="30" y1="60" x2="165" y2="60"/><line class="g" x1="30" y1="105" x2="165" y2="105"/>
+  <text class="t" x="97" y="167" text-anchor="middle">1 yd = 3 ft</text>
+  <text class="t" x="172" y="87">1 yd = 3 ft</text>
+  <text class="b" x="270" y="75">1 yd² = 3 ft · 3 ft = 9 ft²</text>
+  <text class="b" x="270" y="105">1 yd³ = 3 · 3 · 3 = 27 ft³</text>
+</svg>
+```
+
+:::: cyu
+::: {.mc answer="2"}
+To convert square feet to square yards, how many times do you multiply by
+$\frac{1 \text{ yd}}{3 \text{ ft}}$?
+
+- Once [One factor cancels only one ft. Square feet have two.]{.fb}
+- Twice
+- Three times [That's for cubic feet (volume).]{.fb}
+
+::: explain
+$\text{ft}^2$ is $\text{ft} \cdot \text{ft}$, so you need two factors to
+cancel both ft. That's dividing by $3 \cdot 3 = 9$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="8 min"}
 
 ### Example 1: One conversion factor
 
@@ -108,6 +154,24 @@ Exchange rates change every day, so look up today's rate. Suppose
 
 $$\frac{400 \text{ pesos}}{1} \cdot \frac{1 \text{ dollar}}{18.5 \text{ pesos}} \approx \$21.62$$
 
+### Example 7: Flooring (area)
+
+A living room needs 120 ft² of flooring, but the carpet store sells carpet
+by the square yard. How many square yards is that?
+
+$$\frac{120 \text{ ft}^2}{1} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} = \frac{120}{3 \cdot 3} \text{ yd}^2 = \frac{120}{9} \text{ yd}^2 \approx 13.33 \text{ yd}^2$$
+
+The factor is used **twice** because square feet have two feet to cancel.
+
+### Example 8: Concrete (volume)
+
+A patio slab needs 54 ft³ of concrete. Concrete is sold by the cubic yard.
+How many cubic yards should you order?
+
+$$\frac{54 \text{ ft}^3}{1} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} \cdot \frac{1 \text{ yd}}{3 \text{ ft}} = \frac{54}{3 \cdot 3 \cdot 3} \text{ yd}^3 = \frac{54}{27} \text{ yd}^3 = 2 \text{ yd}^3$$
+
+This time the factor is used **three** times, once for each ft in ft³.
+
 ::: watch
 - **Write the units every time.** The units tell you whether the setup is
   right. If the unit you don't want doesn't cancel, flip that conversion
@@ -121,6 +185,10 @@ $$\frac{400 \text{ pesos}}{1} \cdot \frac{1 \text{ dollar}}{18.5 \text{ pesos}} 
 - **Round only at the end.** Rounding in the middle of a chain adds error.
 - **Ask whether the answer makes sense.** Converting to a smaller unit
   (feet to inches) gives a bigger number.
+- **Convert area and volume more than once.** For ft² to yd², use
+  $\frac{1 \text{ yd}}{3 \text{ ft}}$ **twice** (divide by 9). For ft³ to
+  yd³, use it **three times** (divide by 27). Using it only once gives
+  $120 \div 3 = 40$ yd² instead of 13.33 yd².
 :::
 
 ::: calc
@@ -208,6 +276,19 @@ Round to the nearest hundredth when needed.
 13. A 165-pound patient needs 1.5 mg per kilogram. How many mg?
     [ ]{.num answer="112.5" hint="Convert pounds to kilograms first."} mg
 
+**Area and volume.**
+
+14. 36 ft² $=$ [ ]{.num answer="4"} yd²
+15. 3 yd² $=$ [ ]{.num answer="27" hint="Going to the smaller unit: multiply by 3 ft / 1 yd twice."} ft²
+16. 2 ft² $=$ [ ]{.num answer="288" hint="12 in = 1 ft, used twice: 2 · 12 · 12."} in²
+17. 81 ft³ $=$ [ ]{.num answer="3"} yd³
+18. 1.5 yd³ $=$ [ ]{.num answer="40.5" hint="Multiply by 3 ft / 1 yd three times."} ft³
+19. A bedroom is 12 ft by 15 ft. How many square yards of carpet does it
+    need? [ ]{.num answer="20" hint="Find the area in ft² first, then divide by 3 twice."} yd²
+20. A raised garden bed is 8 ft long, 4 ft wide, and 1.5 ft deep. How many
+    cubic yards of soil fill it? Round to the nearest hundredth.
+    [ ]{.num answer="1.78" tol="0.005" hint="Volume in ft³ first: 8 · 4 · 1.5 = 48. Then divide by 3 three times."} yd³
+
 ## Key Points
 
 ::: keypoints
@@ -217,5 +298,6 @@ Round to the nearest hundredth when needed.
   the bottom).
 - Multiply the tops, divide by the bottoms, and round at the end.
 - For rates, convert the top and the bottom.
+- For area, use the length factor twice. For volume, use it three times.
 - Write units on every step, and check that the answer makes sense.
 :::

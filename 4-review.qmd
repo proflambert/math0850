@@ -6,16 +6,14 @@ A mix of questions from every chapter in Unit 4, deliberately in no
 particular order. Part of the skill is recognizing **which idea** a question
 is about. Each question shows its chapter after you answer.
 
-Most of the Unit 4 test comes from the four **mastery topics**, so most of
+Most of the Unit 4 test comes from the three **mastery topics**, so most of
 these questions do too:
 
 - Function notation and evaluating functions ([4.1](4-1-functions.qmd))
-- Graphing quadratic functions ([4.2](4-2-quadratic-graphs.qmd))
-- Quadratic applications ([4.4](4-4-quadratic-applications.qmd))
-- Exponential growth and decay ([4.5](4-5-exponential.qmd))
+- Quadratic functions ([4.2A](4-2a-quadratic-graphs.qmd), [4.2B](4-2b-x-intercepts.qmd), [4.2C](4-2c-quadratic-together.qmd))
+- Exponential growth and decay ([4.3](4-3-exponential.qmd))
 
-The test also has a few questions from the other chapters: factoring and the
-quadratic formula (4.3) and logarithms (4.6).
+The test also has a few questions on logarithms (4.4).
 
 ## Mixed Practice
 
@@ -39,7 +37,7 @@ What is the vertex of $f(x) = x^2 - 8x + 10$?
 - $(4, -6)$
 
 ::: explain
-*Chapter 4.2.* $x = \frac{8}{2} = 4$, and $f(4) = 16 - 32 + 10 = -6$.
+*Chapter 4.2A.* $x = \frac{8}{2} = 4$, and $f(4) = 16 - 32 + 10 = -6$.
 :::
 :::
 
@@ -52,7 +50,7 @@ height?
 - 3 feet [That's the starting height.]{.fb}
 
 ::: explain
-*Chapter 4.4.* $t = \frac{-64}{-32} = 2$, and $h(2) = -64 + 128 + 3 = 67$
+*Chapter 4.2C.* $t = \frac{-64}{-32} = 2$, and $h(2) = -64 + 128 + 3 = 67$
 feet.
 :::
 :::
@@ -65,7 +63,7 @@ What is the growth rate of $f(t) = 450(1.08)^t$?
 - 108 [That's the base written as a percent. The rate is $b - 1$.]{.fb}
 
 ::: explain
-*Chapter 4.5.* $r = 1.08 - 1 = 0.08$, so it grows by 8% per period.
+*Chapter 4.3.* $r = 1.08 - 1 = 0.08$, so it grows by 8% per period.
 :::
 :::
 
@@ -91,7 +89,7 @@ value after $t$ years?
 - $V(t) = 15{,}000(0.88)^t$
 
 ::: explain
-*Chapter 4.5.* Decay with $r = 0.12$: $b = 1 - 0.12 = 0.88$.
+*Chapter 4.3.* Decay with $r = 0.12$: $b = 1 - 0.12 = 0.88$.
 :::
 :::
 
@@ -103,7 +101,7 @@ Does $f(x) = -0.5x^2 + 4x - 1$ open up or down?
 - Down, so the vertex is a minimum [When it opens down, the vertex is the top.]{.fb}
 
 ::: explain
-*Chapter 4.2.* $a$ is negative, so the parabola opens down and the vertex is
+*Chapter 4.2A.* $a$ is negative, so the parabola opens down and the vertex is
 a maximum.
 :::
 :::
@@ -111,12 +109,13 @@ a maximum.
 ::: {.mc answer="2"}
 What are the zeros of $f(x) = x^2 - x - 12$?
 
-- $x = 4$ and $x = 3$ [$4 \times 3 = 12$, but we need $-12$.]{.fb}
+- $x = 4$ and $x = 3$ [Check $c$: it's $-12$, so $-4ac = +48$.]{.fb}
 - $x = 4$ and $x = -3$
-- $x = -4$ and $x = 3$ [$(x + 4)(x - 3) = x^2 + x - 12$. Check the middle sign.]{.fb}
+- $x = -4$ and $x = 3$ [$-b$ is $-(-1) = +1$, so the top is $1 \pm 7$.]{.fb}
 
 ::: explain
-*Chapter 4.3.* $(x - 4)(x + 3) = 0$, so $x = 4$ or $x = -3$.
+*Chapter 4.2B.* $a = 1$, $b = -1$, $c = -12$: $b^2 - 4ac = 1 + 48 = 49$, so
+$x = \frac{1 \pm 7}{2}$: $x = 4$ or $x = -3$.
 :::
 :::
 
@@ -129,7 +128,7 @@ $t = 0$ and $t = 5$. What does $t = 5$ mean?
 - The rocket lands after 5 seconds.
 
 ::: explain
-*Chapter 4.4.* $h(t) = 0$ means the height is 0: launch at $t = 0$, landing
+*Chapter 4.2C.* $h(t) = 0$ means the height is 0: launch at $t = 0$, landing
 at $t = 5$.
 :::
 :::
@@ -143,7 +142,7 @@ years?
 - \$2,120.00 [That's after 1 year.]{.fb}
 
 ::: explain
-*Chapter 4.5.* $2000(1.06)^{10} \approx 2000(1.79085) \approx \$3{,}581.70$.
+*Chapter 4.3.* $2000(1.06)^{10} \approx 2000(1.79085) \approx \$3{,}581.70$.
 :::
 :::
 
@@ -167,7 +166,7 @@ What is the y-intercept of $f(x) = -3x^2 + 6x - 7$?
 - $(0, -7)$
 
 ::: explain
-*Chapter 4.2.* $f(0) = -7$, so the y-intercept is $(0, -7)$.
+*Chapter 4.2A.* $f(0) = -7$, so the y-intercept is $(0, -7)$.
 :::
 :::
 
@@ -180,7 +179,7 @@ Solve $3^x = 50$.
 - $x \approx 3.56$
 
 ::: explain
-*Chapter 4.6.* $x = \frac{\log 50}{\log 3} \approx 3.56$.
+*Chapter 4.4.* $x = \frac{\log 50}{\log 3} \approx 3.56$.
 :::
 :::
 
@@ -193,7 +192,7 @@ $x$ dollars. Which sentence interprets the vertex, $(20, 600)$?
 - The company breaks even at \$20. [Break-even is where $P = 0$, the x-intercepts.]{.fb}
 
 ::: explain
-*Chapter 4.4.* The vertex of a downward parabola is the maximum: at a price
+*Chapter 4.2C.* The vertex of a downward parabola is the maximum: at a price
 of \$20, profit reaches its maximum of \$600.
 :::
 :::
@@ -207,7 +206,7 @@ How much is left after 4 hours?
 - About 599.7 mg [$0.88^4$ is less than 1, so the amount shrinks.]{.fb}
 
 ::: explain
-*Chapter 4.5.* $200(0.88)^4 \approx 200(0.5997) \approx 119.9$ mg.
+*Chapter 4.3.* $200(0.88)^4 \approx 200(0.5997) \approx 119.9$ mg.
 :::
 :::
 
@@ -220,6 +219,6 @@ $b^2 - 4ac$?
 - $40$
 
 ::: explain
-*Chapter 4.3.* $4^2 - 4(1)(-6) = 16 + 24 = 40$.
+*Chapter 4.2B.* $4^2 - 4(1)(-6) = 16 + 24 = 40$.
 :::
 :::

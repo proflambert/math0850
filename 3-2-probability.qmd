@@ -1,12 +1,13 @@
 ---
 title: "3.2 - Probability"
-body-classes: chapter-page
+body-classes: chapter-page mastery
 ---
 
 There's a 30% chance of rain. A free throw shooter makes 80% of her shots.
 If you pick a penguin from the data at random, how likely is it to be a
 Gentoo? **Probability** puts a number on how likely something is, and it's
-the bridge between a sample and the population it came from.
+the bridge between a sample and the population it came from. **Theoretical
+probability vs. sample proportion is a mastery topic.**
 
 ## Reading {.core time="6 min"}
 

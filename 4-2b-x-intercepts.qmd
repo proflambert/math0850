@@ -1,0 +1,283 @@
+---
+title: "4.2B - Quadratic Functions: Finding x-Intercepts"
+body-classes: chapter-page mastery
+---
+
+Where does a thrown ball hit the ground? When does a business break even?
+Both questions ask for the **x-intercepts** of a parabola: the inputs that
+make the function equal 0. This chapter uses one method that **always
+works**: the **quadratic formula**. **Quadratic functions are a mastery
+topic.**
+
+## Reading {.core time="7 min"}
+
+### Zeros and x-intercepts
+
+A **zero** of a function is an input that makes the output 0. If $(a, 0)$ is
+an x-intercept, then $a$ is a zero. To find the zeros of
+$f(x) = ax^2 + bx + c$, set the function equal to 0 and solve:
+
+$$
+ax^2 + bx + c = 0
+$$
+
+### The quadratic formula
+
+The **quadratic formula** solves $ax^2 + bx + c = 0$ every time:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+The $\pm$ means do it twice: once with $+$ and once with $-$. That gives the
+(up to) two x-intercepts.
+
+**The steps:**
+
+1. Get 0 on one side, in the form $ax^2 + bx + c = 0$.
+2. Write down $a$, $b$, and $c$, **with their signs**. If a term is missing,
+   its number is 0.
+3. Find $b^2 - 4ac$ first (the part under the square root).
+4. Put everything into the formula. Do the $+$ version and the $-$ version.
+
+### How many x-intercepts?
+
+The number under the square root, $b^2 - 4ac$, tells you how many
+x-intercepts there are before you finish:
+
+- If $b^2 - 4ac$ is **positive**, there are **2** x-intercepts.
+- If it's **0**, there is **1** (the vertex touches the x-axis).
+- If it's **negative**, there are **none** (you can't take the square root
+  of a negative in real numbers, and the parabola never reaches the x-axis).
+
+::::: g-grid4
+:::: g-cell
+**Positive: 2 x-intercepts**
+
+$f(x) = x^2 - 4$
+
+::: {.graph fn="x^2-4" range="6" points="-2,0;2,0"}
+:::
+::::
+:::: g-cell
+**Zero: 1 x-intercept**
+
+$f(x) = x^2 - 4x + 4$
+
+::: {.graph fn="x^2-4*x+4" range="6" points="2,0"}
+:::
+::::
+:::: g-cell
+**Negative: no x-intercepts**
+
+$f(x) = x^2 + 2$
+
+::: {.graph fn="x^2+2" range="6"}
+:::
+::::
+:::::
+
+:::: cyu
+::: {.mc answer="1"}
+For $x^2 - 3x - 10 = 0$, what are $a$, $b$, and $c$?
+
+- $a = 1$, $b = -3$, $c = -10$
+- $a = 1$, $b = 3$, $c = 10$ [Keep the signs: the terms are $-3x$ and $-10$.]{.fb}
+- $a = 0$, $b = -3$, $c = -10$ [$x^2$ means $1x^2$, so $a = 1$.]{.fb}
+
+::: explain
+$x^2$ is $1x^2$, so $a = 1$. The signs go with the numbers: $b = -3$ and
+$c = -10$.
+:::
+:::
+::::
+
+## Worked Examples {.core time="7 min"}
+
+### Example 1: Two whole-number answers
+
+Find the x-intercepts of $f(x) = 2x^2 - 6x - 20$. Here $a = 2$, $b = -6$,
+$c = -20$.
+
+$$
+\begin{aligned}
+x &= \frac{-(-6) \pm \sqrt{(-6)^2 - 4(2)(-20)}}{2(2)} \\
+&= \frac{6 \pm \sqrt{36 + 160}}{4} \\
+&= \frac{6 \pm \sqrt{196}}{4} \\
+&= \frac{6 \pm 14}{4}
+\end{aligned}
+$$
+
+$$
+x = \frac{6 + 14}{4} = 5 \qquad x = \frac{6 - 14}{4} = -2
+$$
+
+The x-intercepts are $(5, 0)$ and $(-2, 0)$.
+
+### Example 2: Decimal answers
+
+Find the x-intercepts of $f(x) = x^2 - 4x - 7$. Here $a = 1$, $b = -4$,
+$c = -7$.
+
+$$
+\begin{aligned}
+x &= \frac{4 \pm \sqrt{16 + 28}}{2} \\
+&= \frac{4 \pm \sqrt{44}}{2} \\
+&\approx \frac{4 \pm 6.633}{2}
+\end{aligned}
+$$
+
+$x \approx 5.32$ or $x \approx -1.32$. Most real-world answers look like
+this.
+
+### Example 3: Get 0 on one side first
+
+Solve $x^2 + 2x = 8$. Subtract 8 from both sides: $x^2 + 2x - 8 = 0$. Now
+$a = 1$, $b = 2$, $c = -8$.
+
+$$
+\begin{aligned}
+x &= \frac{-2 \pm \sqrt{2^2 - 4(1)(-8)}}{2(1)} \\
+&= \frac{-2 \pm \sqrt{4 + 32}}{2} \\
+&= \frac{-2 \pm 6}{2}
+\end{aligned}
+$$
+
+$x = \frac{4}{2} = 2$ or $x = \frac{-8}{2} = -4$.
+
+### Example 4: A negative $a$
+
+Find the x-intercepts of $f(x) = -x^2 + 10x - 21$. Here $a = -1$, $b = 10$,
+$c = -21$, so the bottom is $2(-1) = -2$.
+
+$$
+\begin{aligned}
+x &= \frac{-10 \pm \sqrt{10^2 - 4(-1)(-21)}}{2(-1)} \\
+&= \frac{-10 \pm \sqrt{100 - 84}}{-2} \\
+&= \frac{-10 \pm 4}{-2}
+\end{aligned}
+$$
+
+$x = \frac{-6}{-2} = 3$ or $x = \frac{-14}{-2} = 7$. The x-intercepts are
+$(3, 0)$ and $(7, 0)$.
+
+::: calc
+Find the square root part first: $\sqrt{b^2 - 4ac}$. Write it down. Then do
+`(4 + 6.633) ÷ 2` and `(4 − 6.633) ÷ 2` separately. Typing the whole formula
+at once is easy to get wrong. If you do, put parentheses around the **whole
+top** and the **whole bottom**: `(−b + √(b² − 4ac)) ÷ (2a)`.
+:::
+
+::: watch
+- **Get 0 on one side first.** To solve $x^2 + 2x = 8$, rewrite it as
+  $x^2 + 2x - 8 = 0$ before using the formula.
+- **Keep the signs with $a$, $b$, and $c$.** In $x^2 - 3x - 10$, $b = -3$
+  and $c = -10$.
+- **$-b$ means the opposite of $b$.** If $b = -6$, then $-b = 6$.
+- **Square negatives with parentheses:** $(-6)^2 = 36$, not $-36$.
+- **Watch $-4ac$.** If $a$ or $c$ is negative, $-4ac$ can turn positive:
+  $-4(2)(-20) = +160$.
+- **Divide the whole top by $2a$**, not just the square root.
+- **A missing term is 0.** In $2x^2 - 18 = 0$, there's no $x$ term, so
+  $b = 0$.
+:::
+
+## Self-Check {.core time="3 min"}
+
+::: {.mc answer="2"}
+What are the solutions of $x^2 - 3x - 10 = 0$?
+
+- $x = -5$ and $x = 2$ [$-b$ is $-(-3) = +3$, so the top is $3 \pm 7$.]{.fb}
+- $x = 5$ and $x = -2$
+- $x = 10$ and $x = -4$ [Divide the whole top by $2a = 2$.]{.fb}
+
+::: explain
+$b^2 - 4ac = 9 - 4(1)(-10) = 49$, so
+$x = \frac{3 \pm 7}{2}$: $x = 5$ or $x = -2$.
+:::
+:::
+
+::: {.mc answer="3"}
+For $3x^2 + 2x + 5 = 0$, $b^2 - 4ac = 4 - 60 = -56$. How many x-intercepts
+does $f(x) = 3x^2 + 2x + 5$ have?
+
+- Two [When $b^2 - 4ac$ is negative, the square root isn't a real number.]{.fb}
+- One [One x-intercept happens when $b^2 - 4ac = 0$.]{.fb}
+- None
+
+::: explain
+A negative number under the square root means there are no real
+x-intercepts. The parabola never touches the x-axis.
+:::
+:::
+
+::: {.mc answer="1"}
+A student solves $x^2 + 4x = 5$ with $a = 1$, $b = 4$, $c = 5$. What went
+wrong?
+
+- They needed 0 on one side first: $x^2 + 4x - 5 = 0$, so $c = -5$.
+- Nothing. That's the right setup. [The formula only works when one side is 0.]{.fb}
+- $b$ should be $-4$. [The $4x$ term is positive, so $b = 4$.]{.fb}
+
+::: explain
+Subtract 5 from both sides first: $x^2 + 4x - 5 = 0$. Then $c = -5$, and the
+solutions are $x = 1$ and $x = -5$.
+:::
+:::
+
+## Try It {.core time="7 min"}
+
+**Part 1.** Find the x-intercepts of $f(x) = x^2 + 2x - 15$.
+
+a. $b^2 - 4ac =$ [ ]{.num answer="64"}
+b. So the parabola has
+   [ ]{.choice options="2 x-intercepts;1 x-intercept;no x-intercepts" answer="2 x-intercepts"}
+c. The zeros are $x =$ [ ]{.num answer="-5"} (smaller) and
+   $x =$ [ ]{.num answer="3"} (larger)
+
+**Part 2.** Solve $2x^2 + 3x - 5 = 0$.
+
+d. $b^2 - 4ac =$ [ ]{.num answer="49"}
+e. The solutions are $x =$ [ ]{.num answer="-2.5" tol="0.001"} (smaller) and
+   $x =$ [ ]{.num answer="1"} (larger)
+
+::: gated
+::: {.bulb title="Full solution"}
+a. $a = 1$, $b = 2$, $c = -15$: $\;b^2 - 4ac = 4 - 4(1)(-15) = 4 + 60 = 64$.
+b. 64 is positive, so there are **2** x-intercepts.
+c. $x = \frac{-2 \pm \sqrt{64}}{2(1)} = \frac{-2 \pm 8}{2}$, so
+   $x = \frac{6}{2} = 3$ or $x = \frac{-10}{2} = -5$.
+d. $a = 2$, $b = 3$, $c = -5$: $\;b^2 - 4ac = 9 - 4(2)(-5) = 9 + 40 = 49$.
+e. $x = \frac{-3 \pm \sqrt{49}}{2(2)} = \frac{-3 \pm 7}{4}$, so
+   $x = \frac{4}{4} = 1$ or $x = \frac{-10}{4} = -2.5$.
+:::
+:::
+
+## Extra Practice {.extra time="10 min"}
+
+Use the quadratic formula. Enter the smaller solution first.
+
+1. $x^2 + 5x + 6 = 0$: [ ]{.num answer="-3"} and [ ]{.num answer="-2"}
+2. $x^2 + 8x + 15 = 0$: [ ]{.num answer="-5"} and [ ]{.num answer="-3"}
+3. $-x^2 + 10x - 21 = 0$: [ ]{.num answer="3"} and [ ]{.num answer="7"}
+4. $x^2 + 2x = 24$ (get 0 on one side first): [ ]{.num answer="-6"} and [ ]{.num answer="4"}
+5. $2x^2 - 7x + 3 = 0$: [ ]{.num answer="0.5" tol="0.001"} and [ ]{.num answer="3"}
+6. $2x^2 - 18 = 0$ (here $b = 0$): [ ]{.num answer="-3"} and [ ]{.num answer="3"}
+7. $x^2 - 6x + 9 = 0$ (only one solution): [ ]{.num answer="3"}
+
+Round to 2 decimal places.
+
+8. $x^2 + 6x + 2 = 0$: [ ]{.num answer="-5.65" tol="0.01"} and [ ]{.num answer="-0.35" tol="0.01"}
+9. $3x^2 - 5x - 4 = 0$: [ ]{.num answer="-0.59" tol="0.01"} and [ ]{.num answer="2.26" tol="0.01"}
+10. How many x-intercepts does $f(x) = x^2 + 4x + 7$ have?
+    [ ]{.choice options="2;1;none" answer="none"}
+
+## Key Points
+
+::: keypoints
+- The x-intercepts (zeros) are where $f(x) = 0$.
+- **Quadratic formula:** $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$. It always
+  works.
+- Get 0 on one side first, and keep the signs on $a$, $b$, and $c$.
+- $b^2 - 4ac$ positive: 2 x-intercepts. Zero: 1. Negative: none.
+:::

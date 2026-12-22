@@ -49,11 +49,11 @@ book:
     - part: unit-4.qmd
       chapters:
         - 4-1-functions.qmd
-        - 4-2-quadratic-graphs.qmd
-        - 4-3-factoring-qf.qmd
-        - 4-4-quadratic-applications.qmd
-        - 4-5-exponential.qmd
-        - 4-6-logarithms.qmd
+        - 4-2a-quadratic-graphs.qmd
+        - 4-2b-x-intercepts.qmd
+        - 4-2c-quadratic-together.qmd
+        - 4-3-exponential.qmd
+        - 4-4-logarithms.qmd
         - 4-review.qmd
     - part: "Reference"
       chapters:

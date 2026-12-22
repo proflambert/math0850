@@ -6,9 +6,10 @@ Unit 3 follows one data set all the way through: measurements of 344 penguins fr
 
 ## Mastery topics
 
-Most of the Unit 3 test comes from these three topics. Chapters marked
+Most of the Unit 3 test comes from these four topics. Chapters marked
 **★ Mastery topic** deserve extra practice.
 
+- Theoretical probability vs. sample proportion ([3.2](3-2-probability.qmd))
 - Measures of center (mean and median) ([3.5](3-5-center.qmd))
 - The normal distribution and the empirical rule ([3.6](3-6-spread-normal.qmd))
 - Interpreting and predicting with regression ([3.7](3-7-regression.qmd))

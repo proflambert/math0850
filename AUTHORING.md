@@ -189,7 +189,7 @@ Graded graph questions (they count for `::: gated`, like the other questions):
 ```markdown
 ::: {.plot-points answer="-4,3;2,-5;0,6"}     <!-- click to plot the exact set of points -->
 <!-- add connect="curve" to join the student's points with a smooth curve as they plot,
-     and curve="x^2-2*x-3" to draw the whole graph once the points are right (4.2 Try It) -->
+     and curve="x^2-2*x-3" to draw the whole graph once the points are right (4.2A Try It) -->
 <!-- labelpos="1,5:left:0:12;0,-3:right" moves a point's label (side, extra gap, drop in px);
      works on .graph and .plot-points -->
 :::

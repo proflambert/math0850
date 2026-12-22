@@ -6,10 +6,9 @@ Unit 4 introduces functions and three families of them: linear, quadratic, and e
 
 ## Mastery topics
 
-Most of the Unit 4 test comes from these four topics. Chapters marked
+Most of the Unit 4 test comes from these three topics. Chapters marked
 **★ Mastery topic** deserve extra practice.
 
 - Function notation and evaluating functions ([4.1](4-1-functions.qmd))
-- Graphing quadratic functions ([4.2](4-2-quadratic-graphs.qmd))
-- Quadratic applications ([4.4](4-4-quadratic-applications.qmd))
-- Exponential growth and decay ([4.5](4-5-exponential.qmd))
+- Quadratic functions ([4.2A](4-2a-quadratic-graphs.qmd), [4.2B](4-2b-x-intercepts.qmd), [4.2C](4-2c-quadratic-together.qmd))
+- Exponential growth and decay ([4.3](4-3-exponential.qmd))

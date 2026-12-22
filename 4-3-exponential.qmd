@@ -1,5 +1,5 @@
 ---
-title: "4.5 - Exponential Growth and Decay"
+title: "4.3 - Exponential Growth and Decay"
 body-classes: chapter-page mastery
 ---
 
