@@ -1,0 +1,218 @@
+---
+title: "Project: Linear Business Model"
+---
+
+In this project, your group starts a pretend business that sells **one
+product**. You find what it costs to open the business and to make each
+item, pick a price, and write a **profit equation**. Then you use the
+equation to find how many items you have to sell to **break even**. This page
+walks through the whole project with one complete example: the Hawaiian
+Burger from The Burger Barn.
+
+The math comes from Unit 1 (unit rates, 1.7) and Unit 2 (linear models and
+break-even, 2.7).
+
+## The big picture
+
+You'll turn in three things. Your instructor will give you the points and due
+dates.
+
+- **The costs worksheet:** your startup costs table and your cost to make one
+  item table.
+- **A poster:** your business idea, your totals and price, your profit
+  equation, its graph, and the break-even math.
+- **Participation:** working with your group on work days, and explaining
+  your poster on poster day.
+
+A real business sells many products. To keep the math simple, yours sells
+**just one**. A burger restaurant would have many burgers on the menu, but
+The Burger Barn's project is only about the Hawaiian Burger.
+
+## The steps
+
+1. **Pick a business and one product.** Choose something you can find real
+   prices for, like a smoothie, a cupcake, a haircut, or a phone case.
+2. **Find your startup costs.** These are one-time costs: things you buy once
+   and reuse. Add them up to get your **total startup cost**.
+3. **Find the cost to make one item.** List every ingredient and disposable
+   item. Find each **unit cost** from the bulk price, then multiply by how
+   much goes into one item. Add them up to get your **cost per item**.
+4. **Pick a sales price.** It has to be more than your cost per item, or
+   you'll never make money.
+5. **Write the profit equation** $y = mx + b$:
+   - $m$ = sales price − cost per item (your **profit per item**)
+   - $b$ = your total startup cost, **as a negative number**
+   - $x$ = the number of items sold, and $y$ = total profit in dollars
+6. **Find the y-intercept** $(0, b)$ and say what it means.
+7. **Find the x-intercept** (the break-even point). Set $y = 0$, solve for
+   $x$, and **round up**.
+8. **Graph the profit equation** with both intercepts labeled.
+9. **Make your poster.**
+
+### Startup cost or cost per item?
+
+| Startup costs (one time) | Cost to make one item |
+|---|---|
+| Things you buy once and **reuse** | Things that go **into** the item or get **used up** |
+| Building or food truck, business license, appliances (grill, fridge, freezer, blender), cash register, tables and chairs, tools, flyers | Ingredients, wrappers, napkins, cups, straws, paper plates, and things that **wear out** and need replacing (like haircutting scissors) |
+
+## Example: The Burger Barn
+
+**Product:** the Hawaiian Burger. A juicy beef patty on a Hawaiian bun,
+topped with pineapple, Canadian bacon, pickles, lettuce, and ketchup, served
+in a foil wrapper.
+
+### Step 2: Startup costs
+
+Each row is **unit cost × quantity**. Write every unit cost as a fraction
+with the unit, like \$86.92 / 1 chair.
+
+| Item | Unit Cost | Quantity | Total Item Cost |
+|---|---|---|---|
+| Restaurant building | \$250,000 / 1 building | 1 building | \$250,000.00 |
+| Business license | \$75.00 / 1 license | 1 license | \$75.00 |
+| Marketing flyers | \$0.15 / 1 flyer | 1,000 flyers | \$150.00 |
+| Atosa heavy-duty 48-inch charbroiler | \$1,846.00 / 1 broiler | 1 broiler | \$1,846.00 |
+| Atosa 52-inch upright freezer | \$4,449.00 / 1 freezer | 1 freezer | \$4,449.00 |
+| Atosa 52-inch upright refrigerator | \$3,430.00 / 1 fridge | 1 fridge | \$3,430.00 |
+| 3-compartment sink | \$1,162.00 / 1 sink | 1 sink | \$1,162.00 |
+| 30" × 48" table (seats 4) | \$160.06 / 1 table | 8 tables | \$1,280.48 |
+| 30" × 60" table (seats 6) | \$194.58 / 1 table | 6 tables | \$1,167.48 |
+| Ladder-back restaurant chair | \$86.92 / 1 chair | 68 chairs | \$5,910.56 |
+| **Total startup cost** | | | **\$269,470.52** |
+
+Chair math: $\frac{\$86.92}{1 \text{ chair}} \cdot 68 \text{ chairs} = \$5{,}910.56$.
+
+### Step 3: Cost to make one burger
+
+You buy in bulk, so first find the cost of **1 unit** (1 patty, 1 oz,
+1 slice). Then multiply by how much goes on one burger. Every cost here is
+rounded to the nearest \$0.01.
+
+| Ingredient | Bulk Cost | Unit Cost | Quantity for 1 Item | Cost for 1 Item |
+|---|---|---|---|---|
+| Hamburger patties, 32 pack | \$29.87 / 32 patties | \$0.93 / 1 patty | 1 patty | \$0.93 |
+| Hawaiian hamburger buns | \$3.34 / 8 buns | \$0.42 / 1 bun | 1 bun | \$0.42 |
+| Pineapple slices | \$2.30 / 8 oz | \$0.29 / 1 oz | 0.5 oz | \$0.15 |
+| Canadian bacon | \$3.97 / 66 slices | \$0.06 / 1 slice | 2 slices | \$0.12 |
+| Dill pickle slices | \$2.47 / 32 oz | \$0.08 / 1 oz | 1 oz | \$0.08 |
+| Romaine lettuce | \$3.42 / 1 head | \$3.42 / 1 head | 0.05 head | \$0.17 |
+| Ketchup, two 50.5-oz bottles | \$10.48 / 101 oz | \$0.10 / 1 oz | 0.5 oz | \$0.05 |
+| Aluminum foil wrapper | \$8.63 / 150 sq ft | \$0.06 / 1 sq ft | 1.5 sq ft | \$0.09 |
+| Napkins | \$3.48 / 500 napkins | \$0.01 / 1 napkin | 3 napkins | \$0.03 |
+| **Total cost per item** | | | | **\$2.04** |
+
+Ketchup math: two bottles hold $2 \times 50.5 = 101$ oz.
+
+$$
+\frac{\$10.48}{101 \text{ oz}} \approx \frac{\$0.10}{1 \text{ oz}}
+\qquad\text{and}\qquad
+\frac{\$0.10}{1 \text{ oz}} \cdot 0.5 \text{ oz} = \$0.05
+$$
+
+### Step 4: Sales price
+
+The Burger Barn sells the Hawaiian Burger for **\$9.00**. It costs \$2.04 to
+make, so each burger brings in
+
+$$
+\$9.00 - \$2.04 = \$6.96 \text{ profit per burger.}
+$$
+
+### Step 5: The profit equation
+
+$m$ = profit per item = 6.96, and $b$ = startup cost as a negative =
+−269,470.52.
+
+$$
+y = 6.96x - 269{,}470.52
+$$
+
+where $x$ is the number of Hawaiian Burgers sold and $y$ is the total profit
+in dollars. The slope is positive, so the business can make money.
+
+### Step 6: The y-intercept
+
+The y-intercept is $(0, -269{,}470.52)$.
+
+> If we sell 0 Hawaiian Burgers, we will lose \$269,470.52.
+
+### Step 7: The x-intercept (break-even)
+
+Set $y = 0$ and solve:
+
+$$
+\begin{aligned}
+0 &= 6.96x - 269{,}470.52 \\
+269{,}470.52 &= 6.96x \\
+x &= \frac{269{,}470.52}{6.96} \approx 38{,}717.03
+\end{aligned}
+$$
+
+The x-intercept is $(38{,}717.03, 0)$. You can't sell part of a burger, so
+**round up** to 38,718.
+
+> If we sell fewer than 38,718 Hawaiian Burgers, we will lose money. If we
+> sell at least 38,718 Hawaiian Burgers, we will start making money.
+
+### Step 8: The graph
+
+::: {.graph fn="6.96*x-269470.52" xmin="-5000" xmax="60000" ymin="-300000" ymax="150000" xstep="5000" xlabelstep="10000" ystep="25000" ylabelstep="50000" padl="62" points="0,-269470.52;38717.03,0" labels="true" labelpos="0,-269470.52:right:4:0;38717.03,0:left:0:-18" xlabel="Hawaiian Burgers sold" ylabel="Profit (dollars)"}
+:::
+
+A good graph:
+
+- is centered on the part that matters, with both intercepts showing and
+  little empty space,
+- labels both axes with words (Hawaiian Burgers sold, Profit in dollars),
+- marks the y-intercept and the x-intercept, with their actual numbers.
+
+## Common mistakes
+
+::: watch
+- **Napkins, cups, and wrappers are not startup costs.** They get used up, so
+  they go in the cost to make one item.
+- **Use the unit cost, not the package price.** The ketchup costs \$10.48, but
+  one burger uses only 0.5 oz, which is \$0.05.
+- **The slope is the profit per item, not the price.** For the burger,
+  $m = 9.00 - 2.04 = 6.96$, not 9.00.
+- **Don't forget the negative on $b$.** Startup costs are money spent, so
+  $b = -269{,}470.52$, not $+269{,}470.52$.
+- **Round the break-even number up.** 38,717 burgers leaves you a few cents
+  short. You need 38,718.
+- **Don't write a double negative.** Say "we will lose \$269,470.52," not
+  "we will lose −\$269,470.52."
+:::
+
+## Making the graph in Desmos
+
+1. Go to **desmos.com** and click **Graphing Calculator**.
+2. In the first box on the left, type your profit equation, like
+   `y = 6.96x - 269470.52`. If you don't see the line, zoom out.
+3. In the next two boxes, type your intercepts as points, like
+   `(0, -269470.52)` and `(38717.03, 0)`. Both points should land on the
+   line. If one doesn't, check your math.
+4. Click and hold each point's colored circle, and turn on **Label** so the
+   coordinates show on the graph.
+5. Click the **wrench** icon. Change the X-Axis and Y-Axis numbers until both
+   intercepts show and the graph is centered.
+6. In the same wrench menu, type axis labels in the **Label** boxes, like
+   "Hawaiian Burgers sold" and "Profit (dollars)".
+7. Take a screenshot or use the share button to save the graph for your
+   poster.
+
+## A sample poster layout
+
+This is **one possible layout**, using The Burger Barn's numbers. Your poster
+can look different, as long as it has everything your instructor asks for.
+
+```{=html}
+<div class="poster-sample" role="img" aria-label="Sample poster layout for The Burger Barn">
+  <div class="ps-title">The Burger Barn<br><span>The Hawaiian Burger: pineapple, Canadian bacon, and a Hawaiian bun</span></div>
+  <div class="ps-art">Picture or drawing<br>of your product</div>
+  <div class="ps-box"><b>The numbers</b><br><span class="nw">Startup cost: $269,470.52</span><br><span class="nw">Cost per burger: $2.04</span><br>Sales price: $9.00<br><span class="nw">Profit per burger: $6.96</span></div>
+  <div class="ps-box"><b>Profit equation</b><br><span class="nw">y = 6.96x − 269,470.52</span><br><br><b>y-intercept:</b> <span class="nw">(0, −269,470.52)</span><br>If we sell 0 burgers, we will lose $269,470.52.</div>
+  <div class="ps-graph">Graph of the profit line<br>with both intercepts labeled</div>
+  <div class="ps-box"><b>Break-even</b><br><span class="nw">0 = 6.96x − 269,470.52</span><br><span class="nw">x = 269,470.52 ÷ 6.96</span><br><span class="nw">x ≈ 38,717.03</span><br>We must sell at least <b>38,718</b> burgers to start making money.</div>
+</div>
+```

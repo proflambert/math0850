@@ -292,3 +292,13 @@ main form button.btn-quarto:active {
 .g-sym { stroke: #8250df; stroke-width: 1.5; stroke-dasharray: 5 4; }
 .g-bar { fill: #1f6feb; fill-opacity: 0.8; }
 .g-die .g-row { flex-wrap: wrap; gap: 0.4rem; }
+
+/* sample poster layout on the project page */
+.poster-sample { display: grid; grid-template-columns: 0.8fr 1fr 1.1fr; gap: 10px; max-width: 760px; margin: 1em 0; padding: 14px; border: 2px dashed #9aa5b1; border-radius: 10px; background: #fbfaf5; font-size: 0.9em; }
+.poster-sample > div { border: 1px solid #cfd6dd; border-radius: 6px; padding: 8px 10px; background: #fff; }
+.poster-sample .ps-title { grid-column: 1 / -1; text-align: center; font-size: 1.4em; font-weight: 700; }
+.poster-sample .ps-title span { font-size: 0.6em; font-weight: 400; }
+.poster-sample .ps-art, .poster-sample .ps-graph { display: flex; align-items: center; justify-content: center; text-align: center; color: #6b7785; background: #f1f4f7; min-height: 110px; }
+.poster-sample .ps-graph { grid-column: span 2; }
+@media (max-width: 600px) { .poster-sample { grid-template-columns: 1fr; } .poster-sample .ps-graph { grid-column: auto; } }
+.poster-sample .nw { white-space: nowrap; }

@@ -58,6 +58,7 @@ book:
     - part: "Reference"
       chapters:
         - formulas.qmd
+        - project-business.qmd
         - data-penguins.qmd
         - data-explorer.qmd
 

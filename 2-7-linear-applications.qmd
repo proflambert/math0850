@@ -68,6 +68,10 @@ Set $y = 0$ and solve for $x$.
 For the lemonade stand: $0 = 1.50x - 40$, so $40 = 1.50x$ and
 $x \approx 26.67$. Round up: sell **27 cups** to break even.
 
+You'll use all of this in the business project. See
+[Project: Linear Business Model](project-business.qmd) for a complete
+example.
+
 :::: cyu
 ::: {.mc answer="2"}
 A taco cart has startup costs of \$900. Each taco costs \$1.25 to make and
