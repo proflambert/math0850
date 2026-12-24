@@ -54,6 +54,8 @@
   };
   var html = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   var fmt = function (v) { var r = Math.round(v * 100) / 100; return (r < 0 ? "−" : "") + Math.abs(r); };
+  // tick labels get thousands separators (10,000); point labels keep plain numbers so the comma between x and y stays clear
+  var tfmt = function (v) { var r = Math.round(v * 100) / 100; return (r < 0 ? "−" : "") + (Math.abs(r) >= 10000 ? Math.abs(r).toLocaleString("en-US") : Math.abs(r)); };
   var nice = function (span, n) {   // a "nice" step (1, 2, 5 x 10^k) giving about n intervals
     var raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
     return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p;
@@ -94,9 +96,9 @@
     var labY = opts.labelStepY || stepY * (this.ymax - this.ymin > 12 ? 2 : 1);
     var y0 = Math.min(Math.max(0, this.ymin), this.ymax), x0 = Math.min(Math.max(0, this.xmin), this.xmax);
     for (x = Math.ceil(this.xmin / labX) * labX; x <= this.xmax; x += labX) if (x !== 0)
-      svgEl("text", { x: this.sx(x), y: this.sy(y0) + 13, class: "g-tick", "text-anchor": "middle" }, g).textContent = fmt(x);
+      svgEl("text", { x: this.sx(x), y: this.sy(y0) + 13, class: "g-tick", "text-anchor": "middle" }, g).textContent = tfmt(x);
     for (y = Math.ceil(this.ymin / labY) * labY; y <= this.ymax; y += labY) if (y !== 0)
-      svgEl("text", { x: this.sx(x0) - 4, y: this.sy(y) + 4, class: "g-tick", "text-anchor": "end" }, g).textContent = fmt(y);
+      svgEl("text", { x: this.sx(x0) - 4, y: this.sy(y) + 4, class: "g-tick", "text-anchor": "end" }, g).textContent = tfmt(y);
     if (opts.xlabel) { if (labelBelow) svgEl("text", { x: (this.sx(this.xmin) + this.sx(this.xmax)) / 2, y: H - 8, class: "g-axlabel", "text-anchor": "middle" }, g).textContent = opts.xlabel;
       else svgEl("text", { x: this.sx(this.xmax), y: this.sy(y0) - 6, class: "g-axlabel", "text-anchor": "end" }, g).textContent = opts.xlabel; }
     if (opts.ylabel) svgEl("text", { x: this.sx(x0) + 6, y: this.sy(this.ymax) + 12, class: "g-axlabel" }, g).textContent = opts.ylabel;
